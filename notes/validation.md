@@ -511,3 +511,12 @@ Business Profile and Search Console operations are outside this website update.
 ## 2026-11-24 (b) — French leftovers missed on 2026-11-21
 
 - The 2026-11-21 "no French" check only matched accents and a short stopword list, so ~25 short labels (service-page headings, alt texts, og:title on book) plus the « Projet » card badge and chat aria-labels stayed French. Found by dumping every string that never went through a translation, and by checking rendered words against /usr/share/dict/words. All translated; main.js/chat.js v=20261124b.
+
+## 2026-11-30 — Rebuild for the Swiss market (French, web design offer)
+
+- Owner brief: replace the Australian English lead-generation site entirely with a French site for Suisse romande selling custom websites built before payment, one payment, no monthly/annual fees, no price shown; no Google Ads/Meta/lead gen/guarantee/Australia; no "société suisse".
+- New pages: index.html (hero, client logo marquee, Comment ça marche, Réalisations, Ce qui est inclus, Avis, À propos, FAQ, CTA), mentions-legales.html, confidentialite.html (nLPD), 404.html (<base href="/"> so its relative paths work at any depth). css/site.css + js/site.js only; relative paths everywhere.
+- Visuals made from the real client sites (puppeteer + Pillow): images/hero-mockup.png (Bluetech, 1400px, 118 KB), images/projects/{bluetech,gs-service,mama-africa}.jpg, images/logos/* (Bluetech, GS Service, Mama Africa), images/og-image.jpg. images/amin.jpg not supplied yet → monogram fallback.
+- Placeholders left on purpose for the owner: [NOM], [ADRESSE], [STATUT] (mentions légales), [NOM], [ADRESSE], [DURÉE] (confidentialité). The Google reviews link is the real place-ID link (brief placeholder [LIEN AVIS GOOGLE]).
+- All other old pages, /au/, pages/ and recherche-ia/ are noindex redirect stubs to the home page. Old CSS/JS, generators, chat worker, scene videos and work shots removed (in git history: cc510c2 is the last English site).
+- Checks: scripts/check-site.py PASS; puppeteer 375/768/1440 no overflow, reveals visible, marquee loops; Lighthouse mobile 92/100/100/100.
