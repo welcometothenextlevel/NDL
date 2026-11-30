@@ -520,3 +520,11 @@ Business Profile and Search Console operations are outside this website update.
 - Placeholders left on purpose for the owner: [NOM], [ADRESSE], [STATUT] (mentions légales), [NOM], [ADRESSE], [DURÉE] (confidentialité). The Google reviews link is the real place-ID link (brief placeholder [LIEN AVIS GOOGLE]).
 - All other old pages, /au/, pages/ and recherche-ia/ are noindex redirect stubs to the home page. Old CSS/JS, generators, chat worker, scene videos and work shots removed (in git history: cc510c2 is the last English site).
 - Checks: scripts/check-site.py PASS; puppeteer 375/768/1440 no overflow, reveals visible, marquee loops; Lighthouse mobile 92/100/100/100.
+
+## 2026-11-30 (b) — More motion + all clients
+
+- Owner: "more animation like before" and more client logos including the Australian clients, with their websites.
+- Motion (js/site.js, css/site.css motion layer; all off for reduced motion): hero entrance with word-by-word title, mockup rise, float, mouse tilt and scroll parallax; word reveals on every h2; « Des sites / réels. » scroll-expansion showcase (6 sites, Bluetech live in an iframe, tabs auto-cycle, swipe); drifting project carousel (15 projects, drag, arrows, loop); magnetic buttons; « Voir » cursor; step rules drawing in; score counts up; portrait parallax.
+- Logos: 15 in images/logos/ (12 Australian clients captured from their live sites or project folders; backgrounds removed, My Massage Guy and Trident recoloured for a light band). Mockups for all 12 in images/projects/, showcase shots in images/showcase/.
+- Fixes during testing: hidden labels in the carousel widened the page by 12 000 px (scrollers now positioned); hero mockup shadow is now a CSS drop-shadow (the baked one banded when compressed); showcase words are absolutely placed so the frame stays centred on phones.
+- puppeteer 375/768/1440: no overflow, no errors, showcase opens and loads the live site, carousel drifts and steps; check-site PASS.
