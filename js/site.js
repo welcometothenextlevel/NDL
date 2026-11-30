@@ -152,8 +152,8 @@
   /* ---------- project carousel: slow drift, drag, arrows, loop ----------
      The cards are static HTML; a second, hidden set makes the loop seamless.
      iOS rounds scrollLeft to whole pixels, so the exact position is kept in JS. */
-  const view = $('[data-work]'), rail = $('[data-work-rail]');
-  if (view && rail) {
+  function carousel(view, rail, prevBtn, nextBtn, countEl) {
+    if (!view || !rail) return;
     const originals = Array.from(rail.children);
     originals.forEach(c => { const copy = c.cloneNode(true); copy.setAttribute('aria-hidden', 'true'); $$('a', copy).forEach(a => a.tabIndex = -1); rail.appendChild(copy); });
     const half = () => rail.scrollWidth / 2;
@@ -190,7 +190,7 @@
     view.addEventListener('dragstart', e => e.preventDefault());
     // arrows and keyboard: hold the drift so the smooth scroll is not overwritten
     function move(dir) {
-      const card = $('.project', rail); const step = card ? card.getBoundingClientRect().width + parseFloat(getComputedStyle(rail).columnGap || 20) : 400;
+      const card = rail.firstElementChild; const step = card ? card.getBoundingClientRect().width + parseFloat(getComputedStyle(rail).columnGap || 20) : 400;
       stepping = true; clearTimeout(stepTimer);
       if (dir < 0 && view.scrollLeft < step) view.scrollLeft += half();
       else if (dir > 0 && view.scrollLeft + step >= half()) view.scrollLeft -= half();
@@ -198,12 +198,15 @@
       stepTimer = setTimeout(() => { stepping = false; pos = view.scrollLeft; }, 900);
       paused = true; clearTimeout(touchTimer); touchTimer = setTimeout(() => { paused = false; }, 3500);
     }
-    $('[data-work-prev]')?.addEventListener('click', () => move(-1));
-    $('[data-work-next]')?.addEventListener('click', () => move(1));
+    prevBtn?.addEventListener('click', () => move(-1));
+    nextBtn?.addEventListener('click', () => move(1));
     view.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); move(e.key === 'ArrowRight' ? 1 : -1); } });
-    const count = $('[data-work-count]'); if (count) count.textContent = originals.length;
+    if (countEl) countEl.textContent = originals.length;
     if ('IntersectionObserver' in window) new IntersectionObserver(en => { visible = en[0].isIntersecting; if (visible) start(); }).observe(view); else { visible = true; start(); }
   }
+  const view = $('[data-work]');
+  carousel(view, $('[data-work-rail]'), $('[data-work-prev]'), $('[data-work-next]'), $('[data-work-count]'));
+  carousel($('[data-reviews]'), $('[data-reviews-rail]'), $('[data-reviews-prev]'), $('[data-reviews-next]'), null);
 
   /* ---------- client logo band ----------
      The <li> list in the HTML is the source: the script repeats it until it is

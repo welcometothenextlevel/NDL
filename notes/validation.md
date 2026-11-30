@@ -528,3 +528,11 @@ Business Profile and Search Console operations are outside this website update.
 - Logos: 15 in images/logos/ (12 Australian clients captured from their live sites or project folders; backgrounds removed, My Massage Guy and Trident recoloured for a light band). Mockups for all 12 in images/projects/, showcase shots in images/showcase/.
 - Fixes during testing: hidden labels in the carousel widened the page by 12 000 px (scrollers now positioned); hero mockup shadow is now a CSS drop-shadow (the baked one banded when compressed); showcase words are absolutely placed so the frame stays centred on phones.
 - puppeteer 375/768/1440: no overflow, no errors, showcase opens and loads the live site, carousel drifts and steps; check-site PASS.
+
+## 2026-11-30 (c) — Google reviews showcased, review carousel, testimonial globe
+
+- Owner: all listed sites are real clients (no Concept labels). Wanted the Google badge style of the Bluetech site (G logo + stars + « 5 étoiles sur Google »), the Google reviews in a horizontal carousel, the 21st.dev "testimonial globe" (React/shadcn/Tailwind) and the background from a screen recording (recording was no longer on disk; used the Bluetech blueprint grid seen in the screenshot).
+- The site is static HTML, so the globe is a vanilla port: js/globe.js (ES module) + cobe 2.0.1 vendored at js/vendor/cobe.esm.js (13 KB, map texture inline). Same projection maths, spin, drag with inertia, autoplay turning to each review, pin hover/click/keys, card swap, leader line on wide screens, star field, pause off-screen, reduced motion = static. Pins show initials (no reviewer photos exist; no stock faces used).
+- Pin places: Lausanne for the three reviews that mention it, « Suisse romande » for the other French reviews, Melbourne (Charmayne, Char's Beauty Room), Albury (Troy, My Massage Guy). Vaciraya Pechlak placed in Melbourne: NOT confirmed, asked the owner.
+- Google badge in the hero and at the top of the reviews; all reviews in a drifting, draggable carousel (shared carousel() with the projects). Grid background on the hero and the reviews section.
+- puppeteer 1440/390 (Metal): globe renders, autoplay advances, arrows work, carousels drift, no overflow, no errors; check-site PASS.
