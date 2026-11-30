@@ -11,12 +11,81 @@
   const fine = window.matchMedia('(hover: hover) and (pointer: fine)');
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 
+
+  /* ---------- language: French in the HTML, English from js/i18n-en.js ----------
+     Applied before anything splits or clones the text. The choice is kept in
+     localStorage; switching reloads the page and skips the entrance gate. */
+  const gate = $('[data-gate]');
+  let lang = 'fr';
+  try { if (localStorage.getItem('ndl-lang') === 'en') lang = 'en'; } catch (e) {}
+  const EN = window.NDL_EN;
+  if (lang === 'en' && EN) {
+    document.documentElement.lang = 'en';
+    $$('[data-i18n]').forEach(el => { const v = EN[el.dataset.i18n]; if (v != null) el.innerHTML = v; });
+    [['data-i18n-aria', 'aria-label'], ['data-i18n-alt', 'alt']].forEach(([d, a]) => $$('[' + d + ']').forEach(el => { const v = EN['@' + el.getAttribute(d)]; if (v != null) el.setAttribute(a, v); }));
+    if (EN['@title'] && $('[data-hero]')) document.title = EN['@title'];
+  } else lang = 'fr';
+  document.documentElement.classList.add('i18n-done');
+  $$('[data-lang-set]').forEach(b => {
+    b.setAttribute('aria-pressed', String(b.dataset.langSet === lang));
+    b.addEventListener('click', () => {
+      const to = b.dataset.langSet;
+      if (to === lang) return;
+      const onGate = gate && gate.isConnected && gate.contains(b);
+      try { localStorage.setItem('ndl-lang', to); sessionStorage.setItem(onGate ? 'ndl-gate-again' : 'ndl-entered', '1'); } catch (e) {}
+      location.reload();
+    });
+  });
+
+  /* ---------- entrance gate: a counter tied to real loading, then a curtain ---------- */
+  let entered = false, again = false;
+  try { entered = sessionStorage.getItem('ndl-entered') === '1'; again = sessionStorage.getItem('ndl-gate-again') === '1'; sessionStorage.setItem('ndl-gate-again', ''); } catch (e) {}
+  if (gate) {
+    if (entered && !again) { gate.hidden = true; gate.classList.add('is-gone'); document.documentElement.classList.add('is-entered'); }
+    else {
+      document.documentElement.classList.add('is-gated');
+      const countEl = $('[data-gate-count]', gate), bar = $('[data-gate-bar]', gate), enter = $('[data-gate-enter]', gate);
+      const assets = $$('.hero img, .clients img');
+      let done = 0, shownN = 0, target = 0, ready = false;
+      const total = assets.length + 1; // + fonts
+      const bump = () => { done++; target = Math.round(done / total * 100); };
+      assets.forEach(i => { if (i.complete) bump(); else { i.addEventListener('load', bump, { once: true }); i.addEventListener('error', bump, { once: true }); } });
+      (document.fonts ? document.fonts.ready : Promise.resolve()).then(bump);
+      setTimeout(() => { target = 100; }, 4500); // never hold anyone at the door
+      const t0 = performance.now();
+      const run = now => {
+        const cap = Math.min(target, Math.round((now - t0) / 14)); // about 1.4 s of counting at least
+        if (shownN < cap) shownN = Math.min(cap, shownN + Math.max(1, Math.round((cap - shownN) * 0.12)));
+        countEl.textContent = shownN; bar.style.transform = 'scaleX(' + shownN / 100 + ')';
+        if (shownN >= 100) { ready = true; gate.classList.add('is-ready'); enter.disabled = false; enter.focus({ preventScroll: true }); return; }
+        requestAnimationFrame(run);
+      };
+      if (still.matches) target = 100;
+      requestAnimationFrame(run);
+      const go = () => {
+        if (!ready) return;
+        try { sessionStorage.setItem('ndl-entered', '1'); } catch (e) {}
+        gate.classList.add('is-leaving');
+        document.documentElement.classList.remove('is-gated'); document.documentElement.classList.add('is-entered');
+        window.dispatchEvent(new Event('ndl:enter'));
+        setTimeout(() => { gate.hidden = true; gate.classList.add('is-gone'); $$('video', gate).forEach(v => v.pause()); }, still.matches ? 0 : 1300);
+      };
+      enter.addEventListener('click', go);
+      gate.addEventListener('keydown', e => {
+        if (e.key !== 'Tab') return;
+        const f = $$('button:not([disabled])', gate); if (!f.length) return;
+        const i = f.indexOf(document.activeElement);
+        if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); }
+      });
+    }
+  }
+
   /* ---------- mobile menu ---------- */
   const burger = $('[data-burger]'), menu = $('[data-menu]');
   function setMenu(open) {
     if (!burger || !menu) return;
     burger.setAttribute('aria-expanded', String(open));
-    burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+    burger.setAttribute('aria-label', lang === 'en' ? (open ? 'Close menu' : 'Open menu') : (open ? 'Fermer le menu' : 'Ouvrir le menu'));
     menu.hidden = !open;
     document.body.classList.toggle('is-locked', open);
   }
@@ -68,7 +137,8 @@
   if (hero) {
     const title = $('[data-hero-title]', hero);
     const start = () => requestAnimationFrame(() => { hero.classList.add('is-in'); title?.classList.add('is-in'); });
-    if (document.fonts && document.fonts.ready) Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 900))]).then(start); else start();
+    const ready = () => { if (document.fonts && document.fonts.ready) Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 900))]).then(start); else start(); };
+    if (document.documentElement.classList.contains('is-gated')) window.addEventListener('ndl:enter', () => setTimeout(start, 420), { once: true }); else ready();
     const tilt = $('[data-tilt]', hero), img = tilt && $('img', tilt), visual = $('[data-hero-visual]', hero);
     if (img && fine.matches && !still.matches) {
       hero.addEventListener('pointermove', e => {

@@ -57,13 +57,15 @@ function init(root) {
   let holdT = 0;
 
   /* ---------- quote card ---------- */
-  const STARS = '<span class="tg__rating" role="img" aria-label="5 étoiles sur 5">' + '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.8l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.7l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg>'.repeat(5) + '</span>';
+  const EN = document.documentElement.lang === 'en';
+  const CITY_EN = { 'Suisse romande': 'Western Switzerland' };
+  const STARS = '<span class="tg__rating" role="img" aria-label="' + (EN ? '5 stars out of 5' : '5 étoiles sur 5') + '">' + '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.8l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.7l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg>'.repeat(5) + '</span>';
   const QUOTE = '<svg class="tg__q" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.6 5.5C6.4 6.5 4.4 9.3 4.4 12.9v5.6h6.2v-6.2H7.7c.2-2 1.4-3.6 3.2-4.3L9.6 5.5Zm9.4 0c-3.2 1-5.2 3.8-5.2 7.4v5.6H20v-6.2h-2.9c.2-2 1.4-3.6 3.2-4.3L19 5.5Z"/></svg>';
   function cardHTML(it, i) {
     return `<figure class="tg__card" data-tone="${i % 5 + 1}">
       <div class="tg__top">${QUOTE}${STARS}</div>
       <blockquote class="tg__quote">${it.text.map(p => `<p>${esc(p)}</p>`).join('')}</blockquote>
-      <figcaption><span class="tg__av" aria-hidden="true">${esc(it.initials)}</span><span class="tg__who"><b>${esc(it.name)}</b>${it.company ? `<span>${esc(it.company)}</span>` : ''}</span><span class="tg__city">${esc(it.city)}<small>${esc(it.country)}</small></span></figcaption>
+      <figcaption><span class="tg__av" aria-hidden="true">${esc(it.initials)}</span><span class="tg__who"><b>${esc(it.name)}</b>${it.company ? `<span>${esc(it.company)}</span>` : ''}</span><span class="tg__city">${esc(EN && CITY_EN[it.city] || it.city)}<small>${esc(it.country)}</small></span></figcaption>
     </figure>`;
   }
   let shown = -1;
@@ -183,8 +185,8 @@ function init(root) {
     try {
       globe = createGlobe(canvas, {
         devicePixelRatio: dpr, width: s.size, height: s.size, phi: s.phi, theta: THETA,
-        dark: 0, diffuse: 0.5, mapSamples: 16000, mapBrightness: 1.25,
-        baseColor: [0.965, 0.96, 0.945], markerColor: [0.043, 0.431, 0.31], glowColor: [0.86, 0.88, 0.85], markers: [],
+        dark: 1, diffuse: 1.1, mapSamples: 16000, mapBrightness: 5.5,
+        baseColor: [0.16, 0.26, 0.21], markerColor: [0.79, 0.64, 0.15], glowColor: [0.09, 0.2, 0.15], markers: [],
       });
       rendered = s.size;
       const gl = canvas.getContext('webgl2') || canvas.getContext('webgl');

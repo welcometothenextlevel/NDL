@@ -536,3 +536,11 @@ Business Profile and Search Console operations are outside this website update.
 - Pin places: Lausanne for the three reviews that mention it, « Suisse romande » for the other French reviews, Melbourne (Charmayne, Char's Beauty Room), Albury (Troy, My Massage Guy). Vaciraya Pechlak placed in Melbourne: NOT confirmed, asked the owner.
 - Google badge in the hero and at the top of the reviews; all reviews in a drifting, draggable carousel (shared carousel() with the projects). Grid background on the hero and the reviews section.
 - puppeteer 1440/390 (Metal): globe renders, autoplay advances, arrows work, carousels drift, no overflow, no errors; check-site PASS.
+
+## 2026-12-01 · v3: cinematic dark rebuild + FR/EN toggle
+- Same experience as the reference the client liked (entrance gate with a loading counter, dark cinematic look, guided 3D scroll with grab-to-spin objects), built from scratch with NDL's own brand: green + gold, Fraunces/Geist. No sound.
+- Gate: residence video, 0 to 100 % counter tied to real image and font loading (4.5 s cap), « Entrer », Français/English. Skipped for the rest of the session.
+- Language: French in the HTML; English strings in js/i18n-en.js (generated with the pages). Choice kept in localStorage; reviews stay in their original language.
+- « Comment ça marche » is now a pinned three.js stage (js/loop3d.js): laptop (Bluetech), phone (Mama Africa), Google pin, gold coin. Drag to spin, click to open. Without WebGL it stays a plain list.
+- Globe switched to dark mode; logos shown as white silhouettes.
+- Checked with puppeteer at 375 / 768 / 1440 in FR and EN: no overflow, no script errors (only the known missing images/amin.jpg), no French left in EN mode, legal pages and 404 OK in both languages.
