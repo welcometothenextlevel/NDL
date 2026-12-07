@@ -43,6 +43,19 @@
     items.forEach(function (el) { el.classList.add('in'); });
   }
 
+  // Work: show all on mobile
+  var moreWork = document.querySelector('.more-work');
+  var workList = document.getElementById('work-list');
+  if (moreWork && workList) {
+    moreWork.setAttribute('aria-expanded', 'false');
+    moreWork.addEventListener('click', function () {
+      workList.classList.add('all');
+      moreWork.setAttribute('aria-expanded', 'true');
+      var fifth = workList.children[4];
+      if (fifth) fifth.focus({ preventScroll: true });
+    });
+  }
+
   // Reviews: show all on mobile
   var more = document.querySelector('.more-reviews');
   var list = document.getElementById('review-list');
