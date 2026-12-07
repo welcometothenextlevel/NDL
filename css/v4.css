@@ -41,3 +41,12 @@
 
 /* footer: two link columns now (the service and city lists are gone) */
 @media (min-width: 1041px) { .site-footer .footer__grid { grid-template-columns: 1.6fr 1fr 1.4fr; } }
+
+/* founder photo (images/amin.jpg): round avatar + portrait card in the studio section */
+.founder__mono--photo { width: 64px; height: 64px; overflow: visible; }
+.founder__img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.studio__portrait { position: relative; margin: 0 0 8px; border-radius: var(--radius-md, 14px); overflow: hidden; aspect-ratio: 4 / 4.2; background: var(--canvas-card); box-shadow: var(--shadow-sm); }
+.studio__portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+.studio__portrait figcaption { position: absolute; left: 14px; bottom: 14px; display: grid; gap: 2px; padding: 10px 14px; border-radius: 10px; background: rgba(247, 244, 238, 0.92); color: #1b1a17; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.studio__portrait figcaption b { font-family: var(--font-display); font-weight: 400; font-size: 1.1rem; }
+.studio__portrait figcaption span { font-size: 0.76rem; color: #55524b; }

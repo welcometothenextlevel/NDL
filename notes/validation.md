@@ -551,3 +551,4 @@ Business Profile and Search Console operations are outside this website update.
 - Order now: hero → ticker → numbers (18 sites, 5.0 on Google) → our work (18 live sites, My Massage Guy, Jolly Nail Printing and Bluetech added) → Google reviews (Google badge, link to profile) → client logo band (15 logos) → live showcase → offer → included → after launch → commitments → studio → sectors → FAQ → CTA.
 - All CTAs go to WhatsApp +61 488 894 068. French legal pages and avis.html redirect to /privacy and /reviews; every other old URL stays a noindex redirect to the home page. New English social image.
 - scripts/check-site.py rewritten for the English site. Checked at 1440 and 390 with puppeteer: no overflow, no console errors.
+- 2026-12-07 (b): founder photo added (images/amin.jpg, from the owner's profile.webp): portrait card in "The studio" and round avatar in the founder card; both fall back to the AH monogram if the file is missing.
