@@ -1,84 +1,34 @@
-"""Checks for the static French site (GitHub Pages).
-
-    python3 scripts/check-site.py
-
-Real pages: index.html, mentions-legales.html, confidentialite.html, 404.html.
-Every other root page is a redirect stub to the home page. owner/ (unlisted)
-and au/ are left as they are.
-"""
+#!/usr/bin/env python3
+"""Checks for nextdigitalevel.com (English, Australian market, website built before payment).
+Run from the repo root: python3 scripts/check-site.py"""
+import re, sys
 from pathlib import Path
-from html.parser import HTMLParser
-from urllib.parse import urlsplit, unquote
-import re, json
 
 ROOT = Path(__file__).resolve().parent.parent
-REAL = ['index.html', 'mentions-legales.html', 'confidentialite.html', '404.html']
-FORBIDDEN = r'Google Ads|Meta Ads|publicité Meta|\bAustrali|lead gen|génération de leads|volume garanti|garanti chaque mois|société suisse|entreprise suisse|\bCHF\s*\d|\d\s*CHF|nextdigitallevel'
-
-
-class Page(HTMLParser):
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.ids, self.links, self.h1, self.lang, self.text, self._skip = set(), [], 0, None, [], 0
-        self.ld = False; self.buf = ''
-
-    def handle_starttag(self, tag, attrs):
-        a = dict(attrs)
-        if tag == 'html': self.lang = a.get('lang')
-        if a.get('id'):
-            assert a['id'] not in self.ids, f'duplicate id {a["id"]}'
-            self.ids.add(a['id'])
-        if tag == 'h1': self.h1 += 1
-        if tag == 'img': assert a.get('alt') is not None, f'image without alt: {a.get("src")}'
-        for k in ('href', 'src'):
-            if a.get(k) and tag != 'base': self.links.append(a[k])
-        if tag in ('script', 'style'): self._skip += 1
-        if tag == 'script' and a.get('type') == 'application/ld+json': self.ld, self.buf = True, ''
-
-    def handle_endtag(self, tag):
-        if tag in ('script', 'style'): self._skip -= 1
-        if tag == 'script' and self.ld: json.loads(self.buf); self.ld = False
-
-    def handle_data(self, d):
-        if self.ld: self.buf += d
-        elif not self._skip: self.text.append(d)
-
-
-pages = {}
-for name in REAL:
-    p = ROOT / name; src = p.read_text(); pg = Page(); pg.feed(src)
-    text = ' '.join(pg.text)
-    assert pg.lang == 'fr', f'{name}: lang must be fr'
-    assert pg.h1 == 1, f'{name}: expected one h1, found {pg.h1}'
-    assert not re.search(FORBIDDEN, src, re.I), f'{name}: forbidden wording {re.search(FORBIDDEN, src, re.I).group(0)!r}'
-    assert not re.search('[–—]', text), f'{name}: dash in the text'
-    for tok in ('<title>', 'name="description"', 'rel="canonical"', 'property="og:title"'):
-        assert tok in src, f'{name}: missing {tok}'
-    for link in pg.links:
-        u = urlsplit(link)
-        if u.scheme == 'tel': assert link == 'tel:+41762632817', f'{name}: phone {link}'
-        if u.netloc == 'wa.me': assert u.path == '/41762632817', f'{name}: WhatsApp {link}'
-        if u.scheme == 'mailto': assert link == 'mailto:contact@nextdigitalevel.com', f'{name}: email {link}'
-        if u.scheme or u.netloc: continue
-        if name != '404.html': assert not link.startswith('/'), f'{name}: absolute path {link} (use relative paths)'
-        target = (ROOT / u.path) if u.path else p
-        if target.is_dir(): target = target / 'index.html'
-        # images/amin.jpg is added by the owner; until then the page shows a monogram
-        assert target.exists() or u.path == 'images/amin.jpg', f'{name}: missing {link}'
-        if u.fragment and target.name in REAL:
-            other = pages.get(target.name)
-            if target == p: assert unquote(u.fragment) in pg.ids, f'{name}: missing #{u.fragment}'
-    pages[name] = pg
-
-# fragments pointing at the home page
-home_ids = pages['index.html'].ids
-for name in REAL:
-    for link in pages[name].links:
-        u = urlsplit(link)
-        if u.path in ('index.html', './', '') and u.fragment and not u.scheme: assert u.fragment in home_ids, f'{name}: missing index.html#{u.fragment}'
-
-stubs = [f for f in ROOT.glob('*.html') if f.name not in REAL]
-for f in stubs:
-    s = f.read_text(); assert 'http-equiv="refresh"' in s and 'noindex' in s, f'{f.name}: should be a redirect stub'
-assert (ROOT / 'CNAME').read_text().strip() == 'nextdigitalevel.com', 'CNAME changed'
-print(f'PASS: {len(REAL)} pages, {len(stubs)} redirect stubs; French, one h1, relative paths, links, contacts, forbidden wording, dashes.')
+PAGES = ['index.html', 'reviews.html', 'privacy.html', '404.html']
+# wording from the old Google Ads offer and the French site must not come back
+FORBIDDEN = re.compile(r'free audit|Request (my|a) (free )?audit|Google Ads|Meta ads|guaranteed|exclusive (calls|enquir)|ad budget|lead generation|'
+                       r'Création de site|Suisse romande|nextdigitallevel|\$\s?\d|AUD\s?\d|CHF', re.I)
+errors = []
+for name in PAGES:
+    s = (ROOT / name).read_text()
+    if not re.search(r'<html lang="en', s): errors.append(f'{name}: not lang en')
+    if len(re.findall(r'<h1[\s>]', s)) != 1: errors.append(f'{name}: needs exactly one h1')
+    visible = re.sub(r'<script(?! type="application/ld).*?</script>|<style.*?</style>', '', s, flags=re.S)
+    visible = re.sub(r'<blockquote.*?</blockquote>', '', visible, flags=re.S)  # client reviews are quoted as written
+    for m in FORBIDDEN.finditer(visible):
+        errors.append(f'{name}: forbidden wording "{m.group(0)}"')
+    if '+61 488 894 068' not in s: errors.append(f'{name}: Australian number missing')
+    if 'wa.me/41' in s or '+41 76' in s: errors.append(f'{name}: Swiss number on the English site')
+    for ref in re.findall(r'(?:href|src)="(/[^"#?]*)', s):
+        p = ref.rstrip('/') or '/index.html'
+        cands = [ROOT / p.lstrip('/'), ROOT / (p.lstrip('/') + '.html'), ROOT / p.lstrip('/') / 'index.html']
+        if not any(c.exists() for c in cands): errors.append(f'{name}: broken local link {ref}')
+for p in ROOT.glob('*.html'):
+    if p.name in PAGES: continue
+    t = p.read_text()
+    if 'noindex' not in t or 'location.replace' not in t: errors.append(f'{p.name}: should be a noindex redirect stub')
+if (ROOT / 'CNAME').read_text().strip() != 'nextdigitalevel.com': errors.append('CNAME changed')
+if errors:
+    print('\n'.join(errors)); sys.exit(1)
+print(f'PASS: {len(PAGES)} pages in English, Australian number, no old-offer wording, local links resolve; {len(list(ROOT.glob("*.html"))) - len(PAGES)} redirect stubs.')

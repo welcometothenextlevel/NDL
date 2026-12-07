@@ -1,0 +1,43 @@
+/* v4 (Dec 2026): the scale.com-style site, in English, selling the website built before
+   payment. Small additions on top of style.css and motion.css: client logo band, Google
+   badges on the review score and summary, a site preview in the pull-apart stack. */
+
+/* Google logo inside buttons and badges */
+.g-logo { flex: none; width: 18px; height: 18px; }
+.ico--wa { width: 17px; height: 17px; }
+.btn .g-logo { margin-right: 2px; }
+
+/* hero review score: Google logo first */
+.rv-score--g { gap: 8px; }
+.rv-score--g .g-logo { width: 17px; height: 17px; }
+
+/* reviews summary: a Google label above the 5.0 */
+.rv-summary--g .rv-summary__g { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; color: var(--ink); }
+.rv-summary--g .rv-summary__g .g-logo { width: 22px; height: 22px; }
+.rv-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* pull-apart: the "audit" screen is now a preview of a client's site */
+.ui--shot { gap: 8px; }
+.ui__shot { width: 100%; flex: 1; min-height: 0; object-fit: cover; object-position: top; border-radius: 8px; box-shadow: 0 8px 20px -12px rgba(0, 0, 0, 0.4); }
+.ui__note .g-logo { width: 18px; height: 18px; }
+
+/* client logo band */
+.clients-band { padding-block: clamp(48px, 7vw, 88px); border-block: 1px solid var(--hairline); }
+.clients-band__h { display: grid; gap: 10px; margin: 0 0 clamp(26px, 4vw, 40px); font-family: var(--font-display); font-weight: 400; font-size: clamp(1.4rem, 3vw, 2.1rem); line-height: 1.15; color: var(--ink); max-width: 30ch; }
+.logo-marquee { display: flex; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+.logo-marquee__track { display: flex; align-items: center; flex: none; gap: clamp(44px, 6vw, 80px); margin: 0; padding: 0 clamp(22px, 3vw, 40px); list-style: none; animation: logo-run 55s linear infinite; }
+.logo-marquee:hover .logo-marquee__track { animation-play-state: paused; }
+.logo-marquee__track img { height: 48px; width: auto; max-width: none; filter: grayscale(1); opacity: 0.78; transition: filter 0.3s, opacity 0.3s; }
+.logo-marquee__track img:hover { filter: none; opacity: 1; }
+:root[data-theme="dark"] .logo-marquee__track img { filter: grayscale(1) brightness(0) invert(0.9); }
+:root[data-theme="dark"] .logo-marquee__track img:hover { filter: none; }
+@keyframes logo-run { to { transform: translateX(-100%); } }
+@media (max-width: 720px) { .logo-marquee__track img { height: 34px; } }
+@media (prefers-reduced-motion: reduce) {
+  .logo-marquee { -webkit-mask-image: none; mask-image: none; }
+  .logo-marquee__track { animation: none; flex-wrap: wrap; justify-content: center; row-gap: 24px; flex: 1; }
+  .logo-marquee__track[aria-hidden] { display: none; }
+}
+
+/* footer: two link columns now (the service and city lists are gone) */
+@media (min-width: 900px) { .footer__grid { grid-template-columns: 1.6fr 1fr 1.4fr; } }

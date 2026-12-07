@@ -1,15 +1,16 @@
 # Next Digital Level
 
-> Création de sites internet sur mesure pour les petites entreprises de Suisse romande (artisans, beauté, bien-être, services de proximité). Le site est créé avant tout paiement : le client paie seulement s’il lui plaît, en un seul paiement, sans frais mensuels ni annuels.
+> Custom websites for small businesses in Australia (trades, beauty, care and NDIS services, hospitality, shops). The website is built before the client pays anything: they pay only if they love it, in one payment, with no monthly or yearly fees.
 
-- Fondateur : Amin Hamdi. Basé en Suisse romande.
-- Inclus : design sur mesure, version mobile, bases du référencement Google, fiche Google Business Profile, hébergement.
-- Prix : discuté lors d’un court appel, après la présentation de l’aperçu.
-- Régions : Vaud, Genève, Fribourg, Valais, Neuchâtel, Jura.
-- Contact : +41 76 263 28 17 · WhatsApp https://wa.me/41762632817 · contact@nextdigitalevel.com · https://www.instagram.com/nextdigitalevel/
+- Founder: Amin Hamdi. Swiss web studio; most clients are in Australia.
+- Work: 18 live client websites, including Bluetech Sanitaire, Noosa Food & Coffee Co, Care United Group, My Massage Guy, Char’s Beauty Room, Trident Cross Marine Services, Jolly Nail Printing and Talofa Support Services.
+- Reviews: 5.0 out of 5 from 12 Google reviews.
+- Included: custom design, mobile first, Google search basics, Google Business Profile, hosting, changes after launch.
+- Price: agreed on a short call after the client has seen their preview. No price list.
+- Contact: +61 488 894 068 · WhatsApp https://wa.me/61488894068 · contact@nextdigitalevel.com · https://www.instagram.com/nextdigitalevel/
 
 ## Pages
 
-- [Accueil](https://nextdigitalevel.com/)
-- [Mentions légales](https://nextdigitalevel.com/mentions-legales.html)
-- [Confidentialité](https://nextdigitalevel.com/confidentialite.html)
+- [Home](https://nextdigitalevel.com/)
+- [Google reviews](https://nextdigitalevel.com/reviews)
+- [Privacy policy](https://nextdigitalevel.com/privacy)

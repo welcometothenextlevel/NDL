@@ -544,3 +544,10 @@ Business Profile and Search Console operations are outside this website update.
 - « Comment ça marche » is now a pinned three.js stage (js/loop3d.js): laptop (Bluetech), phone (Mama Africa), Google pin, gold coin. Drag to spin, click to open. Without WebGL it stays a plain list.
 - Globe switched to dark mode; logos shown as white silhouettes.
 - Checked with puppeteer at 375 / 768 / 1440 in FR and EN: no overflow, no script errors (only the known missing images/amin.jpg), no French left in EN mode, legal pages and 404 OK in both languages.
+
+## 2026-12-07 · v4: back to the scale.com-style design, all in English
+- Owner asked for the old scale.ai-like design, the whole site in English, with the work and the 5-star Google reviews emphasised. Answers: sell the current offer (website built before payment, one payment, no monthly fees), aim at Australia, +61 number.
+- Restored the cc510c2 design (pull-apart hero, chapters, ticker, showcase, ring, orbit, light/dark toggle) and rewrote every text for the new offer. Removed: Google Ads/Meta offer, free audit, guaranteed volume, partner badges, city section, mega menu, chat assistant (its knowledge base described the old offer).
+- Order now: hero → ticker → numbers (18 sites, 5.0 on Google) → our work (18 live sites, My Massage Guy, Jolly Nail Printing and Bluetech added) → Google reviews (Google badge, link to profile) → client logo band (15 logos) → live showcase → offer → included → after launch → commitments → studio → sectors → FAQ → CTA.
+- All CTAs go to WhatsApp +61 488 894 068. French legal pages and avis.html redirect to /privacy and /reviews; every other old URL stays a noindex redirect to the home page. New English social image.
+- scripts/check-site.py rewritten for the English site. Checked at 1440 and 390 with puppeteer: no overflow, no console errors.
