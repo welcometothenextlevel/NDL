@@ -28,7 +28,21 @@ for p in ROOT.glob('*.html'):
     if p.name in PAGES: continue
     t = p.read_text()
     if 'noindex' not in t or 'location.replace' not in t: errors.append(f'{p.name}: should be a noindex redirect stub')
+# US page (/us/): its own market, must never send visitors to the Australian site
+for name in ['us/index.html', 'us/privacy.html']:
+    s = (ROOT / name).read_text()
+    if '<html lang="en-US"' not in s: errors.append(f'{name}: not lang en-US')
+    if len(re.findall(r'<h1[\s>]', s)) != 1: errors.append(f'{name}: needs exactly one h1')
+    if re.search(r'\+61|wa\.me|\+41', s): errors.append(f'{name}: non-US phone or WhatsApp')
+    for ref in re.findall(r'<a [^>]*href="([^"]*)"', s):
+        if ref.startswith('/') or re.match(r'https?://(www\.)?nextdigitalevel\.com(/(?!us/)|/?$)', ref):
+            errors.append(f'{name}: links to the main site ({ref})')
+        elif not re.match(r'(https?:|mailto:|tel:|sms:|#|\[)', ref):
+            if not (ROOT / 'us' / ref.split('#')[0]).exists(): errors.append(f'{name}: broken link {ref}')
+    if 'location.replace' in s: errors.append(f'{name}: must not redirect')
+for name in PAGES:
+    if 'location.replace("/us/")' not in (ROOT / name).read_text(): errors.append(f'{name}: US time-zone redirect missing')
 if (ROOT / 'CNAME').read_text().strip() != 'nextdigitalevel.com': errors.append('CNAME changed')
 if errors:
     print('\n'.join(errors)); sys.exit(1)
-print(f'PASS: {len(PAGES)} pages in English, Australian number, no old-offer wording, local links resolve; {len(list(ROOT.glob("*.html"))) - len(PAGES)} redirect stubs.')
+print(f'PASS: {len(PAGES)} pages in English, Australian number, no old-offer wording, local links resolve; /us/ clean; {len(list(ROOT.glob("*.html"))) - len(PAGES)} redirect stubs.')

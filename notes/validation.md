@@ -552,3 +552,10 @@ Business Profile and Search Console operations are outside this website update.
 - All CTAs go to WhatsApp +61 488 894 068. French legal pages and avis.html redirect to /privacy and /reviews; every other old URL stays a noindex redirect to the home page. New English social image.
 - scripts/check-site.py rewritten for the English site. Checked at 1440 and 390 with puppeteer: no overflow, no console errors.
 - 2026-12-07 (b): founder photo added (images/amin.jpg, from the owner's profile.webp): portrait card in "The studio" and round avatar in the founder card; both fall back to the AH monogram if the file is missing.
+
+## 2026-12-07: US page at /us/
+- US detailer site copied from the next-digital-level-us repo into `us/` (all paths relative). Canonical, og:url and JSON-LD now point at https://nextdigitalevel.com/us/. The JSON-LD link to the main site was removed.
+- Main pages (index, reviews, privacy, 404) send visitors in America/*, US/*, Canada/* or Pacific/Honolulu time zones to /us/. Crawlers and Lighthouse are excluded by user agent. The code is GEO in build_en.py.
+- hreflang en-AU / en-US / x-default on / and /us/. /us/ and /us/privacy are in the sitemap.
+- check-site.py now also checks that /us/ never links to the main site and has no +61, +41 or WhatsApp.
+- Tested locally with puppeteer: Chicago, Los Angeles and Honolulu go to /us/; Zurich, Sydney and Googlebot stay on /. /us/ has no overflow at 360, 390, 768 or 1440.
