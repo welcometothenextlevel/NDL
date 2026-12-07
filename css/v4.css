@@ -40,4 +40,4 @@
 }
 
 /* footer: two link columns now (the service and city lists are gone) */
-@media (min-width: 900px) { .footer__grid { grid-template-columns: 1.6fr 1fr 1.4fr; } }
+@media (min-width: 1041px) { .site-footer .footer__grid { grid-template-columns: 1.6fr 1fr 1.4fr; } }
