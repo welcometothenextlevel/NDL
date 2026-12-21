@@ -91,6 +91,7 @@
     }).observe(region);
   });
   var WORK = [
+    { name: "Greenedge Fencing", cat: "Fencing & landscaping · Melbourne", url: "https://greenedgefencing.com.au/", img: "greenedge" },
     { name: "Immaculate Pool Services", cat: "Pool heating & equipment · Cobbitty, NSW", url: "https://immaculatepoolservices.com.au/", img: "immaculatepool" },
     { name: "Bluetech Sanitaire", cat: "Plumbing · Prilly, Switzerland", url: "https://bluetech-sarl.com/", img: "bluetech" },
     { name: "Noosa Food & Coffee Co", cat: "Roasted coffee & raw honey · Noosa, QLD", url: "https://noosafoodandcoffeeco.com.au/", img: "noosa" },
