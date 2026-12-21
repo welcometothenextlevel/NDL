@@ -91,26 +91,26 @@
     }).observe(region);
   });
   var WORK = [
-    { name: "Greenedge Fencing", cat: "Fencing & landscaping · Melbourne", url: "https://greenedgefencing.com.au/", img: "greenedge" },
-    { name: "Immaculate Pool Services", cat: "Pool heating & equipment · Cobbitty, NSW", url: "https://immaculatepoolservices.com.au/", img: "immaculatepool" },
-    { name: "Bluetech Sanitaire", cat: "Plumbing · Prilly, Switzerland", url: "https://bluetech-sarl.com/", img: "bluetech" },
-    { name: "Noosa Food & Coffee Co", cat: "Roasted coffee & raw honey · Noosa, QLD", url: "https://noosafoodandcoffeeco.com.au/", img: "noosa" },
-    { name: "Care United Group", cat: "NDIS provider · Auburn, Sydney", url: "https://www.cugndis.com.au/", img: "careunited" },
-    { name: "My Massage Guy", cat: "Remedial massage · Albury, NSW", url: "https://mymassageguy.com.au/", img: "mymassageguy" },
-    { name: "Char's Beauty Room", cat: "Beauty studio · Altona Meadows, VIC", url: "https://charsbeautyroom.com.au/", img: "charsbeautyroom" },
-    { name: "Jolly Nail Printing", cat: "Nail printing · Hoppers Crossing, VIC", url: "https://jollynailprinting.com.au/", img: "jollynail" },
-    { name: "Trident Cross Marine", cat: "Mobile boat detailing · Gold Coast", url: "https://tridentcrossmarineservices.com/", img: "trident" },
-    { name: "Talofa Support Services", cat: "NDIS services · Melbourne", url: "https://talofasupportservices.com.au/", img: "talofa" },
-    { name: "E&J Carpet Cleaning", cat: "Carpet cleaning · Liverpool & Fairfield, NSW", url: "https://ej-carpetcleaning.com/", img: "ejcarpet" },
-    { name: "Mama Africa Beauty", cat: "Braids & hair care · Payerne, Switzerland", url: "https://mamaafrica-beauty.ch/", img: "mamaafrica" },
-    { name: "GS Service Gotsevski", cat: "Painting & renovation · Puidoux, Switzerland", url: "https://welcometothenextlevel.github.io/GS-Service/", img: "gsservice" },
-    { name: "Just Quality Lawn Care", cat: "Lawn & garden · Melbourne", url: "https://welcometothenextlevel.github.io/justqualitylawncare/", img: "justquality" },
-    { name: "All In 1 Party World", cat: "Party hire · Victoria", url: "https://welcometothenextlevel.github.io/allin1partyworld/", img: "allin1" },
-    { name: "Christus Jewelry", cat: "Jewellery · online shop", url: "https://christusjewelry.com/", img: "christusjewelry" },
-    { name: "The Visa Centre", cat: "Migration agency", url: "https://welcometothenextlevel.github.io/thevisacentre/", img: "thevisacentre" },
-    { name: "Ortensia Wedding", cat: "Wedding planning", url: "https://welcometothenextlevel.github.io/ortensiawedding/", img: "ortensia" },
-    { name: "Citiport", cat: "Transport & booking", url: "https://welcometothenextlevel.github.io/citiport/", img: "citiport" },
-    { name: "Everest Badminton", cat: "Sports club", url: "https://welcometothenextlevel.github.io/badminton/", img: "everest" }
+    { name: "Greenedge Fencing", cat: "Fencing & landscaping · Melbourne", url: "https://greenedgefencing.com.au/", img: "greenedge", caseUrl: "/work/greenedge-fencing" },
+    { name: "Immaculate Pool Services", cat: "Pool heating & equipment · Cobbitty, NSW", url: "https://immaculatepoolservices.com.au/", img: "immaculatepool", caseUrl: "/work/immaculate-pool-services" },
+    { name: "Bluetech Sanitaire", cat: "Plumbing · Prilly, Switzerland", url: "https://bluetech-sarl.com/", img: "bluetech", caseUrl: "/work/bluetech-sanitaire" },
+    { name: "Noosa Food & Coffee Co", cat: "Roasted coffee & raw honey · Noosa, QLD", url: "https://noosafoodandcoffeeco.com.au/", img: "noosa", caseUrl: "/work/noosa-food-and-coffee" },
+    { name: "Care United Group", cat: "NDIS provider · Auburn, Sydney", url: "https://www.cugndis.com.au/", img: "careunited", caseUrl: "/work/care-united-group" },
+    { name: "My Massage Guy", cat: "Remedial massage · Albury, NSW", url: "https://mymassageguy.com.au/", img: "mymassageguy", caseUrl: "/work/my-massage-guy" },
+    { name: "Char's Beauty Room", cat: "Beauty studio · Altona Meadows, VIC", url: "https://charsbeautyroom.com.au/", img: "charsbeautyroom", caseUrl: "/work/chars-beauty-room" },
+    { name: "Jolly Nail Printing", cat: "Nail printing · Hoppers Crossing, VIC", url: "https://jollynailprinting.com.au/", img: "jollynail", caseUrl: "/work/jolly-nail-printing" },
+    { name: "Trident Cross Marine", cat: "Mobile boat detailing · Gold Coast", url: "https://tridentcrossmarineservices.com/", img: "trident", caseUrl: "/work/trident-cross-marine" },
+    { name: "Talofa Support Services", cat: "NDIS services · Melbourne", url: "https://talofasupportservices.com.au/", img: "talofa", caseUrl: "/work/talofa-support-services" },
+    { name: "E&J Carpet Cleaning", cat: "Carpet cleaning · Liverpool & Fairfield, NSW", url: "https://ej-carpetcleaning.com/", img: "ejcarpet", caseUrl: "/work/ej-carpet-cleaning" },
+    { name: "Mama Africa Beauty", cat: "Braids & hair care · Payerne, Switzerland", url: "https://mamaafrica-beauty.ch/", img: "mamaafrica", caseUrl: "/work/mama-africa-beauty" },
+    { name: "GS Service Gotsevski", cat: "Painting & renovation · Puidoux, Switzerland", url: "https://welcometothenextlevel.github.io/GS-Service/", img: "gsservice", caseUrl: "/work/gs-service" },
+    { name: "Just Quality Lawn Care", cat: "Lawn & garden · Melbourne", url: "https://welcometothenextlevel.github.io/justqualitylawncare/", img: "justquality", caseUrl: "/work/just-quality-lawn-care" },
+    { name: "All In 1 Party World", cat: "Party hire · Victoria", url: "https://welcometothenextlevel.github.io/allin1partyworld/", img: "allin1", caseUrl: "/work/all-in-1-party-world" },
+    { name: "Christus Jewelry", cat: "Jewellery · online shop", url: "https://christusjewelry.com/", img: "christusjewelry", caseUrl: "/work/christus-jewelry" },
+    { name: "The Visa Centre", cat: "Migration agency", url: "https://welcometothenextlevel.github.io/thevisacentre/", img: "thevisacentre", caseUrl: "/work/the-visa-centre" },
+    { name: "Ortensia Wedding", cat: "Wedding planning", url: "https://welcometothenextlevel.github.io/ortensiawedding/", img: "ortensia", caseUrl: "/work/ortensia-wedding" },
+    { name: "Citiport", cat: "Transport & booking", url: "https://welcometothenextlevel.github.io/citiport/", img: "citiport", caseUrl: "/work/citiport" },
+    { name: "Everest Badminton", cat: "Sports club", url: "https://welcometothenextlevel.github.io/badminton/", img: "everest", caseUrl: "/work/everest-badminton" }
   ];
   // Auto-scroll for the looping strips. A frame moves the strip by about half
   // a pixel and iOS Safari rounds scrollLeft to whole pixels, so adding to
@@ -139,8 +139,13 @@
       const card = document.createElement('article'); card.className = 'wcard';
       const monogram = item.name.split(' ').slice(0, 2).map(w => w[0]).join('');
       const host = item.url.replace(/^https?:\/\//, '').replace(/\/$/, '');
-      const label = (EN ? 'Visit the site ' : 'Voir le site ') + item.name + (EN ? ' (new tab)' : ' (nouvel onglet)');
-      card.innerHTML = `<a class="project-shot" href="${item.url}" target="_blank" rel="noopener noreferrer" draggable="false" aria-label="${label}"><div class="project-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>${host}</span></div><img src="/assets/work/${item.img}-sm.webp" srcset="/assets/work/${item.img}-sm.webp 720w, /assets/work/${item.img}.webp 1280w" sizes="(max-width: 720px) 78vw, 350px" width="720" height="500" loading="lazy" decoding="async" draggable="false" alt="Home page of the ${item.name} website"><span class="project-shot__num" aria-hidden="true">${monogram}</span><span class="project-shot__badge">Project ${String(index + 1).padStart(2, '0')}</span></a><div class="wcard__meta"><div><b>${item.name}</b><span>${item.cat}</span></div>${item.review ? `<a class="wcard__review" href="/reviews#${item.review}" draggable="false"><svg viewBox="0 0 20 20" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M10 1.8l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.7l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg>${EN ? 'Client review' : 'Avis client'}</a>` : ''}</div><div class="project-actions"><a href="${item.url}" target="_blank" rel="noopener noreferrer" draggable="false" aria-label="${label}">${EN ? 'Visit site' : 'Voir le site'} <svg class="ico" viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><button type="button" aria-expanded="false">${EN ? 'Live preview' : 'Aperçu en direct'}</button></div>`;
+      const caseUrl = item.caseUrl || item.url;
+      const external = !item.caseUrl;
+      const label = item.caseUrl
+        ? ((EN ? 'Read the case study for ' : 'Lire l’étude de cas ') + item.name)
+        : ((EN ? 'Visit the site ' : 'Voir le site ') + item.name + (EN ? ' (new tab)' : ' (nouvel onglet)'));
+      const shotAttrs = external ? ' target="_blank" rel="noopener noreferrer"' : '';
+      card.innerHTML = `<a class="project-shot" href="${caseUrl}"${shotAttrs} draggable="false" aria-label="${label}"><div class="project-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>${host}</span></div><img src="/assets/work/${item.img}-sm.webp" srcset="/assets/work/${item.img}-sm.webp 720w, /assets/work/${item.img}.webp 1280w" sizes="(max-width: 720px) 78vw, 350px" width="720" height="500" loading="lazy" decoding="async" draggable="false" alt="Home page of the ${item.name} website"><span class="project-shot__num" aria-hidden="true">${monogram}</span><span class="project-shot__badge">Project ${String(index + 1).padStart(2, '0')}</span></a><div class="wcard__meta"><div><b>${item.name}</b><span>${item.cat}</span></div>${item.review ? `<a class="wcard__review" href="/reviews#${item.review}" draggable="false"><svg viewBox="0 0 20 20" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M10 1.8l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.7l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg>${EN ? 'Client review' : 'Avis client'}</a>` : ''}</div><div class="project-actions"><a href="${caseUrl}"${shotAttrs} draggable="false" aria-label="${label}">${item.caseUrl ? (EN ? 'Case study' : 'Étude de cas') : (EN ? 'Visit site' : 'Voir le site')} <svg class="ico" viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><button type="button" aria-expanded="false">${EN ? 'Live preview' : 'Aperçu en direct'}</button></div>`;
       if (copy) { card.setAttribute('aria-hidden', 'true'); $$('a, button', card).forEach(el => { el.tabIndex = -1; }); }
       const toggle = $('button', card);
       toggle.addEventListener('click', () => {

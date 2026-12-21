@@ -1,0 +1,54 @@
+/* Inner Australian pages: service, industry, city, about, case studies. */
+
+.page-hero { padding-top: clamp(118px, 12vw, 158px); padding-bottom: clamp(36px, 5vw, 64px); }
+.page-hero .hero__inner { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; text-align: left; }
+.page-hero .hero__title { max-width: 18ch; }
+.page-hero .hero__lead { max-width: 62ch; }
+.page-hero .crumbs { margin-bottom: 4px; }
+
+.prose { max-width: 72ch; display: grid; gap: 16px; }
+.prose h2 { margin-top: 12px; }
+.prose p, .prose li { color: var(--body); }
+.prose ul { padding-left: 1.15em; display: grid; gap: 8px; }
+
+.work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.work-tile { display: flex; flex-direction: column; border: 1px solid var(--hairline); border-radius: var(--radius-md); overflow: hidden; background: var(--canvas-card); box-shadow: var(--shadow-sm); color: inherit; transition: transform 0.25s var(--ease-ui), box-shadow 0.25s var(--ease-ui); }
+.work-tile:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.work-tile img { width: 100%; height: auto; aspect-ratio: 720 / 500; object-fit: cover; object-position: top; background: var(--canvas-mid); }
+.work-tile__body { display: grid; gap: 6px; padding: 16px 18px 18px; }
+.work-tile__body b { font-family: var(--font-display); font-weight: 400; font-size: 1.2rem; color: var(--ink); }
+.work-tile__body span { font-size: 0.86rem; color: var(--body-mid); }
+.work-tile__go { margin-top: 6px; font-size: 0.82rem; color: var(--accent); }
+
+.case-shot { margin: 0; border: 1px solid var(--hairline); border-radius: var(--radius-md); overflow: hidden; background: var(--canvas-card); box-shadow: var(--shadow-sm); }
+.case-shot img { width: 100%; height: auto; display: block; }
+.case-meta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.case-meta div { padding: 18px 20px; border: 1px solid var(--hairline); border-radius: var(--radius-md); background: var(--canvas-card); }
+.case-meta b { display: block; font-family: var(--font-display); font-weight: 400; font-size: 1.15rem; color: var(--ink); }
+.case-meta span { font-size: 0.82rem; color: var(--body-mid); }
+
+.related { display: flex; flex-wrap: wrap; gap: 10px; }
+.related a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--hairline); border-radius: var(--radius-pill); background: var(--canvas-card); color: var(--ink); }
+.related a:hover { border-color: var(--accent); color: var(--accent); }
+
+.trust-au { padding-block: clamp(48px, 7vw, 88px); }
+.trust-au__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+.trust-au__card { padding: 20px; border: 1px solid var(--hairline); border-radius: var(--radius-md); background: var(--canvas-card); }
+.trust-au__card b { display: block; font-family: var(--font-display); font-weight: 400; font-size: 1.15rem; color: var(--ink); margin-bottom: 6px; }
+.trust-au__card span { font-size: 0.86rem; color: var(--body-mid); }
+.trust-au__links { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 22px; }
+.trust-au__links a { color: var(--accent); }
+
+.link-cloud { display: flex; flex-wrap: wrap; gap: 10px; }
+.link-cloud a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--hairline); border-radius: var(--radius-pill); color: var(--ink); background: var(--canvas-card); }
+.link-cloud a:hover { color: var(--accent); border-color: var(--accent); }
+
+@media (min-width: 1041px) {
+  .site-footer .footer__grid { grid-template-columns: 1.35fr 1fr 1fr 1fr 1.15fr; }
+}
+@media (max-width: 1040px) {
+  .work-grid, .case-meta, .trust-au__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .work-grid, .case-meta, .trust-au__grid { grid-template-columns: minmax(0, 1fr); }
+}
