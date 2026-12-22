@@ -38,11 +38,12 @@ BUSINESS = {
     "url": f"{SITE}/",
     "logo": f"{SITE}/assets/logo-mark-512.png",
     "image": f"{SITE}/assets/social-preview.png",
-    "description": "Custom websites for Australian small businesses. The site is built before you pay; one payment, no monthly fees.",
+    "description": "Custom websites for Australian small businesses. Built before you pay. General price $500 AUD. One payment, no monthly fees.",
     "telephone": "+61 488 894 068",
     "email": "contact@nextdigitalevel.com",
     "founder": {"@type": "Person", "name": "Amin Hamdi"},
     "areaServed": {"@type": "Country", "name": "Australia"},
+    "priceRange": "$500 AUD",
     "knowsLanguage": ["en", "fr"],
     "sameAs": [
         "https://www.instagram.com/nextdigitalevel/",
@@ -594,6 +595,12 @@ def service_schema(name, description, area, url):
         "provider": {"@id": f"{SITE}/#business"},
         "areaServed": area,
         "serviceType": "Website design",
+        "offers": {
+            "@type": "Offer",
+            "price": "500",
+            "priceCurrency": "AUD",
+            "description": "General price for a custom small-business website. Built before you pay; one payment if you love the site.",
+        },
     }
 
 
@@ -606,9 +613,9 @@ def build_core():
         ("What does a Next Digital Level website include?",
          "Custom design, a phone-first layout, Google search basics, Google Business Profile linking, hosting and security, and changes after launch. One payment covers the site. There are no monthly fees."),
         ("Do I pay before I see the website?",
-         "No. I build your website first and send you the link. You only pay if you love it. If it is not for you, you owe nothing."),
-        ("How is the price decided?",
-         "There is no public price list. The cost depends on the site: how many pages, which features, and how much copy to write. We talk about it on a short call after you have seen your preview, and before you pay anything."),
+         "No. I build your website first and send you the link. A custom small-business website is $500 AUD in general. You only pay if you love it. If it is not for you, you owe nothing."),
+        ("How much does a website cost?",
+         "A custom small-business website is $500 AUD in general. The site is built before you pay. You see the preview, then pay once only if you love it. There are no monthly fees."),
         ("Which Australian businesses do you work with?",
          "Small businesses that live on local clients: trades, beauty studios, NDIS and care providers, cafés, cleaners and shops, anywhere in Australia."),
     ]
@@ -652,23 +659,25 @@ def build_core():
     # cost guide
     cost_faqs = [
         ("How much does a small business website cost in Australia?",
-         "It depends on the site: how many pages, which features, and how much copy to write. Next Digital Level does not publish a fixed price list. You hear the price on a short call after you have seen your preview, in Australian dollars, and before you pay anything."),
+         "A custom small-business website from Next Digital Level is $500 AUD in general. The site is built before you pay. You see your preview live, then pay once only if you love it. There are no monthly or yearly website fees."),
         ("Do I pay a deposit before I see the site?",
          "No. The preview is built first. If you do not love the site, you pay nothing and owe nothing."),
         ("Are there monthly fees?",
          "No. You pay once. There are no monthly or yearly website fees. Hosting and security are included."),
         ("What changes the cost of a website?",
-         "The number of pages, whether copy needs to be written, extra features such as booking or a catalogue, and how much of the photography and content you already have."),
+         "The general price for a custom small-business website is $500 AUD. Scope can still vary with the number of pages, whether copy needs to be written, extra features such as booking or a catalogue, and how much of the photography and content you already have."),
         ("Is a cheap template website a better deal?",
          "A template can look fine on day one, then cost more in monthly platform fees, plugins and a site that does not match the business. A custom site built before you pay lets you judge the real thing first."),
     ]
     body = hero(
         "/ Website cost in Australia",
         "What a small business website<br><em>costs in Australia.</em>",
-        "There is no public price list here. I build your website first, you look at it, and we talk about the price in Australian dollars only if you want to go ahead.",
+        "A custom small-business website is $500 AUD in general. I build your website first, you look at it, and you only pay if you love it.",
         [("/", "Home"), (None, "Website cost in Australia")],
     )
     body += f"""<section class="section"><div class="container prose reveal">
+<h2 class="t-display-md">The general price</h2>
+<p>A custom small-business website from Next Digital Level is <strong>$500 AUD in general</strong>. That is the general price under the built-before-you-pay model: I build your site first, you see it live, and you pay once only if you love it. There are no monthly or yearly website fees.</p>
 <h2 class="t-display-md">Built before you pay</h2>
 <p>Most agencies ask for a deposit, then lock you into monthly fees before you have seen a single page. I do it the other way round. I build your site, you look at it on your phone, and you only pay if you love it. One payment. No monthly fees.</p>
 <h2 class="t-display-md">What’s included</h2>
@@ -681,7 +690,7 @@ def build_core():
 <li>Changes after launch by WhatsApp or email</li>
 </ul>
 <h2 class="t-display-md">What usually changes the cost</h2>
-<p>Australian small businesses rarely need the same site. A tradie who wants quote requests, a beauty studio that needs treatment pages, and an NDIS provider that must explain supports clearly will not land on the same scope. The usual cost factors are:</p>
+<p>The general price is $500 AUD. Australian small businesses rarely need the same site. A tradie who wants quote requests, a beauty studio that needs treatment pages, and an NDIS provider that must explain supports clearly will not land on the same scope. The usual scope factors are:</p>
 <ul>
 <li>How many pages the site needs</li>
 <li>How much copy has to be written</li>
@@ -696,28 +705,28 @@ def build_core():
 <tbody>
 <tr><th>DIY builder</th><td>A template you fill in yourself</td><td>Usually a monthly platform fee, plus your own time</td></tr>
 <tr><th>Typical agency</th><td>A proposal and a deposit</td><td>Deposit upfront, then often monthly fees</td></tr>
-<tr><th>Next Digital Level</th><td>Your finished preview, built first</td><td>One payment, only if you love it. No monthly fees</td></tr>
+<tr><th>Next Digital Level</th><td>Your finished preview, built first</td><td>$500 AUD in general. One payment, only if you love it. No monthly fees</td></tr>
 </tbody></table></div>
 <p class="t-body-sm">Swipe sideways to see the full comparison on a small screen.</p>
-<p>Every business is different, so the price is agreed on a short call after you have seen your site. Read the <a href="/website-design">website design service</a> for what is included, or look at <a href="/#work">live client sites</a>.</p>
+<p>The general price for a custom small-business website is $500 AUD. I still build the site first, so you can see it before you pay. Read the <a href="/website-design">website design service</a> for what is included, or look at <a href="/#work">live client sites</a>.</p>
 </div></section>
 <section class="section section--soft"><div class="container"><div class="faq-layout">
 <div class="sec-head reveal"><span class="eyebrow">/ Questions</span><h2 class="t-display-lg">Cost questions, answered simply.</h2></div>
 {faq_html(cost_faqs)}
 </div></div></section>
-{cta_band("See the site first.<br><em>Then we talk about cost.</em>", "Send me your business name. I build your site and show it to you, with no obligation.")}"""
+{cta_band("See the site first.<br><em>Then decide.</em>", "Send me your business name. I build your site and show it to you, with no obligation.")}"""
     schemas = [
         BUSINESS,
         crumbs_ld([("/", "Home"), ("/website-cost-australia", "Website cost in Australia")], "/website-cost-australia"),
         service_schema("Website cost guide for Australian small businesses",
-                       "How website cost works for Australian small businesses, with a built-before-you-pay preview and no public price list.",
+                       "A custom small-business website is $500 AUD in general, with a built-before-you-pay preview, one payment, and no monthly fees.",
                        AU, "/website-cost-australia"),
         faq_ld(cost_faqs),
     ]
     write_page("website-cost-australia.html", page(
         "/website-cost-australia",
         "Website cost in Australia for small businesses | Next Digital Level",
-        "How much a small business website costs in Australia. Built before you pay, one payment, no monthly fees, and no public price list. Cost factors, options and FAQs.",
+        "A custom small-business website in Australia is $500 AUD in general. Built before you pay, one payment, no monthly fees. Cost factors, options and FAQs.",
         "", body, schemas, "Website cost in Australia"))
 
     # about
@@ -793,7 +802,7 @@ INDUSTRIES = [
             ("Can the site show my service area?",
              "Yes. Trade sites usually need the suburbs or regions you cover, plus a clear call or quote button on every page."),
             ("Do I pay before I see the tradie website?",
-             "No. I build the site first. You only pay if you love it."),
+             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
         ],
     },
     {
@@ -818,7 +827,7 @@ INDUSTRIES = [
             ("Can the site show treatment results?",
              "Yes. Char’s Beauty Room, for example, presents treatments and client results on the live site."),
             ("Do I pay before I see the salon website?",
-             "No. I build the site first. You only pay if you love it."),
+             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
         ],
     },
     {
@@ -843,7 +852,7 @@ INDUSTRIES = [
             ("Can the site explain registration and supports?",
              "Yes. Care United Group’s live site, for example, explains registration, core supports and how to get in touch."),
             ("Do I pay before I see the NDIS website?",
-             "No. I build the site first. You only pay if you love it."),
+             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
         ],
     },
     {
@@ -868,7 +877,7 @@ INDUSTRIES = [
             ("Can a producer or café site sell or take enquiries?",
              "The site is built around the next step that suits the business: visit, order, call or message."),
             ("Do I pay before I see the hospitality website?",
-             "No. I build the site first. You only pay if you love it."),
+             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
         ],
     },
     {
@@ -893,7 +902,7 @@ INDUSTRIES = [
             ("Can the site list the suburbs we cover?",
              "Yes. E&J Carpet Cleaning’s live site lists Liverpool and Fairfield service areas so local clients can check coverage."),
             ("Do I pay before I see the cleaning website?",
-             "No. I build the site first. You only pay if you love it."),
+             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
         ],
     },
 ]
@@ -948,7 +957,7 @@ CITIES = [
             ("Do I need to meet in person in Melbourne?",
              "No. Most of the work happens by phone, WhatsApp or video call. You review the preview on your own phone."),
             ("Do I pay before I see the Melbourne website?",
-             "No. I build the site first. You only pay if you love it."),
+             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
         ],
     },
     {
@@ -968,7 +977,7 @@ CITIES = [
             ("Can a Sydney trade or NDIS site show service areas?",
              "Yes. Local sites usually name the suburbs or regions the business covers, with a clear call or enquiry action."),
             ("Do I pay before I see the Sydney website?",
-             "No. I build the site first. You only pay if you love it."),
+             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
         ],
     },
     {
@@ -988,7 +997,7 @@ CITIES = [
             ("Have you built a Queensland hospitality website?",
              "Yes. Noosa Food & Coffee Co in Noosa is a live client site for roasted coffee and raw honey."),
             ("Do I pay before I see the Gold Coast website?",
-             "No. I build the site first. You only pay if you love it."),
+             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
         ],
     },
 ]
@@ -1001,7 +1010,7 @@ def build_cities():
         body += f"""<section class="section"><div class="container prose reveal">
 <h2 class="t-display-md">Local client proof</h2>
 <p>{spec["copy"]}</p>
-<p>The work sits on the same offer as the rest of Australia: I build the website first, you look at it, and you only pay if you love it. See <a href="/website-design">website design</a> and <a href="/website-cost-australia">website cost in Australia</a>.</p>
+<p>The work sits on the same offer as the rest of Australia: a custom small-business website is $500 AUD in general. I build the website first, you look at it, and you only pay if you love it. See <a href="/website-design">website design</a> and <a href="/website-cost-australia">website cost in Australia</a>.</p>
 </div></section>
 <section class="section section--soft"><div class="container">
 <div class="sec-head reveal"><span class="eyebrow">/ Live work</span><h2 class="t-display-lg">Client sites from this city.</h2></div>
@@ -1136,40 +1145,95 @@ def write_sitemap():
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
-        lines.append(f"<url><loc>{SITE}{u}</loc><lastmod>2026-12-21</lastmod></url>")
+        lines.append(f"<url><loc>{SITE}{u}</loc><lastmod>2026-12-22</lastmod></url>")
     lines.append("</urlset>\n")
     (ROOT / "sitemap.xml").write_text("\n".join(lines), encoding="utf-8")
     print("wrote sitemap.xml", len(urls), "urls")
 
 
+def local_page_exists(url_path: str) -> bool:
+    rel = url_path.lstrip("/")
+    if not rel:
+        return (ROOT / "index.html").exists()
+    candidates = [
+        ROOT / rel,
+        ROOT / f"{rel}.html",
+        ROOT / rel / "index.html",
+    ]
+    return any(path.exists() for path in candidates)
+
+
 def write_llms():
-    text = """# Next Digital Level
+    pages = [
+        ("Home", "/"),
+        ("Website design", "/website-design"),
+        ("Website cost in Australia / pricing", "/website-cost-australia"),
+        ("About", "/about"),
+        ("Google reviews", "/reviews"),
+        ("Privacy policy", "/privacy"),
+    ]
+    industries = [
+        ("Tradie websites", "/tradie-websites"),
+        ("Beauty salon websites", "/beauty-salon-websites"),
+        ("NDIS provider websites", "/ndis-provider-websites"),
+        ("Café and hospitality websites", "/cafe-hospitality-websites"),
+        ("Cleaning business websites", "/cleaning-business-websites"),
+    ]
+    cities = [
+        ("Web design Melbourne", "/web-design-melbourne"),
+        ("Web design Sydney", "/web-design-sydney"),
+        ("Web design Gold Coast", "/web-design-gold-coast"),
+    ]
+    work = [(c["full"], f"/work/{c['slug']}") for c in CLIENTS]
+    missing = [
+        path
+        for _, path in pages + industries + cities + work
+        if not local_page_exists(path)
+    ]
+    if missing:
+        raise SystemExit("llms.txt links missing from the repo: " + ", ".join(missing))
 
-> Custom websites for small businesses in Australia (trades, beauty, care and NDIS services, hospitality, shops). The website is built before the client pays anything: they pay only if they love it, in one payment, with no monthly or yearly fees.
+    def links(items):
+        return "\n".join(f"- [{label}]({SITE}{path})" for label, path in items)
 
+    text = f"""# Next Digital Level
+
+> Custom websites for Australian small businesses — built before you pay. Clients see their custom site live before paying. The general price is $500 AUD.
+
+Next Digital Level ({SITE}/) builds custom websites for Australian small businesses. The site is built first; the client sees it live before paying.
+
+## Facts
+
+- Name: Next Digital Level
+- Website: {SITE}/
+- What we do: Custom websites for Australian small businesses — built before you pay (clients see their custom site live before paying).
+- Pricing: $500 AUD in general for a custom small-business website under the built-before-you-pay model. One payment, no monthly or yearly fees. You pay only if you love the site.
+- Industries served: Tradies, beauty salons, NDIS providers, cafes & hospitality, cleaning businesses, and local Australian service businesses.
+- Locations served: Australia-wide, including Melbourne, Sydney, Gold Coast, Brisbane, Perth, Adelaide, and regional Australia. Address: 475 Spencer St, West Melbourne VIC 3003, Australia.
+- Contact: contact@nextdigitalevel.com · phone +61 488 894 068 · WhatsApp https://wa.me/61488894068
 - Founder: Amin Hamdi. Swiss web studio; most clients are in Australia.
-- Work: 20 live client websites, including Greenedge Fencing & Landscaping, Immaculate Pool Services, Bluetech Sanitaire, Noosa Food & Coffee Co, Care United Group, My Massage Guy, Char’s Beauty Room, Trident Cross Marine Services, Jolly Nail Printing and Talofa Support Services.
-- Reviews: 5.0 out of 5 on Google.
 - Included: custom design, mobile first, Google search basics, Google Business Profile, hosting, changes after launch.
-- Price: agreed on a short call after the client has seen their preview. No price list.
-- Contact: +61 488 894 068 · WhatsApp https://wa.me/61488894068 · contact@nextdigitalevel.com · https://www.instagram.com/nextdigitalevel/
+- Reviews: 5.0 out of 5 on Google.
 
 ## Pages
 
-- [Home](https://nextdigitalevel.com/)
-- [Website design](https://nextdigitalevel.com/website-design)
-- [Website cost in Australia](https://nextdigitalevel.com/website-cost-australia)
-- [About](https://nextdigitalevel.com/about)
-- [Tradie websites](https://nextdigitalevel.com/tradie-websites)
-- [Beauty salon websites](https://nextdigitalevel.com/beauty-salon-websites)
-- [NDIS provider websites](https://nextdigitalevel.com/ndis-provider-websites)
-- [Café and hospitality websites](https://nextdigitalevel.com/cafe-hospitality-websites)
-- [Cleaning business websites](https://nextdigitalevel.com/cleaning-business-websites)
-- [Web design Melbourne](https://nextdigitalevel.com/web-design-melbourne)
-- [Web design Sydney](https://nextdigitalevel.com/web-design-sydney)
-- [Web design Gold Coast](https://nextdigitalevel.com/web-design-gold-coast)
-- [Google reviews](https://nextdigitalevel.com/reviews)
-- [Privacy policy](https://nextdigitalevel.com/privacy)
+{links(pages)}
+
+## Industries
+
+{links(industries)}
+
+## Cities
+
+{links(cities)}
+
+## Work
+
+{links(work)}
+
+## Optional
+
+- [Sitemap]({SITE}/sitemap.xml)
 """
     (ROOT / "llms.txt").write_text(text, encoding="utf-8")
     print("wrote llms.txt")
