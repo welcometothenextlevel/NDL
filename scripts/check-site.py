@@ -25,7 +25,7 @@ INDEXABLE = CORE[:-1] + [
 INDEXABLE += [str(p.relative_to(ROOT)) for p in sorted((ROOT / "work").glob("*/index.html"))]
 FORBIDDEN = re.compile(
     r"free audit|Request (my|a) (free )?audit|Google Ads|Meta ads|guaranteed|exclusive (calls|enquir)|ad budget|lead generation|"
-    r"Création de site|Suisse romande|nextdigitallevel|\$\s?\d|AUD\s?\d|CHF",
+    r"Création de site|Suisse romande|nextdigitallevel|CHF|no public price list|does not publish a fixed price list|there is no price list",
     re.I,
 )
 errors = []
@@ -158,8 +158,8 @@ try:
     ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     locs = [el.text for el in tree.findall("sm:url/sm:loc", ns)]
     lastmods = [el.text for el in tree.findall("sm:url/sm:lastmod", ns)]
-    if any(d != "2026-12-21" for d in lastmods):
-        errors.append("sitemap.xml: lastmod must be 2026-12-21")
+    if any(d != "2026-12-22" for d in lastmods):
+        errors.append("sitemap.xml: lastmod must be 2026-12-22")
     needed = [
         "https://nextdigitalevel.com/",
         "https://nextdigitalevel.com/reviews",
@@ -179,6 +179,42 @@ except ET.ParseError as exc:
 
 if (ROOT / "CNAME").read_text().strip() != "nextdigitalevel.com":
     errors.append("CNAME changed")
+
+robots = (ROOT / "robots.txt").read_text()
+for bot in [
+    "Googlebot",
+    "Bingbot",
+    "OAI-SearchBot",
+    "GPTBot",
+    "ChatGPT-User",
+    "PerplexityBot",
+    "ClaudeBot",
+    "Google-Extended",
+]:
+    if f"User-agent: {bot}" not in robots:
+        errors.append(f"robots.txt: missing User-agent {bot}")
+if "Sitemap: https://nextdigitalevel.com/sitemap.xml" not in robots:
+    errors.append("robots.txt: missing Sitemap")
+if "Allow: /" not in robots:
+    errors.append("robots.txt: missing Allow")
+
+llms = (ROOT / "llms.txt").read_text()
+for needle in [
+    "$500 AUD",
+    "https://nextdigitalevel.com/",
+    "contact@nextdigitalevel.com",
+    "+61 488 894 068",
+    "https://wa.me/61488894068",
+    "West Melbourne VIC 3003",
+    "/website-cost-australia",
+    "/work/greenedge-fencing",
+]:
+    if needle not in llms:
+        errors.append(f"llms.txt: missing {needle}")
+
+for name in ["index.html", "website-design.html", "website-cost-australia.html"]:
+    if "$500 AUD" not in (ROOT / name).read_text():
+        errors.append(f"{name}: missing $500 AUD general price")
 if errors:
     print("\n".join(errors))
     sys.exit(1)
