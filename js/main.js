@@ -432,3 +432,30 @@
   else { seen = true; set(true); }
   document.addEventListener('visibilitychange', function () { set(seen && !document.hidden); });
 })();
+
+/* Features orbit: the centre shows one feature at a time and moves on every few seconds.
+   The chips (and the orbiting icons) pick a feature directly. */
+(function () {
+  var forb = document.querySelector('[data-forb]');
+  if (!forb) return;
+  var sec = forb.closest('section');
+  var all = function (root, s) { return Array.prototype.slice.call(root.querySelectorAll(s)); };
+  var dots = all(forb, '.forb__dot'), feats = all(forb, '.forb__f'), chips = all(sec, '[data-forb-go]');
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var n = feats.length, i = 0, timer = null, seen = false;
+  function set(k) {
+    i = (k + n) % n;
+    [dots, feats, chips].forEach(function (list) { list.forEach(function (el, j) { el.classList.toggle('is-on', j === i); }); });
+    chips.forEach(function (c, j) { c.setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
+  }
+  function play(on) {
+    clearInterval(timer); timer = null;
+    forb.classList.toggle('is-paused', !on);
+    if (on && !reduced) timer = setInterval(function () { set(i + 1); }, 2600);
+  }
+  chips.forEach(function (c, j) { c.addEventListener('click', function () { set(j); play(seen); }); });
+  dots.forEach(function (d, j) { d.addEventListener('click', function () { set(j); play(seen); }); });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; play(seen && !document.hidden); }, { threshold: 0.15 }).observe(forb);
+  else { seen = true; play(true); }
+  document.addEventListener('visibilitychange', function () { play(seen && !document.hidden); });
+})();

@@ -259,3 +259,44 @@
   .aisec__pic { border-radius: 24px; padding: 14px; }
   .aichat { min-height: 478px; border-radius: 18px; }
 }
+
+/* ── Features: icons orbit a ring, the centre spotlights one feature at a time ── */
+.orbsec { background: var(--canvas); padding: clamp(40px, 6vw, 96px) 0 clamp(56px, 8vw, 120px); overflow: hidden; }
+.orbsec__in { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.orbsec__txt { display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
+.orbsec__h { margin: 0; font-family: var(--font-body); font-weight: 560; font-size: clamp(2.5rem, 4.9vw, 4.9rem); line-height: 1; letter-spacing: -0.052em; color: var(--ink); }
+.orbsec__lead { margin: 0; max-width: 32ch; font-size: clamp(1.1rem, 1rem + 0.5vw, 1.4rem); line-height: 1.45; color: var(--body-mid); }
+.orbsec__list { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.orbsec__chip { min-height: 40px; padding: 0 15px; border: 1px solid var(--hairline-strong); border-radius: 999px; background: transparent; font: inherit; font-size: 0.93rem; color: var(--ink); cursor: pointer; transition: background 0.3s, border-color 0.3s, color 0.3s; }
+.orbsec__chip:hover { border-color: var(--accent); }
+.orbsec__chip.is-on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.forb { --r: clamp(128px, 17vw, 232px); --d: 54px; position: relative; width: calc(var(--r) * 2 + var(--d)); height: calc(var(--r) * 2 + var(--d)); margin-inline: auto; display: grid; place-items: center; }
+.forb::before { content: ""; position: absolute; left: 50%; top: 50%; width: calc(var(--r) * 2); height: calc(var(--r) * 2); margin: calc(var(--r) * -1) 0 0 calc(var(--r) * -1); border: 1px solid var(--hairline-strong); border-radius: 50%; }
+.forb__dot { position: absolute; left: 50%; top: 50%; width: var(--d); height: var(--d); margin: calc(var(--d) / -2) 0 0 calc(var(--d) / -2); transform: rotate(var(--a)) translateY(calc(var(--r) * -1)) rotate(calc(var(--a) * -1)); animation: forbSpin 56s linear infinite; cursor: pointer; }
+.forb.is-paused .forb__dot { animation-play-state: paused; }
+.forb__dot > span { display: grid; place-items: center; width: 100%; height: 100%; border: 1px solid var(--hairline-strong); border-radius: 50%; background: var(--canvas-card, #fff); color: var(--body-mid); transition: transform 0.5s, border-color 0.5s, color 0.5s, box-shadow 0.5s; }
+.forb__dot svg { width: 42%; height: 42%; }
+.forb__dot.is-on > span { transform: scale(1.12); border-color: var(--accent); color: var(--accent); box-shadow: 0 0 0 5px rgba(11, 110, 79, 0.14); }
+@keyframes forbSpin {
+  from { transform: rotate(var(--a)) translateY(calc(var(--r) * -1)) rotate(calc(var(--a) * -1)); }
+  to { transform: rotate(calc(var(--a) + 360deg)) translateY(calc(var(--r) * -1)) rotate(calc(var(--a) * -1 - 360deg)); }
+}
+.forb__center { position: relative; width: min(280px, calc(var(--r) * 2 - var(--d) - 40px)); display: grid; text-align: center; }
+.forb__f { grid-area: 1 / 1; display: flex; flex-direction: column; align-items: center; gap: 10px; opacity: 0; transform: scale(0.95); transition: opacity 0.7s ease, transform 0.7s ease; }
+.forb__f.is-on { opacity: 1; transform: none; transition-delay: 0.15s; }
+.forb__badge { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 50%; background: var(--accent); color: #fff; }
+.forb__badge svg { width: 26px; height: 26px; }
+.forb__f b { font-family: var(--font-body); font-weight: 600; font-size: clamp(1.1rem, 1rem + 0.6vw, 1.5rem); line-height: 1.15; letter-spacing: -0.02em; color: var(--ink); }
+.forb__d { font-size: clamp(0.9rem, 0.86rem + 0.2vw, 1.02rem); line-height: 1.45; color: var(--body-mid); }
+@media (max-width: 900px) {
+  .orbsec__in { display: flex; flex-direction: column; align-items: stretch; gap: 24px; }
+  .orbsec__txt { display: contents; }
+  .orbsec__h { order: 1; font-size: clamp(2.6rem, 13vw, 4.4rem); }
+  .orbsec__lead { order: 2; }
+  .forb { order: 3; --r: min(38vw, 210px); --d: 44px; margin-block: 6px; }
+  .orbsec__list { order: 4; margin: 0; }
+  .orbsec__chip { min-height: 44px; }
+  .forb__badge { width: 50px; height: 50px; }
+  .forb__badge svg { width: 22px; height: 22px; }
+}
+@media (prefers-reduced-motion: reduce) { .forb__dot { animation: none; } .forb__f, .forb__dot > span, .orbsec__chip { transition: none; } }

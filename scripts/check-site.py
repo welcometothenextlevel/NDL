@@ -56,6 +56,8 @@ for name in INDEXABLE:
         errors.append(f"{name}: stray noindex")
     visible = re.sub(r'<script(?! type="application/ld).*?</script>|<style.*?</style>', "", s, flags=re.S)
     visible = re.sub(r"<blockquote.*?</blockquote>", "", visible, flags=re.S)
+    # the owner's own features list (2026-12-23) names his ads services; the old-offer wording stays banned everywhere else
+    visible = re.sub(r"<!-- features:owner -->.*?<!-- /features:owner -->", "", visible, flags=re.S)
     for m in FORBIDDEN.finditer(visible):
         errors.append(f'{name}: forbidden wording "{m.group(0)}"')
     if "+61 488 894 068" not in s:
