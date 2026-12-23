@@ -476,7 +476,8 @@
   }
   function play(on) {
     clearInterval(timer); timer = null;
-    if (on && auto && !reduced) timer = setInterval(function () { set(i + 1); }, 3500);
+    // it only moves by itself on wide screens, where the list keeps a fixed height; on phones a change would push the page
+    if (on && auto && !reduced && window.matchMedia('(min-width: 901px)').matches) timer = setInterval(function () { set(i + 1); }, 3500);
   }
   function pick(k) { auto = false; play(false); set(k); }
   pins.concat(tabs).forEach(function (el) {
