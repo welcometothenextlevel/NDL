@@ -1,47 +1,47 @@
 {
-  "type": "case",
-  "slug": "ortensia-wedding",
-  "title": "Ortensia Wedding website: marriage celebrant case study",
-  "description": "Ortensia is a civil marriage celebrant working with couples across Australia. Her one-page site covers her ceremonies, how she works and how to call.",
-  "lead": "Ortensia marries couples across Australia. She is a civil marriage celebrant, and her site is one page long.",
-  "business": [
-    {
-      "p": "Ortensia writes the ceremony and then conducts it. Her site says she is a registered civil marriage celebrant, authorised to legally marry couples in Australia. She is based in Australia and available for ceremonies across the country."
-    },
-    {
-      "p": "She offers Wedding Ceremonies, Elopements & Micro-Weddings, and Commitment Ceremonies. The site describes the first two as legal ceremonies. A commitment ceremony is different: it lets a couple \"celebrate your love without the paperwork\"."
-    }
-  ],
-  "needed": [
-    {
-      "p": "Couples need to know if she can legally marry them, and who writes the words. That gave me four things to put on her page:"
-    },
-    {
-      "ul": [
-        "The words \"civil marriage celebrant\" at the top, above her name, and again in the page title.",
-        "A statement that she is registered to marry couples.",
-        "The legal ceremonies kept apart from the commitment ceremony, which has no paperwork.",
-        "What happens between the first call and the wedding day."
-      ]
-    }
-  ],
-  "built": [
-    {
-      "p": "I put it all on a single page. She has three services and the site names no towns, so I made no extra service or area pages. The menu has four links: About, Services, How It Works and Contact. Each link scrolls down to its part of the page."
-    },
-    {
-      "p": "The services are on three cards, numbered I, II and III, with one sentence on each. Below the cards is a timeline in four steps. First there is a chat by phone or video. Ortensia writes the script next, and walks through it with the couple at a rehearsal. On the day, she guides them through the ceremony."
-    },
-    {
-      "p": "After that come the reasons to choose her: Fully Registered, 100% Personalised, and Calm & Professional. One line on the page reads \"No scripts from a binder\". She builds each script around the couple's own story."
-    },
-    {
-      "p": "To reach her, you ring. Her number is at the top of the page, in the contact section and in the footer, and a tap on any of them starts the call. The \"Book a Consultation\" button takes you down to the contact section. If you plan weddings or hire out party gear, I have a page on <a href=\"/wedding-event-websites\">wedding and event websites</a>."
-    }
-  ],
-  "live": "Tap \"How It Works\" in the menu and read the four steps, from the first chat to the wedding day.",
-  "cta": {
-    "title": "Do you marry couples for a living?<br><em>I'll build your page before you pay.</em>",
-    "lead": "Tell me which ceremonies you offer, how you write them and how far you travel. I will send you a preview to read through."
+ "type": "case",
+ "slug": "ortensia-wedding",
+ "title": "Ortensia Wedding website: marriage celebrant case study",
+ "description": "Ortensia is a civil marriage celebrant working with couples across Australia. Her one-page site covers her ceremonies, how she works and how to call.",
+ "lead": "Ortensia marries couples across Australia. She is a civil marriage celebrant, and her site is one page long.",
+ "business": [
+  {
+   "p": "Ortensia writes the ceremony and then conducts it. Her site says she is a registered civil marriage celebrant, authorised to legally marry couples in Australia. She is based in Australia and available for ceremonies across the country."
+  },
+  {
+   "p": "She offers Wedding Ceremonies, Elopements & Micro-Weddings, and Commitment Ceremonies. The site describes the first two as legal ceremonies. A commitment ceremony is different: it lets a couple \"celebrate your love without the paperwork\"."
   }
+ ],
+ "needed": [
+  {
+   "p": "Couples need to know if she can legally marry them, and who writes the words. That gave me four things to put on her page:"
+  },
+  {
+   "ul": [
+    "The words \"civil marriage celebrant\" at the top, above her name, and again in the page title.",
+    "A statement that she is registered to marry couples.",
+    "The legal ceremonies kept apart from the commitment ceremony, which has no paperwork.",
+    "What happens between the first call and the wedding day."
+   ]
+  }
+ ],
+ "built": [
+  {
+   "p": "I put it all on a single page. She has three services and the site names no towns, so I made no extra service or area pages. The menu has four links: About, Services, How It Works and Contact."
+  },
+  {
+   "p": "The services are on three cards, numbered I, II and III. Below the cards is a timeline in four steps. First there is a chat by phone or video. Ortensia writes the script next, and walks through it with the couple at a rehearsal. On the day, she guides them through the ceremony."
+  },
+  {
+   "p": "After that come the reasons to choose her: Fully Registered, 100% Personalised, and Calm & Professional. One line on the page reads \"No scripts from a binder\". She builds each script around the couple's own story."
+  },
+  {
+   "p": "To reach her, you ring. Her number is at the top of the page, in the contact section and in the footer, and a tap on any of them starts the call. The \"Book a Consultation\" button takes you down to the contact section. If you plan weddings or hire out party gear, I have a page on <a href=\"/wedding-event-websites\">wedding and event websites</a>."
+  }
+ ],
+ "live": "Tap \"How It Works\" in the menu and read the four steps, from the first chat to the wedding day.",
+ "cta": {
+  "title": "Do you marry couples for a living?<br><em>I'll build your page before you pay.</em>",
+  "lead": "Tell me which ceremonies you offer, how you write them and how far you travel. I will send you a preview to read through."
+ }
 }

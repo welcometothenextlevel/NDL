@@ -194,3 +194,7 @@
 .crow__body { grid-template-columns: minmax(0, 1fr); }
 .crow__links a, .case-live .btn { overflow-wrap: anywhere; }
 .case-live .btn { white-space: normal; }
+/* Four cards sit two by two, so none is left alone on its row */
+@media (min-width: 721px) { .hub-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Big headings: room for the tails of y, g and p inside the reveal mask */
+.js [data-split] .w { padding-bottom: 0.26em; margin-bottom: -0.26em; padding-inline: 0.06em; margin-inline: -0.06em; }

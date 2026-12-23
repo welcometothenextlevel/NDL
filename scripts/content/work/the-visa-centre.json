@@ -27,7 +27,7 @@
  ],
  "built": [
   {
-   "p": "I built a home page and three others: services, about and contact. All seven services are on the services page, numbered, with a list of what each one covers. Partner and family visas, for example, covers partner (onshore and offshore), prospective marriage, parent and child. Four cards on the home page link straight to the matching part of that page."
+   "p": "I built a home page and three others: services, about and contact. All seven services are on the services page, numbered, with a list of what each one covers. Partner and family visas, for example, covers partner (onshore and offshore), prospective marriage, parent and child."
   },
   {
    "p": "The home page has a short enquiry form. Its menu offers the seven services and \"Not sure yet\". The contact page has a longer form, which also asks for nationality and current visa. The \"Book a Consultation\" buttons lead there. Neither form sends anything by itself: the visitor's email app opens with the enquiry ready to send."
