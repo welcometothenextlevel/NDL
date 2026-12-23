@@ -459,3 +459,32 @@
   else { seen = true; play(true); }
   document.addEventListener('visibilitychange', function () { play(seen && !document.hidden); });
 })();
+
+/* Clients map: pins and city buttons show that city's businesses. It moves through
+   the cities by itself until the visitor picks one. */
+(function () {
+  var root = document.querySelector('[data-aumap]');
+  if (!root) return;
+  var all = function (s) { return Array.prototype.slice.call(root.querySelectorAll(s)); };
+  var pins = all('.aumap__pin'), tabs = all('.aumap__tab'), panels = all('.aumap__panel');
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var i = 0, timer = null, seen = false, auto = true;
+  function set(k) {
+    i = (k + pins.length) % pins.length;
+    [pins, tabs, panels].forEach(function (list) { list.forEach(function (el, j) { el.classList.toggle('is-on', j === i); }); });
+    tabs.forEach(function (t, j) { t.setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
+  }
+  function play(on) {
+    clearInterval(timer); timer = null;
+    if (on && auto && !reduced) timer = setInterval(function () { set(i + 1); }, 3500);
+  }
+  function pick(k) { auto = false; play(false); set(k); }
+  pins.concat(tabs).forEach(function (el) {
+    var k = +el.getAttribute('data-au');
+    el.addEventListener('click', function () { pick(k); });
+    if (el.classList.contains('aumap__pin')) el.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') pick(k); });
+  });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; play(seen && !document.hidden); }, { threshold: 0.2 }).observe(root);
+  else { seen = true; play(true); }
+  document.addEventListener('visibilitychange', function () { play(seen && !document.hidden); });
+})();
