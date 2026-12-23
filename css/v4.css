@@ -165,3 +165,36 @@
   .tour__screen { border-radius: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { .tour__cap, .tour__pane, .tour__mshot { transition: none; } }
+
+/* ── Google reviews: sideways carousel of Google-style cards ── */
+.greviews { background: var(--canvas); padding: clamp(40px, 6vw, 96px) 0 clamp(56px, 8vw, 120px); overflow: hidden; }
+.greviews__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px 40px; flex-wrap: wrap; }
+.greviews__h { margin: 0; font-family: var(--font-body); font-weight: 560; font-size: clamp(2.5rem, 4.9vw, 4.9rem); line-height: 1; letter-spacing: -0.052em; color: var(--ink); }
+.greviews__all { display: inline-flex; align-items: center; gap: 12px; padding: 6px 2px; color: var(--ink); text-decoration: none; }
+.greviews__all > span { display: flex; flex-direction: column; gap: 4px; font-size: 1.02rem; line-height: 1.1; }
+.greviews__all b { font-weight: 500; }
+.greviews__g { width: 34px; height: 34px; }
+.greviews__arrow { width: 18px; height: 18px; transition: transform 0.25s; }
+.greviews__all:hover .greviews__arrow { transform: translateX(3px); }
+.greviews__view { margin-top: clamp(28px, 4vw, 48px); padding-inline: max(20px, calc((100vw - 1152px) / 2)); scroll-padding-inline: 20px; }
+.greviews__rail { gap: 16px; padding-block: 6px 18px; }
+.gcard { flex: none; display: flex; flex-direction: column; gap: 12px; width: clamp(286px, 27vw, 372px); padding: 20px 20px 18px; border: 1px solid #dadce0; border-radius: 12px; background: #fff; color: #3c4043; font-family: Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 0.94rem; line-height: 1.5; text-decoration: none; box-shadow: 0 1px 2px rgba(60, 64, 67, 0.1); transition: box-shadow 0.25s, transform 0.25s; -webkit-user-drag: none; }
+.gcard:hover { box-shadow: 0 1px 3px rgba(60, 64, 67, 0.2), 0 6px 16px rgba(60, 64, 67, 0.14); transform: translateY(-2px); }
+.gcard__top { display: flex; align-items: center; gap: 12px; }
+.gcard__av { width: 40px; height: 40px; border-radius: 50%; flex: none; }
+.gcard__who { display: flex; flex-direction: column; min-width: 0; margin-right: auto; }
+.gcard__who b { font-weight: 500; font-size: 0.97rem; color: #202124; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gcard__who small { font-size: 0.8rem; color: #70757a; }
+.gcard__g { width: 22px; height: 22px; flex: none; align-self: flex-start; }
+.gcard__rate { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: #70757a; }
+.gcard__stars { display: inline-flex; gap: 1px; }
+.gcard__stars svg { width: 15px; height: 15px; fill: #fbbc04; }
+.gcard__text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 7; line-clamp: 7; overflow: hidden; }
+.gcard__foot { margin-top: auto; padding-top: 4px; display: flex; justify-content: space-between; gap: 12px; font-size: 0.8rem; color: #70757a; }
+.gcard__more { margin-left: auto; color: #1a73e8; font-weight: 500; }
+.gcard:hover .gcard__more { text-decoration: underline; }
+@media (max-width: 640px) {
+  .greviews__h { font-size: clamp(2.6rem, 13vw, 4.4rem); }
+  .gcard { width: min(82vw, 330px); }
+}
+@media (prefers-reduced-motion: reduce) { .gcard { transition: none; } }

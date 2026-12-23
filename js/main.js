@@ -267,6 +267,10 @@
     });
     window.addEventListener('pointerup', () => { pressed = false; dragging = false; view.classList.remove('is-dragging'); });
     view.addEventListener('dragstart', e => e.preventDefault());
+    // cards can be links: a drag must not open one
+    let draggedAt = 0;
+    window.addEventListener('pointerup', () => { if (dragging) draggedAt = Date.now(); }, true);
+    view.addEventListener('click', e => { if (Date.now() - draggedAt < 250) { e.preventDefault(); e.stopPropagation(); } }, true);
     const step = dir => view.scrollBy({ left: dir * (rail.firstElementChild.offsetWidth + 20), behavior: reduced.matches ? 'instant' : 'smooth' });
     view.addEventListener('keydown', e => {
       if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
@@ -380,4 +384,15 @@
   if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { inView = e[0].isIntersecting; play(inView && !document.hidden); }, { rootMargin: '0px 0px -10% 0px' }).observe(root);
   else { inView = true; play(true); }
   document.addEventListener('visibilitychange', function () { play(inView && !document.hidden); });
+})();
+
+/* Review dates: Google shows "2 months ago"; work it out from the month the review was left. */
+(function () {
+  var now = new Date();
+  Array.prototype.forEach.call(document.querySelectorAll('time[data-ago]'), function (t) {
+    var p = t.getAttribute('data-ago').split('-'), m = (now.getFullYear() - +p[0]) * 12 + (now.getMonth() + 1 - +p[1]);
+    if (m < 1) return;
+    var y = Math.floor(m / 12);
+    t.textContent = y >= 1 ? (y === 1 ? 'a year ago' : y + ' years ago') : (m === 1 ? 'a month ago' : m + ' months ago');
+  });
 })();
