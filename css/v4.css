@@ -112,21 +112,6 @@
   .hero2__rot, .hero2__w.is-on, .hero2__w.is-out { transition: none; }
 }
 
-/* ── How it works: three plain steps (replaces the video scene) ── */
-.steps-sec { padding-top: clamp(40px, 6vw, 80px); }
-.steps3 { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--hairline-strong); }
-.steps3__i { display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 3vw, 36px) clamp(20px, 2.6vw, 34px) 8px 0; }
-.steps3__i + .steps3__i { padding-left: clamp(20px, 2.6vw, 34px); border-left: 1px solid var(--hairline); }
-.steps3__n { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.08em; color: var(--gold-ink); }
-.steps3__h { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: clamp(1.35rem, 1.1rem + 0.8vw, 1.75rem); line-height: 1.15; color: var(--ink); }
-.steps3__i p { margin: 0; }
-.steps3__meta { margin-top: auto; padding-top: 10px; font-size: 0.86rem; font-weight: 500; color: var(--accent); }
-@media (max-width: 860px) {
-  .steps3 { grid-template-columns: 1fr; }
-  .steps3__i, .steps3__i + .steps3__i { padding: 24px 0 20px; border-left: 0; }
-  .steps3__i + .steps3__i { border-top: 1px solid var(--hairline); }
-}
-
 /* ── Sites we built: tabbed browser window + phone, each site scrolling ── */
 .tour { background: var(--canvas); padding: clamp(36px, 6vw, 96px) 0 clamp(64px, 9vw, 128px); }
 .tour__in { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
@@ -199,3 +184,30 @@
   .gcard { width: min(82vw, 330px); }
 }
 @media (prefers-reduced-motion: reduce) { .gcard { transition: none; } }
+
+/* ── How it works: the heading stays put, four cards stack over each other on scroll (CSS sticky only) ── */
+.how { background: var(--canvas); padding: clamp(48px, 7vw, 110px) 0 clamp(56px, 8vw, 120px); }
+.how__in { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+.how__side { position: sticky; top: clamp(120px, 24vh, 230px); display: flex; flex-direction: column; align-items: flex-start; gap: 22px; padding-bottom: 24px; }
+.how__h { margin: 0; font-family: var(--font-body); font-weight: 560; font-size: clamp(2.5rem, 4.9vw, 4.9rem); line-height: 1; letter-spacing: -0.052em; color: var(--ink); }
+.how__lead { margin: 0; max-width: 30ch; font-size: clamp(1.05rem, 1rem + 0.35vw, 1.25rem); line-height: 1.5; color: var(--body-mid); }
+.how__lead strong { display: block; margin-top: 8px; color: var(--ink); font-weight: 600; }
+.how__cards { list-style: none; margin: 0; padding: 0 0 clamp(40px, 12vh, 120px); }
+.how__card { position: sticky; top: calc(clamp(100px, 15vh, 150px) + var(--i) * 20px); display: flex; flex-direction: column; gap: 14px; min-height: clamp(300px, 44vh, 400px); margin: 0 0 26px; padding: clamp(24px, 3vw, 40px); border: 1px solid rgba(20, 17, 14, 0.12); border-radius: 26px; background: #fff; color: #14110e; box-shadow: 0 -10px 30px -18px rgba(20, 17, 14, 0.22), 0 30px 60px -40px rgba(20, 17, 14, 0.3); }
+.how__card:last-child { margin-bottom: 0; }
+.how__top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+.how__n { font-family: var(--font-body); font-weight: 560; font-size: clamp(3rem, 5vw, 4.6rem); line-height: 0.9; letter-spacing: -0.05em; color: var(--accent); }
+.how__of { font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8379; }
+.how__t { margin: clamp(6px, 1.4vw, 18px) 0 0; font-family: var(--font-body); font-weight: 560; font-size: clamp(1.6rem, 2.7vw, 2.5rem); line-height: 1.05; letter-spacing: -0.035em; color: inherit; }
+.how__p { margin: 0; max-width: 46ch; font-size: clamp(1rem, 0.96rem + 0.25vw, 1.14rem); line-height: 1.55; color: #5f5952; }
+.how__tag { margin-top: auto; align-self: flex-start; padding: 7px 14px; border-radius: 999px; background: rgba(11, 110, 79, 0.09); color: var(--accent-deep, #07503a); font-size: 0.86rem; font-weight: 500; }
+.how__card--live { background: var(--accent, #0b6e4f); border-color: transparent; color: #fff; }
+.how__card--live .how__n { color: var(--gold-soft, #e0bf52); }
+.how__card--live .how__of, .how__card--live .how__p { color: rgba(255, 255, 255, 0.82); }
+.how__card--live .how__tag { background: rgba(255, 255, 255, 0.16); color: #fff; }
+@media (max-width: 900px) {
+  .how__in { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+  .how__side { position: static; padding-bottom: 0; }
+  .how__h { font-size: clamp(2.6rem, 13vw, 4.4rem); }
+  .how__card { top: calc(88px + var(--i) * 14px); min-height: 300px; border-radius: 22px; margin-bottom: 20px; }
+}
