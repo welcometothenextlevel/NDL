@@ -1,0 +1,31 @@
+{
+  "type": "case",
+  "slug": "bluetech-sanitaire",
+  "title": "Bluetech Sanitaire website: Swiss plumber case study",
+  "description": "Bluetech Sanitaire is a plumber in Prilly, Switzerland. Its French website has four service pages, nine town pages and a three-step quote form.",
+  "lead": "Bluetech Sanitaire is a plumber in Prilly, Switzerland, about 2 km from Lausanne. It works across the canton of Vaud.",
+  "business": [
+    {"p": "The company was founded in Prilly in 2026. It installs, renovates, maintains and repairs sanitary plumbing: pipes, drains, toilets, showers and taps. Tiling is left to the customer's tiler."},
+    {"p": "Customers are private owners, tenants, shared buildings and property managers, from Nyon to Yverdon and from Morges to Montreux. The site gives the opening hours as 24 hours a day, seven days a week."}
+  ],
+  "needed": [
+    {"p": "A leak is urgent. A new bathroom is planned. Bluetech does both, and much of its pipework ends up behind a wall. So the site had to:"},
+    {"ul": [
+      "Make the phone number easy to find when a pipe leaks at night.",
+      "Give repairs, bathrooms, installations and maintenance a page each.",
+      "Name the towns it covers, and say the base is in Prilly.",
+      "Show the pipework that nobody sees once the tiles are on."
+    ]}
+  ],
+  "built": [
+    {"p": "The site has 24 pages, all in French. The four service pages each have photos, common questions and a short request form. The repairs page also says what to do before the plumber arrives: close the water, cut the power, protect the area and take photos."},
+    {"p": "Nine more pages are for towns, including Lausanne, Renens, Morges and Nyon. The Nyon page tells readers the company is not based there. Three advice pages cover a water leak, a toilet that keeps running, and swapping a bath for a shower."},
+    {"p": "The home page opens on a 3D brass manifold with a pressure gauge and a valve you can close. Further down is a finished bathroom, and you can look through its wall. Buttons switch the cold water, hot water and drainage pipes on or off. The site labels that view as a schematic."},
+    {"p": "The quote form on the contact page has three steps: type of job, property and timing, contact details. The visitor then sends the message by WhatsApp or email. The site stores none of it. For Australian trades I do the same work in English: see <a href=\"/tradie-websites\">websites for tradies</a>."}
+  ],
+  "live": "Close the valve at the top of the home page. The bathroom with the see-through wall is further down.",
+  "cta": {
+    "title": "Does your work end up behind a wall?<br><em>Put the photos on a website.</em>",
+    "lead": "Tell me your trade and the towns or suburbs you cover. Add a few photos taken before the plaster went on. I will build a preview."
+  }
+}

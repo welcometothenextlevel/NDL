@@ -5,12 +5,16 @@ Run from the repo root: python3 scripts/build-au-pages.py
 """
 from __future__ import annotations
 
+import datetime
+import html as _html
 import json
+import re
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://nextdigitalevel.com"
-V = "20261221"
+V = "20261223p"
 
 WA = (
     '<svg class="ico ico--wa" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">'
@@ -20,7 +24,7 @@ ARROW = (
     '<svg class="ico" viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">'
     '<path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>'
 )
-BRAND = """<a class="brand" href="/" aria-label="Next Digital Level — home">
+BRAND = """<a class="brand" href="/" aria-label="Next Digital Level, home">
       <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
         <rect width="32" height="32" rx="7.5" fill="#0b6e4f"></rect>
         <path d="M8 21.5 13.6 15.4 17.6 19.4 24 11" stroke="#f7f4ee" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -63,8 +67,6 @@ CLIENTS = [
         "city": "melbourne",
         "sector": "tradie",
         "au": True,
-        "overview": "Greenedge Fencing is a Melbourne fencing and landscaping business based in Tarneit and Epping. The live site presents Colorbond, timber paling, slat fencing, retaining walls, synthetic grass, concrete driveways and landscaping, with a quote path for homeowners across Melbourne.",
-        "built": "A custom trade website with service pages, recent job photos, service-area copy for Melbourne suburbs, and one-tap call and quote actions. Built for phones first, with the search basics in place so local clients can find the business.",
     },
     {
         "slug": "immaculate-pool-services",
@@ -77,8 +79,6 @@ CLIENTS = [
         "city": "sydney",
         "sector": "tradie",
         "au": True,
-        "overview": "Immaculate Pool Services is run from Cobbitty in Greater Sydney. Kyle supplies, installs and repairs pool equipment, heat pumps and pipework across Sydney, Wollongong, the Central Coast, Canberra and surrounding areas.",
-        "built": "A trade website that puts pool equipment, heating and plumbing first, with service areas, job photos, customer reviews from the business, and a quote request that can open WhatsApp. Designed so a pool owner on a phone can call or ask for a quote quickly.",
     },
     {
         "slug": "bluetech-sanitaire",
@@ -91,8 +91,6 @@ CLIENTS = [
         "city": None,
         "sector": "tradie",
         "au": False,
-        "overview": "Bluetech Sanitaire is a plumbing business in Prilly, Switzerland. It is one of the live client sites shown on the Next Digital Level homepage.",
-        "built": "A custom plumbing website with a strong visual presentation, service information and a clear path to get in touch. The homepage showcase can load the live site so visitors can try it.",
     },
     {
         "slug": "noosa-food-and-coffee",
@@ -105,8 +103,6 @@ CLIENTS = [
         "city": "gold-coast",
         "sector": "hospitality",
         "au": True,
-        "overview": "Noosa Food & Coffee Co is a Queensland hospitality business in Noosa, roasting coffee and selling raw honey. The live site is featured on the Next Digital Level homepage and in the work showcase.",
-        "built": "A hospitality website that presents the brand, the coffee and honey offer, and a simple way for visitors to get in touch or buy. Built to look right on a phone, which is how most café and producer sites are first opened.",
     },
     {
         "slug": "care-united-group",
@@ -119,8 +115,6 @@ CLIENTS = [
         "city": "sydney",
         "sector": "ndis",
         "au": True,
-        "overview": "Care United Group is a registered NDIS provider based in Auburn, supporting people with disability across Sydney. The live site explains registration, core supports, the wheelchair-accessible van, and how participants, families and support coordinators can get in touch.",
-        "built": "An NDIS provider website with plain-English service pages, registration details, opening hours, quote and phone actions, and copy written for participants, families and coordinators. Structured so the important facts are easy to find on a phone.",
     },
     {
         "slug": "my-massage-guy",
@@ -133,8 +127,6 @@ CLIENTS = [
         "city": None,
         "sector": None,
         "au": True,
-        "overview": "My Massage Guy is a remedial massage clinic in Albury, NSW. The live site is featured in the Next Digital Level homepage showcase.",
-        "built": "A clinic website that presents remedial massage, the Albury location and a clear booking or contact path. Built for phones first so local clients can call or enquire in one tap.",
     },
     {
         "slug": "chars-beauty-room",
@@ -147,8 +139,6 @@ CLIENTS = [
         "city": "melbourne",
         "sector": "beauty",
         "au": True,
-        "overview": "Char’s Beauty Room is a boutique skin and beauty studio in Altona Meadows, Melbourne, run by Charmayne Grech. The live site presents skin treatments, SHR hair removal, client results and a one-on-one studio experience. Charmayne left a five-star Google review of the website work.",
-        "built": "A beauty studio website with treatment pages, before-and-after results, Charmayne’s story, client comments and contact details. Designed so a client can understand the treatments and get in touch from a phone.",
     },
     {
         "slug": "jolly-nail-printing",
@@ -161,8 +151,6 @@ CLIENTS = [
         "city": "melbourne",
         "sector": "beauty",
         "au": True,
-        "overview": "Jolly Nail Printing is a press-on nail printing business in Hoppers Crossing, Victoria. The live site is part of the Next Digital Level Australian portfolio.",
-        "built": "A beauty retail website that shows the nail printing offer, the Hoppers Crossing location and a simple path to order or enquire. Built to look clear on a phone.",
     },
     {
         "slug": "trident-cross-marine",
@@ -175,8 +163,6 @@ CLIENTS = [
         "city": "gold-coast",
         "sector": "tradie",
         "au": True,
-        "overview": "Trident Cross Marine Services is a fully mobile boat detailing, antifouling and restoration business on the Gold Coast. The live site lists wash, detailing, cut and polish, gelcoat, paint, antifouling, ceramic protection and metal restoration, with quote and call actions.",
-        "built": "A marine trade website with service explanations, job photos and video, Gold Coast service-area copy, and one-tap call and quote actions. Built so a boat owner can see the work and get in touch from a phone.",
     },
     {
         "slug": "talofa-support-services",
@@ -189,8 +175,6 @@ CLIENTS = [
         "city": "melbourne",
         "sector": "ndis",
         "au": True,
-        "overview": "Talofa Support Services is an NDIS and support services provider in Melbourne. The live site is part of the Next Digital Level Australian portfolio and is named on the homepage work strip.",
-        "built": "A support-services website that presents the provider, the Melbourne location and a clear contact path for participants and families. Built so the essential information is easy to read on a phone.",
     },
     {
         "slug": "ej-carpet-cleaning",
@@ -203,8 +187,6 @@ CLIENTS = [
         "city": "sydney",
         "sector": "cleaning",
         "au": True,
-        "overview": "E&J Carpet Cleaning provides carpet, rug, upholstery, window, tile and grout cleaning across Liverpool, Fairfield and nearby suburbs. The live site lists service areas, residential and commercial work, and call or WhatsApp contact.",
-        "built": "A cleaning-business website with service pages, before-and-after style results, a long suburb list for Liverpool and Fairfield, and one-tap call and WhatsApp actions. Built for local search and for phones.",
     },
     {
         "slug": "mama-africa-beauty",
@@ -217,8 +199,6 @@ CLIENTS = [
         "city": None,
         "sector": "beauty",
         "au": False,
-        "overview": "Mama Africa Beauty is a braids and hair care studio in Payerne, Switzerland. It is shown on the Next Digital Level homepage alongside the Australian beauty clients.",
-        "built": "A beauty studio website presenting braids and hair care, with a clear path to get in touch. Included here because it is a live client site in the same portfolio.",
     },
     {
         "slug": "gs-service",
@@ -231,8 +211,6 @@ CLIENTS = [
         "city": None,
         "sector": "tradie",
         "au": False,
-        "overview": "GS Service Gotsevski is a painting and renovation business in Puidoux, Switzerland, shown in the Next Digital Level portfolio.",
-        "built": "A trade website presenting painting, façades and renovation, with a clear contact path. Included because it is a live client site in the homepage work strip.",
     },
     {
         "slug": "just-quality-lawn-care",
@@ -245,8 +223,6 @@ CLIENTS = [
         "city": "melbourne",
         "sector": "tradie",
         "au": True,
-        "overview": "Just Quality Lawn Care is a Melbourne lawn and garden business. The live site is part of the Next Digital Level portfolio and was listed on the earlier Australian landing page.",
-        "built": "A trade website presenting lawn and garden services for Melbourne clients, with a clear contact path and a layout that works on a phone.",
     },
     {
         "slug": "all-in-1-party-world",
@@ -259,8 +235,6 @@ CLIENTS = [
         "city": "melbourne",
         "sector": None,
         "au": True,
-        "overview": "All In 1 Party World is a party supplies and event hire business in Truganina, Victoria. The live site was checked and listed on the earlier Australian portfolio.",
-        "built": "A hire-business website presenting party supplies and event hire, with a clear path to enquire. Built to be easy to browse on a phone.",
     },
     {
         "slug": "christus-jewelry",
@@ -273,8 +247,6 @@ CLIENTS = [
         "city": None,
         "sector": None,
         "au": True,
-        "overview": "Christus Jewelry is a jewellery shop with a live website in the Next Digital Level portfolio. The homepage lists it as an online shop.",
-        "built": "A retail website presenting the jewellery range and a path to browse or enquire. Built to look clear on a phone.",
     },
     {
         "slug": "the-visa-centre",
@@ -282,13 +254,11 @@ CLIENTS = [
         "full": "The Visa Centre",
         "img": "thevisacentre",
         "url": "https://welcometothenextlevel.github.io/thevisacentre/",
-        "industry": "Migration agency",
+        "industry": "Migration consultancy",
         "location": "Australia",
         "city": None,
         "sector": None,
         "au": True,
-        "overview": "The Visa Centre is a migration agency with a live website in the Next Digital Level portfolio. It was listed on the earlier Australian landing page.",
-        "built": "A professional-services website presenting migration services and a clear contact path. Built so visitors can understand the offer and get in touch from a phone.",
     },
     {
         "slug": "ortensia-wedding",
@@ -296,13 +266,11 @@ CLIENTS = [
         "full": "Ortensia Wedding",
         "img": "ortensia",
         "url": "https://welcometothenextlevel.github.io/ortensiawedding/",
-        "industry": "Wedding planning",
+        "industry": "Marriage celebrant",
         "location": "Australia",
         "city": None,
         "sector": None,
         "au": True,
-        "overview": "Ortensia Wedding is a wedding planning business with a live website in the Next Digital Level homepage portfolio.",
-        "built": "A wedding-planning website presenting the service and a clear enquiry path, designed to look considered on a phone.",
     },
     {
         "slug": "citiport",
@@ -311,26 +279,22 @@ CLIENTS = [
         "img": "citiport",
         "url": "https://welcometothenextlevel.github.io/citiport/",
         "industry": "Transport and booking",
-        "location": "Australia",
+        "location": "Sydney, NSW",
         "city": None,
         "sector": None,
         "au": True,
-        "overview": "Citiport is a transport and booking business with a live website in the Next Digital Level homepage portfolio.",
-        "built": "A transport website presenting the service and a booking or contact path, built for phones first.",
     },
     {
         "slug": "everest-badminton",
         "name": "Everest Badminton",
         "full": "Everest Badminton",
         "img": "everest",
-        "url": "https://welcometothenextlevel.github.io/badminton/",
-        "industry": "Sports club",
-        "location": "Australia",
+        "url": "https://everestbadmintoncentre.com.au/",
+        "industry": "Badminton centre",
+        "location": "Campbellfield, Melbourne",
         "city": None,
         "sector": None,
         "au": True,
-        "overview": "Everest Badminton is a sports club with a live website in the Next Digital Level homepage portfolio.",
-        "built": "A club website presenting the sport, the club and a clear contact path, designed to work on a phone.",
     },
 ]
 
@@ -405,7 +369,7 @@ def work_tiles(clients):
     tiles = []
     for c in clients:
         tiles.append(
-            f'<a class="work-tile" href="/work/{c["slug"]}">'
+            f'<a class="work-tile" href="/work/{c["slug"]}/">'
             f'<img src="/assets/work/{c["img"]}-sm.webp" srcset="/assets/work/{c["img"]}-sm.webp 720w, /assets/work/{c["img"]}.webp 1280w" '
             f'sizes="(max-width: 720px) 92vw, 360px" width="720" height="500" loading="lazy" decoding="async" '
             f'alt="Home page of the {c["full"]} website, built by Next Digital Level">'
@@ -425,23 +389,81 @@ def cta_band(title, lead):
 </section>"""
 
 
+def nav_items():
+    """Main navigation. Guides appears once the guides section exists."""
+    items = [("/website-design", "Website design"), ("/#work", "Our work"), ("/website-cost-australia", "Pricing")]
+    if link_ok("/guides/"):
+        items.append(("/guides/", "Guides"))
+    return items + [("/reviews", "Reviews"), ("/about", "About"), ("/#faq", "FAQ")]
+
+
+def drawer_items():
+    items = [("/website-design", "Website design"), ("/#work", "Our work"), ("/website-cost-australia", "Pricing")]
+    items.append(("/industries", "Industries") if link_ok("/industries") else ("/tradie-websites", "Tradies"))
+    items.append(("/locations", "Locations") if link_ok("/locations") else ("/web-design-melbourne", "Melbourne"))
+    if link_ok("/guides/"):
+        items.append(("/guides/", "Guides"))
+    return items + [("/reviews", "Reviews"), ("/about", "About"), ("/#faq", "FAQ")]
+
+
+def nav_links_html():
+    return "".join(f'<a class="nav__link" href="{h}">{l}</a>' for h, l in nav_items())
+
+
+def drawer_links_html():
+    return "".join(f'<a class="drawer__link" href="{h}"><span>{i:02d}</span> {l}</a>' for i, (h, l) in enumerate(drawer_items(), 1))
+
+
 def chrome_header():
     return f"""<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
 <nav class="nav" aria-label="Main navigation">
 {BRAND}<span class="nav__sep" aria-hidden="true"></span>
-<div class="nav__links"><a class="nav__link" href="/website-design">Website design</a><a class="nav__link" href="/#work">Our work</a><a class="nav__link" href="/website-cost-australia">Pricing</a><a class="nav__link" href="/reviews">Reviews</a><a class="nav__link" href="/about">About</a><a class="nav__link" href="/#faq">FAQ</a>
+<div class="nav__links">{nav_links_html()}
 </div>
 <div class="nav__tools">{THEME_BTN}</div><a class="nav__phone" href="tel:+61488894068">+61 488 894 068</a><a class="btn btn--primary nav__cta" href="https://wa.me/61488894068" target="_blank" rel="noopener noreferrer" data-magnetic="">See my site for free {ARROW}</a><button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
 </nav>
 </header>
 <div class="drawer" id="drawer" inert="">
-<a class="drawer__link" href="/website-design"><span>01</span> Website design</a><a class="drawer__link" href="/#work"><span>02</span> Our work</a><a class="drawer__link" href="/website-cost-australia"><span>03</span> Pricing</a><a class="drawer__link" href="/reviews"><span>04</span> Reviews</a><a class="drawer__link" href="/about"><span>05</span> About</a><a class="drawer__link" href="/tradie-websites"><span>06</span> Tradies</a><a class="drawer__link" href="/web-design-melbourne"><span>07</span> Melbourne</a><a class="drawer__link" href="/#faq"><span>08</span> FAQ</a>
+{drawer_links_html()}
 <div class="drawer__foot">
 <a class="btn btn--primary btn--lg" href="https://wa.me/61488894068" target="_blank" rel="noopener noreferrer" data-magnetic="">{WA}See my site for free</a><a class="btn btn--ghost btn--lg" href="tel:+61488894068">Call +61 488 894 068{ARROW}</a><a class="tlink" href="mailto:contact@nextdigitalevel.com">contact@nextdigitalevel.com</a>
 <div class="drawer__tools">{THEME_BTN}</div>
 </div>
 </div>"""
+
+
+FOOT_SERVICES = [
+    ("/website-design", "Website design"),
+    ("/website-cost-australia", "Website cost in Australia"),
+    ("/guides/", "Guides"),
+    ("/about", "About"),
+    ("/reviews", "Google reviews"),
+    ("/#work", "Our work"),
+    ("/#faq", "FAQ"),
+]
+FOOT_INDUSTRIES = [
+    ("/tradie-websites", "Tradie websites"),
+    ("/beauty-salon-websites", "Beauty salon websites"),
+    ("/ndis-provider-websites", "NDIS provider websites"),
+    ("/cafe-hospitality-websites", "Café and hospitality"),
+    ("/cleaning-business-websites", "Cleaning businesses"),
+    ("/industries", "All industries"),
+]
+FOOT_LOCATIONS = [
+    ("/web-design-melbourne", "Melbourne"),
+    ("/web-design-sydney", "Sydney"),
+    ("/web-design-gold-coast", "Gold Coast"),
+    ("/locations", "All locations"),
+    ("/work/chars-beauty-room/", "Char’s Beauty Room"),
+    ("/work/care-united-group/", "Care United Group"),
+    ("/work/greenedge-fencing/", "Greenedge Fencing"),
+]
+
+
+def footer_list(items):
+    """Footer links; a page that is not built yet is left out."""
+    return "\n".join(f'<li><a href="{h}">{l}</a></li>' for h, l in items if link_ok(h))
 
 
 def chrome_footer():
@@ -452,40 +474,26 @@ def chrome_footer():
 {BRAND}<p class="t-body-sm">A Swiss web studio founded by Amin Hamdi. Websites for small businesses in Australia, built before you pay.</p><span class="pill pill--accent">Available 7 days a week</span>
 <p class="footer__swiss"><svg viewBox="0 0 32 32" width="18" height="18" aria-hidden="true"><rect width="32" height="32" rx="4" fill="#d52b1e"></rect><path d="M16 7v18M7 16h18" stroke="#fff" stroke-width="6"></path></svg><span>Designed and coded in Switzerland</span></p>
 <div class="footer__social">
-<a href="https://www.instagram.com/nextdigitalevel/" target="_blank" rel="noopener noreferrer" aria-label="Instagram — Next Digital Level"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"></rect><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"></circle><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"></circle></svg><span>Instagram</span></a>
-<a href="https://www.facebook.com/profile.php?id=61591099700363" target="_blank" rel="noopener noreferrer" aria-label="Facebook — Next Digital Level"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M14 8.5V6.8c0-.9.4-1.3 1.3-1.3H17V2h-2.6C11.6 2 10.5 3.6 10.5 6.3v2.2H8V12h2.5v10H14V12h2.7l.4-3.5H14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path></svg><span>Facebook</span></a>
+<a href="https://www.instagram.com/nextdigitalevel/" target="_blank" rel="noopener noreferrer" aria-label="Next Digital Level on Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"></rect><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"></circle><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"></circle></svg><span>Instagram</span></a>
+<a href="https://www.facebook.com/profile.php?id=61591099700363" target="_blank" rel="noopener noreferrer" aria-label="Next Digital Level on Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M14 8.5V6.8c0-.9.4-1.3 1.3-1.3H17V2h-2.6C11.6 2 10.5 3.6 10.5 6.3v2.2H8V12h2.5v10H14V12h2.7l.4-3.5H14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path></svg><span>Facebook</span></a>
 </div>
 </div>
 <div class="footer__col">
 <p class="footer__h">Services</p>
 <ul>
-<li><a href="/website-design">Website design</a></li>
-<li><a href="/website-cost-australia">Website cost in Australia</a></li>
-<li><a href="/about">About</a></li>
-<li><a href="/reviews">Google reviews</a></li>
-<li><a href="/#work">Our work</a></li>
-<li><a href="/#faq">FAQ</a></li>
+{footer_list(FOOT_SERVICES)}
 </ul>
 </div>
 <div class="footer__col">
 <p class="footer__h">Industries</p>
 <ul>
-<li><a href="/tradie-websites">Tradie websites</a></li>
-<li><a href="/beauty-salon-websites">Beauty salon websites</a></li>
-<li><a href="/ndis-provider-websites">NDIS provider websites</a></li>
-<li><a href="/cafe-hospitality-websites">Café and hospitality</a></li>
-<li><a href="/cleaning-business-websites">Cleaning businesses</a></li>
+{footer_list(FOOT_INDUSTRIES)}
 </ul>
 </div>
 <div class="footer__col">
-<p class="footer__h">Cities</p>
+<p class="footer__h">Locations</p>
 <ul>
-<li><a href="/web-design-melbourne">Melbourne</a></li>
-<li><a href="/web-design-sydney">Sydney</a></li>
-<li><a href="/web-design-gold-coast">Gold Coast</a></li>
-<li><a href="/work/chars-beauty-room">Char’s Beauty Room</a></li>
-<li><a href="/work/care-united-group">Care United Group</a></li>
-<li><a href="/work/greenedge-fencing">Greenedge Fencing</a></li>
+{footer_list(FOOT_LOCATIONS)}
 </ul>
 </div>
 <div class="footer__col">
@@ -622,17 +630,20 @@ def build_core():
     body = hero(
         "/ Website design",
         "Custom websites for<br><em>Australian small businesses.</em>",
-        "I design your new website first, with your photos, your services and your colours. You only pay if you love it: one payment, no monthly fees.",
+        "One custom site for your business, live on your own domain and linked to your Google Business Profile. I build it first. You pay once, and only if you love it.",
         [("/", "Home"), (None, "Website design")],
     )
     body += f"""<section class="section"><div class="container">
 <div class="sec-head reveal"><span class="eyebrow">/ What’s included</span><h2 class="t-display-lg">A site built to be found,<br><em>and to be called.</em></h2></div>
 <div class="grid grid--3 stagger">
-<article class="card"><span class="card__num">01</span><h3 class="t-display-sm">Custom design</h3><p class="t-body">Drawn for your business, in your colours, with your photos and your words. No ready-made template.</p></article>
-<article class="card"><span class="card__num">02</span><h3 class="t-display-sm">Built for phones first</h3><p class="t-body">Most of your clients find you on their phone. One tap to call, message or get directions.</p></article>
-<article class="card"><span class="card__num">03</span><h3 class="t-display-sm">Google search basics</h3><p class="t-body">Titles, descriptions, speed and page structure, plus your Google Business Profile linked to the site.</p></article>
+<article class="card"><span class="card__num">01</span><h3 class="t-display-sm">Custom design</h3><p class="t-body">No template with your logo dropped in. I lay out each page around your services, your photos and the colours you already use.</p></article>
+<article class="card"><span class="card__num">02</span><h3 class="t-display-sm">The phone version first</h3><p class="t-body">I design the small screen before the big one. The call, message and directions buttons sit where a thumb reaches.</p></article>
+<article class="card"><span class="card__num">03</span><h3 class="t-display-sm">Readable by Google</h3><p class="t-body">Each page gets its own title and description, loads fast and is structured so Google can tell what you do and where.</p></article>
+<article class="card"><span class="card__num">04</span><h3 class="t-display-sm">Google Business Profile</h3><p class="t-body">If you have a profile, I complete it and link it to the site. If you do not, I create it with you.</p></article>
+<article class="card"><span class="card__num">05</span><h3 class="t-display-sm">Put live and hosted</h3><p class="t-body">I publish the site on your domain with a secure connection and look after the hosting. Nothing technical lands on your desk.</p></article>
+<article class="card"><span class="card__num">06</span><h3 class="t-display-sm">Changes by message</h3><p class="t-body">A new photo, a new price, new opening hours: send it on WhatsApp or by email. What is included is agreed on the call.</p></article>
 </div>
-<p class="t-body" style="margin-top:28px">Read how the cost works on the <a href="/website-cost-australia">Australian website cost guide</a>, or see live work for <a href="/tradie-websites">tradies</a>, <a href="/beauty-salon-websites">beauty studios</a> and <a href="/ndis-provider-websites">NDIS providers</a>.</p>
+<p class="t-body lf-links" style="margin-top:28px">{inline('Read how the cost works on the <a href="/website-cost-australia">Australian website cost guide</a>, or see live work for <a href="/tradie-websites">tradies</a>, <a href="/beauty-salon-websites">beauty studios</a> and <a href="/ndis-provider-websites">NDIS providers</a>. Every <a href="/industries">industry</a> and <a href="/locations">location</a> I work in has its own page, and the <a href="/guides/">guides</a> answer the questions owners ask before they start.', "/website-design")}</p>
 </div></section>
 <section class="section section--soft"><div class="container">
 <div class="sec-head reveal"><span class="eyebrow">/ Recent work</span><h2 class="t-display-lg">Live Australian websites.</h2></div>
@@ -642,7 +653,7 @@ def build_core():
 <div class="sec-head reveal"><span class="eyebrow">/ Questions</span><h2 class="t-display-lg">Website design, answered simply.</h2></div>
 {faq_html(faqs)}
 </div></div></section>
-{cta_band("Your new website.<br><em>Before you pay a cent.</em>", "Send me your business name. I build your site and show it to you, with no obligation.")}"""
+{cta_band("Your new website.<br><em>Before you pay a cent.</em>", "Tell me what you do and where you work. The first thing you get back is your own site to look at.")}"""
     schemas = [
         BUSINESS,
         crumbs_ld([("/", "Home"), ("/website-design", "Website design")], "/website-design"),
@@ -652,82 +663,9 @@ def build_core():
     ]
     write_page("website-design.html", page(
         "/website-design",
-        "Website design for Australian small businesses | Next Digital Level",
+        "Website design for small businesses | Next Digital Level",
         "Custom website design for Australian small businesses. I build your site first and you only pay if you love it: one payment, no monthly fees.",
         "", body, schemas, "Website design for Australian small businesses"))
-
-    # cost guide
-    cost_faqs = [
-        ("How much does a small business website cost in Australia?",
-         "A custom small-business website from Next Digital Level is $500 AUD in general. The site is built before you pay. You see your preview live, then pay once only if you love it. There are no monthly or yearly website fees."),
-        ("Do I pay a deposit before I see the site?",
-         "No. The preview is built first. If you do not love the site, you pay nothing and owe nothing."),
-        ("Are there monthly fees?",
-         "No. You pay once. There are no monthly or yearly website fees. Hosting and security are included."),
-        ("What changes the cost of a website?",
-         "The general price for a custom small-business website is $500 AUD. Scope can still vary with the number of pages, whether copy needs to be written, extra features such as booking or a catalogue, and how much of the photography and content you already have."),
-        ("Is a cheap template website a better deal?",
-         "A template can look fine on day one, then cost more in monthly platform fees, plugins and a site that does not match the business. A custom site built before you pay lets you judge the real thing first."),
-    ]
-    body = hero(
-        "/ Website cost in Australia",
-        "What a small business website<br><em>costs in Australia.</em>",
-        "A custom small-business website is $500 AUD in general. I build your website first, you look at it, and you only pay if you love it.",
-        [("/", "Home"), (None, "Website cost in Australia")],
-    )
-    body += f"""<section class="section"><div class="container prose reveal">
-<h2 class="t-display-md">The general price</h2>
-<p>A custom small-business website from Next Digital Level is <strong>$500 AUD in general</strong>. That is the general price under the built-before-you-pay model: I build your site first, you see it live, and you pay once only if you love it. There are no monthly or yearly website fees.</p>
-<h2 class="t-display-md">Built before you pay</h2>
-<p>Most agencies ask for a deposit, then lock you into monthly fees before you have seen a single page. I do it the other way round. I build your site, you look at it on your phone, and you only pay if you love it. One payment. No monthly fees.</p>
-<h2 class="t-display-md">What’s included</h2>
-<ul>
-<li>Custom design, no template</li>
-<li>Built for phones first</li>
-<li>Google search basics: titles, descriptions, speed and page structure</li>
-<li>Google Business Profile linked to the site</li>
-<li>Hosting and security</li>
-<li>Changes after launch by WhatsApp or email</li>
-</ul>
-<h2 class="t-display-md">What usually changes the cost</h2>
-<p>The general price is $500 AUD. Australian small businesses rarely need the same site. A tradie who wants quote requests, a beauty studio that needs treatment pages, and an NDIS provider that must explain supports clearly will not land on the same scope. The usual scope factors are:</p>
-<ul>
-<li>How many pages the site needs</li>
-<li>How much copy has to be written</li>
-<li>Whether you already have photos of the work, the studio or the team</li>
-<li>Extra features, such as a catalogue, bookings or a longer service-area section</li>
-<li>Whether the site must replace an old domain and keep the same address</li>
-</ul>
-<h2 class="t-display-md">Comparing the usual options</h2>
-<div class="tbl-wrap"><table class="tbl">
-<caption>Typical website options for Australian small businesses</caption>
-<thead><tr><th>Option</th><th>What you see first</th><th>How you pay</th></tr></thead>
-<tbody>
-<tr><th>DIY builder</th><td>A template you fill in yourself</td><td>Usually a monthly platform fee, plus your own time</td></tr>
-<tr><th>Typical agency</th><td>A proposal and a deposit</td><td>Deposit upfront, then often monthly fees</td></tr>
-<tr><th>Next Digital Level</th><td>Your finished preview, built first</td><td>$500 AUD in general. One payment, only if you love it. No monthly fees</td></tr>
-</tbody></table></div>
-<p class="t-body-sm">Swipe sideways to see the full comparison on a small screen.</p>
-<p>The general price for a custom small-business website is $500 AUD. I still build the site first, so you can see it before you pay. Read the <a href="/website-design">website design service</a> for what is included, or look at <a href="/#work">live client sites</a>.</p>
-</div></section>
-<section class="section section--soft"><div class="container"><div class="faq-layout">
-<div class="sec-head reveal"><span class="eyebrow">/ Questions</span><h2 class="t-display-lg">Cost questions, answered simply.</h2></div>
-{faq_html(cost_faqs)}
-</div></div></section>
-{cta_band("See the site first.<br><em>Then decide.</em>", "Send me your business name. I build your site and show it to you, with no obligation.")}"""
-    schemas = [
-        BUSINESS,
-        crumbs_ld([("/", "Home"), ("/website-cost-australia", "Website cost in Australia")], "/website-cost-australia"),
-        service_schema("Website cost guide for Australian small businesses",
-                       "A custom small-business website is $500 AUD in general, with a built-before-you-pay preview, one payment, and no monthly fees.",
-                       AU, "/website-cost-australia"),
-        faq_ld(cost_faqs),
-    ]
-    write_page("website-cost-australia.html", page(
-        "/website-cost-australia",
-        "Website cost in Australia for small businesses | Next Digital Level",
-        "A custom small-business website in Australia is $500 AUD in general. Built before you pay, one payment, no monthly fees. Cost factors, options and FAQs.",
-        "", body, schemas, "Website cost in Australia"))
 
     # about
     body = hero(
@@ -741,7 +679,7 @@ def build_core():
 <div class="studio__copy reveal">
 <span class="eyebrow">/ The studio</span>
 <h2 class="t-display-lg">One person to talk to.</h2>
-<p class="t-body-lg">For 5 years Amin has been building websites that bring clients to small businesses, in Australia and in Switzerland: trades, beauty studios, care services, shops.</p>
+<p class="t-body-lg">Amin has built websites for small businesses for 5 years, in Australia and in Switzerland. His clients include fencers, pool technicians, beauty studios, NDIS providers and a coffee roaster in Noosa.</p>
 <p class="t-body">No salesperson, no middleman. Everything happens by phone, WhatsApp or video call, at a time that suits you. The Australian number is +61 488 894 068.</p>
 <div class="founder">
 <span class="founder__mono founder__mono--photo" aria-hidden="true"><img class="founder__img" src="/images/amin.jpg" alt="" width="160" height="160" loading="lazy" decoding="async" onerror="this.remove()">AH</span>
@@ -751,10 +689,10 @@ def build_core():
 </div>
 <div class="studio__tenets stagger">
 <figure class="studio__portrait reveal"><img src="/images/amin.jpg" alt="Amin Hamdi, founder of Next Digital Level" width="500" height="500" loading="lazy" decoding="async" onerror="this.closest('figure').remove()"><figcaption><b>Amin Hamdi</b><span>Founder · the person you talk to</span></figcaption></figure>
-<div class="tenet"><span class="tenet__n">I</span><b>Show, don’t promise</b><p>You see your website before you pay. The work speaks before the invoice does.</p></div>
+<div class="tenet"><span class="tenet__n">I</span><b>Build first</b><p>Amin would rather send you a finished site than a proposal. You judge the real thing.</p></div>
 <div class="tenet"><span class="tenet__n">II</span><b>Built for Australian small businesses</b><p>Trades, beauty, NDIS, cafés, cleaners and shops. Live client sites in Melbourne, Sydney, the Gold Coast and beyond.</p></div>
 <div class="tenet"><span class="tenet__n">III</span><b>One payment</b><p>No subscription and no lock-in. Your website belongs to you.</p></div>
-<div class="tenet"><span class="tenet__n">IV</span><b>Genuinely available</b><p>Phone, WhatsApp, email. Seven days a week, in English or French.</p></div>
+<div class="tenet"><span class="tenet__n">IV</span><b>Easy to reach</b><p>Call, message or email, any day of the week. He answers in English or French.</p></div>
 </div>
 </div>
 </div></section>
@@ -765,9 +703,9 @@ def build_core():
 <article class="card"><span class="card__num">02</span><h3 class="t-display-sm">We fine-tune it together</h3><p class="t-body">A short call to make it yours: a line to sharpen, a photo to swap, a colour to adjust.</p></article>
 <article class="card"><span class="card__num">03</span><h3 class="t-display-sm">Live, and found on Google</h3><p class="t-body">The site goes live on your own domain, linked to your Google Business Profile. You pay once, only if you love it.</p></article>
 </div>
-<p class="t-body" style="margin-top:28px">See <a href="/reviews">Google reviews</a>, <a href="/#work">live client sites</a> and the <a href="/website-design">website design service</a>.</p>
+<p class="t-body lf-links" style="margin-top:28px">{inline('See <a href="/reviews">Google reviews</a>, <a href="/#work">live client sites</a> and the <a href="/website-design">website design service</a>. I also write <a href="/guides/">plain guides</a> for owners who want to understand Google, domains and website costs before they spend anything.', "/about")}</p>
 </div></section>
-{cta_band("Talk to Amin.<br><em>See your site first.</em>", "Send me your business name. I build your site and show it to you, with no obligation.")}"""
+{cta_band("Talk to Amin.<br><em>See your site first.</em>", "Message me on WhatsApp or call. You deal with me directly, and you see your site before you decide anything.")}"""
     schemas = [
         BUSINESS,
         crumbs_ld([("/", "Home"), ("/about", "About")], "/about"),
@@ -775,331 +713,599 @@ def build_core():
     write_page("about.html", page(
         "/about",
         "About Next Digital Level | Websites built before you pay",
-        "Next Digital Level is a Swiss web studio founded by Amin Hamdi. Custom websites for Australian small businesses, built before you pay. One person to talk to.",
+        "Next Digital Level is a Swiss web studio founded by Amin Hamdi. Custom websites for Australian small businesses, built before you pay.",
         "", body, schemas, "About Next Digital Level"))
 
 
-INDUSTRIES = [
-    {
-        "file": "tradie-websites.html",
-        "path": "/tradie-websites",
-        "title": "Tradie websites for Australian trades | Next Digital Level",
-        "desc": "Websites for Australian tradies: fencing, pools, lawns, boat detailing and more. Built before you pay, with live client sites you can open today.",
-        "eyebrow": "/ Tradie websites",
-        "h1": "Your work shows.<br><em>Your clients call you.</em>",
-        "lead": "Fencers, pool technicians, lawn care and marine trades: put your services, your photos and your service area front and centre, then make it easy to call.",
-        "crumb": "Tradie websites",
-        "sector": "tradie",
-        "h2": "Built for trades that live on local jobs.",
-        "cards": [
-            ("Clear services", "Explain what you do, for which clients and in which suburbs. Visitors find the right service quickly."),
-            ("Real projects", "Your own photos and jobs show the work. The site organises them so they are easy to browse."),
-            ("Contact in one tap", "Direct calls and simple quote requests from a phone, so you never lose a client ready to get in touch."),
-        ],
-        "faqs": [
-            ("Do you build websites for tradies in Australia?",
-             "Yes. Live examples include Greenedge Fencing in Melbourne, Immaculate Pool Services in Cobbitty, Just Quality Lawn Care in Melbourne and Trident Cross Marine on the Gold Coast."),
-            ("Can the site show my service area?",
-             "Yes. Trade sites usually need the suburbs or regions you cover, plus a clear call or quote button on every page."),
-            ("Do I pay before I see the tradie website?",
-             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
-        ],
-    },
-    {
-        "file": "beauty-salon-websites.html",
-        "path": "/beauty-salon-websites",
-        "title": "Beauty salon websites in Australia | Next Digital Level",
-        "desc": "Websites for Australian beauty studios and salons. See live work for Char’s Beauty Room, Jolly Nail Printing and Mama Africa Beauty. Built before you pay.",
-        "eyebrow": "/ Beauty salon websites",
-        "h1": "The care of your salon.<br><em>From the first screen.</em>",
-        "lead": "Present your treatments, your style and the practical details. Make people want to get in touch, even when the salon is closed.",
-        "crumb": "Beauty salon websites",
-        "sector": "beauty",
-        "h2": "A salon site should feel like the studio.",
-        "cards": [
-            ("Your identity", "Your atmosphere and your own photos guide the design. The site stays true to the business."),
-            ("Treatments, clearly", "Clients should see what you offer, who it is for, and how to book or enquire."),
-            ("Phone first", "Most salon clients arrive from Instagram or Google on a phone. Contact has to be instant."),
-        ],
-        "faqs": [
-            ("Which beauty businesses have you built sites for?",
-             "Live examples include Char’s Beauty Room in Altona Meadows, Jolly Nail Printing in Hoppers Crossing, and Mama Africa Beauty in Payerne, Switzerland."),
-            ("Can the site show treatment results?",
-             "Yes. Char’s Beauty Room, for example, presents treatments and client results on the live site."),
-            ("Do I pay before I see the salon website?",
-             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
-        ],
-    },
-    {
-        "file": "ndis-provider-websites.html",
-        "path": "/ndis-provider-websites",
-        "title": "NDIS provider websites in Australia | Next Digital Level",
-        "desc": "Websites for Australian NDIS providers. See live work for Care United Group in Sydney and Talofa Support Services in Melbourne. Built before you pay.",
-        "eyebrow": "/ NDIS provider websites",
-        "h1": "Human services.<br><em>A clear presentation.</em>",
-        "lead": "Work with NDIS providers in Australia has to make services and contact details easy to understand for participants, families and support coordinators.",
-        "crumb": "NDIS provider websites",
-        "sector": "ndis",
-        "h2": "Plain English, and a clear way to enquire.",
-        "cards": [
-            ("Accessible language", "Services are presented simply, based on the information the provider gives us."),
-            ("Who it is for", "Participants, families and coordinators often arrive with different questions. The site should answer them without jargon."),
-            ("Easy contact", "Phone, quote request and location details stay visible, including on a phone."),
-        ],
-        "faqs": [
-            ("Which NDIS providers have you built sites for?",
-             "Live examples include Care United Group in Auburn, Sydney, and Talofa Support Services in Melbourne."),
-            ("Can the site explain registration and supports?",
-             "Yes. Care United Group’s live site, for example, explains registration, core supports and how to get in touch."),
-            ("Do I pay before I see the NDIS website?",
-             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
-        ],
-    },
-    {
-        "file": "cafe-hospitality-websites.html",
-        "path": "/cafe-hospitality-websites",
-        "title": "Café and hospitality websites in Australia | Next Digital Level",
-        "desc": "Websites for Australian cafés and hospitality businesses. See the live Noosa Food & Coffee Co site. Built before you pay, one payment, no monthly fees.",
-        "eyebrow": "/ Café and hospitality websites",
-        "h1": "Your café, your coffee,<br><em>easy to find.</em>",
-        "lead": "Hospitality sites have to show the product, the place and a simple next step, whether that is a visit, an order or a message.",
-        "crumb": "Café and hospitality websites",
-        "sector": "hospitality",
-        "h2": "Made for people deciding on a phone.",
-        "cards": [
-            ("The product first", "Coffee, honey, a menu or a venue: visitors should see what you offer before they scroll."),
-            ("Place and hours", "Hospitality clients want to know where you are and how to reach you."),
-            ("A clear next step", "Visit, order, call or message. One obvious action beats a crowded page."),
-        ],
-        "faqs": [
-            ("Have you built a hospitality website in Australia?",
-             "Yes. Noosa Food & Coffee Co in Noosa, Queensland, is a live client site for roasted coffee and raw honey."),
-            ("Can a producer or café site sell or take enquiries?",
-             "The site is built around the next step that suits the business: visit, order, call or message."),
-            ("Do I pay before I see the hospitality website?",
-             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
-        ],
-    },
-    {
-        "file": "cleaning-business-websites.html",
-        "path": "/cleaning-business-websites",
-        "title": "Cleaning business websites in Australia | Next Digital Level",
-        "desc": "Websites for Australian cleaning businesses. See the live E&J Carpet Cleaning site for Liverpool and Fairfield. Built before you pay.",
-        "eyebrow": "/ Cleaning business websites",
-        "h1": "Show the clean.<br><em>Make booking simple.</em>",
-        "lead": "Cleaning businesses win work when the services, the suburbs and the contact details are obvious on a phone.",
-        "crumb": "Cleaning business websites",
-        "sector": "cleaning",
-        "h2": "Local cleaning sites need suburbs and a call button.",
-        "cards": [
-            ("Services listed clearly", "Carpet, upholstery, windows, tiles: visitors should see the jobs you take."),
-            ("Suburbs you cover", "A cleaning site often lives or dies on whether the visitor’s suburb is named."),
-            ("Call or WhatsApp", "Most cleaning enquiries start on a phone. The contact action should be one tap away."),
-        ],
-        "faqs": [
-            ("Have you built a cleaning business website in Australia?",
-             "Yes. E&J Carpet Cleaning serves Liverpool, Fairfield and nearby suburbs, and the live site is in the portfolio."),
-            ("Can the site list the suburbs we cover?",
-             "Yes. E&J Carpet Cleaning’s live site lists Liverpool and Fairfield service areas so local clients can check coverage."),
-            ("Do I pay before I see the cleaning website?",
-             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
-        ],
-    },
-]
+# The industry, location, case study, guide and hub pages are built from scripts/content/*.json
+# by the long-form section further down (build_content).
 
 
-def build_industries():
-    for spec in INDUSTRIES:
-        clients = [c for c in CLIENTS if c["sector"] == spec["sector"]]
+# ════════════════════════════════════════════════════════════════════════════
+# Long-form pages: industry, location, case study, guide, cost guide and hubs.
+# The words live in scripts/content/**/*.json (format: scripts/content/README.md);
+# this section renders them with the site's own components.
+# ════════════════════════════════════════════════════════════════════════════
+
+CONTENT = ROOT / "scripts" / "content"
+TODAY = datetime.date.today().isoformat()
+MONTHS = ["January", "February", "March", "April", "May", "June", "July",
+          "August", "September", "October", "November", "December"]
+CLIENT_BY_SLUG = {c["slug"]: c for c in CLIENTS}
+SPECS = {}          # path -> spec, filled by load_content()
+DROPPED_LINKS = []  # (page, href) for links whose target does not exist yet
+
+# Short labels for the "related pages" pills.
+LABELS = {
+    "/website-design": "Website design",
+    "/website-cost-australia": "Website cost in Australia",
+    "/about": "About Amin",
+    "/reviews": "Google reviews",
+    "/industries": "All industries",
+    "/locations": "All locations",
+    "/guides/": "All guides",
+    "/tradie-websites": "Tradie websites",
+    "/beauty-salon-websites": "Beauty salon websites",
+    "/ndis-provider-websites": "NDIS provider websites",
+    "/cafe-hospitality-websites": "Café and hospitality websites",
+    "/cleaning-business-websites": "Cleaning business websites",
+    "/pool-service-websites": "Pool service websites",
+    "/massage-therapist-websites": "Massage therapist websites",
+    "/landscaping-lawn-care-websites": "Landscaping and lawn care websites",
+    "/online-shop-websites": "Online shop websites",
+    "/migration-agent-websites": "Migration agent websites",
+    "/wedding-event-websites": "Wedding and event websites",
+    "/web-design-melbourne": "Web design Melbourne",
+    "/web-design-sydney": "Web design Sydney",
+    "/web-design-gold-coast": "Web design Gold Coast",
+    "/web-design-werribee": "Web design Werribee",
+    "/web-design-tarneit": "Web design Tarneit",
+    "/web-design-altona": "Web design Altona",
+    "/web-design-noosa": "Web design Noosa",
+    "/web-design-albury": "Web design Albury",
+    "/web-design-macarthur": "Web design Macarthur",
+    "/web-design-western-sydney": "Web design Western Sydney",
+    "/guides/do-tradies-need-a-website": "Guide: do tradies need a website?",
+    "/guides/wix-vs-custom-website": "Guide: Wix or a custom website?",
+    "/guides/get-your-business-on-google-maps": "Guide: get on Google Maps",
+    "/guides/how-long-to-appear-on-google": "Guide: how long to appear on Google",
+    "/guides/register-com-au-domain": "Guide: register a .com.au domain",
+    "/guides/ndis-provider-website-checklist": "Guide: NDIS provider website checklist",
+    "/guides/google-shopping-free-listings-australia": "Guide: Google Shopping free listings",
+    "/guides/questions-to-ask-a-web-designer": "Guide: questions to ask a web designer",
+}
+
+# Pills at the foot of each page. Targets that are not built yet are skipped.
+RELATED = {
+    "/tradie-websites": ["/landscaping-lawn-care-websites", "/pool-service-websites", "/cleaning-business-websites", "/web-design-tarneit", "/web-design-macarthur", "/web-design-gold-coast", "/guides/do-tradies-need-a-website", "/guides/get-your-business-on-google-maps", "/website-cost-australia"],
+    "/beauty-salon-websites": ["/massage-therapist-websites", "/web-design-altona", "/web-design-werribee", "/guides/wix-vs-custom-website", "/guides/get-your-business-on-google-maps", "/website-cost-australia"],
+    "/ndis-provider-websites": ["/guides/ndis-provider-website-checklist", "/web-design-western-sydney", "/web-design-melbourne", "/guides/questions-to-ask-a-web-designer", "/website-cost-australia"],
+    "/cafe-hospitality-websites": ["/online-shop-websites", "/web-design-noosa", "/wedding-event-websites", "/guides/google-shopping-free-listings-australia", "/guides/get-your-business-on-google-maps", "/website-cost-australia"],
+    "/cleaning-business-websites": ["/web-design-western-sydney", "/web-design-sydney", "/tradie-websites", "/guides/get-your-business-on-google-maps", "/guides/how-long-to-appear-on-google", "/website-cost-australia"],
+    "/pool-service-websites": ["/tradie-websites", "/landscaping-lawn-care-websites", "/web-design-macarthur", "/web-design-sydney", "/guides/how-long-to-appear-on-google", "/guides/do-tradies-need-a-website"],
+    "/massage-therapist-websites": ["/beauty-salon-websites", "/web-design-albury", "/guides/get-your-business-on-google-maps", "/guides/wix-vs-custom-website", "/website-cost-australia"],
+    "/landscaping-lawn-care-websites": ["/tradie-websites", "/pool-service-websites", "/web-design-tarneit", "/web-design-melbourne", "/guides/do-tradies-need-a-website", "/guides/get-your-business-on-google-maps"],
+    "/online-shop-websites": ["/cafe-hospitality-websites", "/web-design-noosa", "/guides/google-shopping-free-listings-australia", "/guides/wix-vs-custom-website", "/website-cost-australia"],
+    "/migration-agent-websites": ["/ndis-provider-websites", "/website-design", "/guides/questions-to-ask-a-web-designer", "/guides/register-com-au-domain", "/website-cost-australia"],
+    "/wedding-event-websites": ["/web-design-tarneit", "/beauty-salon-websites", "/cafe-hospitality-websites", "/guides/questions-to-ask-a-web-designer", "/guides/wix-vs-custom-website"],
+    "/web-design-melbourne": ["/web-design-werribee", "/web-design-tarneit", "/web-design-altona", "/beauty-salon-websites", "/ndis-provider-websites", "/landscaping-lawn-care-websites", "/guides/get-your-business-on-google-maps"],
+    "/web-design-sydney": ["/web-design-western-sydney", "/web-design-macarthur", "/cleaning-business-websites", "/ndis-provider-websites", "/pool-service-websites", "/guides/how-long-to-appear-on-google"],
+    "/web-design-gold-coast": ["/web-design-noosa", "/tradie-websites", "/cafe-hospitality-websites", "/guides/do-tradies-need-a-website", "/guides/get-your-business-on-google-maps"],
+    "/web-design-werribee": ["/web-design-tarneit", "/web-design-altona", "/web-design-melbourne", "/beauty-salon-websites", "/guides/get-your-business-on-google-maps", "/guides/how-long-to-appear-on-google"],
+    "/web-design-tarneit": ["/web-design-werribee", "/web-design-melbourne", "/landscaping-lawn-care-websites", "/wedding-event-websites", "/tradie-websites", "/guides/do-tradies-need-a-website"],
+    "/web-design-altona": ["/web-design-werribee", "/web-design-melbourne", "/beauty-salon-websites", "/guides/get-your-business-on-google-maps", "/guides/wix-vs-custom-website"],
+    "/web-design-noosa": ["/web-design-gold-coast", "/cafe-hospitality-websites", "/online-shop-websites", "/guides/google-shopping-free-listings-australia", "/website-cost-australia"],
+    "/web-design-albury": ["/massage-therapist-websites", "/web-design-melbourne", "/web-design-sydney", "/guides/get-your-business-on-google-maps", "/guides/how-long-to-appear-on-google"],
+    "/web-design-macarthur": ["/web-design-sydney", "/web-design-western-sydney", "/pool-service-websites", "/tradie-websites", "/guides/how-long-to-appear-on-google"],
+    "/web-design-western-sydney": ["/web-design-sydney", "/web-design-macarthur", "/cleaning-business-websites", "/ndis-provider-websites", "/guides/ndis-provider-website-checklist", "/guides/get-your-business-on-google-maps"],
+    "/guides/do-tradies-need-a-website": ["/tradie-websites", "/landscaping-lawn-care-websites", "/pool-service-websites", "/website-cost-australia", "/guides/get-your-business-on-google-maps"],
+    "/guides/wix-vs-custom-website": ["/website-design", "/website-cost-australia", "/online-shop-websites", "/beauty-salon-websites", "/guides/questions-to-ask-a-web-designer"],
+    "/guides/get-your-business-on-google-maps": ["/web-design-melbourne", "/cleaning-business-websites", "/massage-therapist-websites", "/locations", "/guides/how-long-to-appear-on-google"],
+    "/guides/how-long-to-appear-on-google": ["/pool-service-websites", "/web-design-macarthur", "/web-design-western-sydney", "/beauty-salon-websites", "/guides/get-your-business-on-google-maps"],
+    "/guides/register-com-au-domain": ["/website-design", "/website-cost-australia", "/migration-agent-websites", "/guides/questions-to-ask-a-web-designer"],
+    "/guides/ndis-provider-website-checklist": ["/ndis-provider-websites", "/web-design-western-sydney", "/web-design-melbourne", "/guides/questions-to-ask-a-web-designer"],
+    "/guides/google-shopping-free-listings-australia": ["/online-shop-websites", "/cafe-hospitality-websites", "/web-design-noosa", "/guides/wix-vs-custom-website"],
+    "/guides/questions-to-ask-a-web-designer": ["/website-design", "/website-cost-australia", "/about", "/industries", "/guides/register-com-au-domain"],
+    "/website-cost-australia": ["/website-design", "/guides/wix-vs-custom-website", "/guides/register-com-au-domain", "/guides/questions-to-ask-a-web-designer", "/industries", "/locations"],
+    "/industries": ["/locations", "/guides/", "/website-design", "/website-cost-australia"],
+    "/locations": ["/industries", "/guides/", "/website-design", "/website-cost-australia"],
+    "/guides/": ["/industries", "/locations", "/website-design", "/website-cost-australia"],
+}
+
+# Industry and location pages each case study links to.
+CASE_LINKS = {
+    "greenedge-fencing": ["/tradie-websites", "/landscaping-lawn-care-websites", "/web-design-tarneit", "/web-design-melbourne"],
+    "immaculate-pool-services": ["/pool-service-websites", "/tradie-websites", "/web-design-macarthur", "/web-design-sydney"],
+    "bluetech-sanitaire": ["/tradie-websites"],
+    "noosa-food-and-coffee": ["/cafe-hospitality-websites", "/online-shop-websites", "/web-design-noosa"],
+    "care-united-group": ["/ndis-provider-websites", "/web-design-western-sydney", "/web-design-sydney"],
+    "my-massage-guy": ["/massage-therapist-websites", "/web-design-albury"],
+    "chars-beauty-room": ["/beauty-salon-websites", "/web-design-altona", "/web-design-melbourne"],
+    "jolly-nail-printing": ["/beauty-salon-websites", "/web-design-werribee", "/web-design-melbourne"],
+    "trident-cross-marine": ["/tradie-websites", "/web-design-gold-coast"],
+    "talofa-support-services": ["/ndis-provider-websites", "/web-design-melbourne"],
+    "ej-carpet-cleaning": ["/cleaning-business-websites", "/web-design-western-sydney", "/web-design-sydney"],
+    "mama-africa-beauty": ["/beauty-salon-websites"],
+    "gs-service": ["/tradie-websites"],
+    "just-quality-lawn-care": ["/landscaping-lawn-care-websites", "/tradie-websites", "/web-design-melbourne"],
+    "all-in-1-party-world": ["/wedding-event-websites", "/web-design-tarneit", "/web-design-melbourne"],
+    "christus-jewelry": ["/online-shop-websites"],
+    "the-visa-centre": ["/migration-agent-websites"],
+    "ortensia-wedding": ["/wedding-event-websites"],
+    "citiport": [],
+    "everest-badminton": [],
+}
+
+_TAG = re.compile(r"(<[^>]+>)")
+_A = re.compile(r'<a href="([^"]+)"([^>]*)>(.*?)</a>', re.S)
+
+
+def long_date(iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    return f"{d} {MONTHS[m - 1]} {y}"
+
+
+def smart(text):
+    """Curly apostrophes and quotes in the words, bare ampersands escaped. Tags are left alone."""
+    out = []
+    for part in _TAG.split(text):
+        if part.startswith("<") and part.endswith(">"):
+            out.append(part)
+            continue
+        part = re.sub(r"&(?!(?:[a-zA-Z]+|#\d+);)", "&amp;", part)
+        part = part.replace("'", "’")
+        part = re.sub(r'"([^"]*)"', "“\\1”", part)
+        out.append(part)
+    return "".join(out)
+
+
+def plain(text):
+    """The same words without tags, for structured data and the head."""
+    return re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", smart(text)))).strip()
+
+
+def attr(text):
+    return _html.escape(plain(text), quote=True)
+
+
+def rel_for(path):
+    """File a clean address is served from."""
+    if path == "/":
+        return "index.html"
+    if path.endswith("/"):
+        return path.strip("/") + "/index.html"
+    return path.lstrip("/") + ".html"
+
+
+def link_ok(href):
+    if not href.startswith("/"):
+        return True
+    path = href.split("#")[0].split("?")[0]
+    if path in SPECS or path == "/":
+        return True
+    rel = rel_for(path)
+    return (ROOT / rel).is_file()
+
+
+def inline(text, where=""):
+    """Words as HTML. An internal link to a page that is not built yet is shown as plain words."""
+    def sub(m):
+        href, rest, label = m.group(1), m.group(2), m.group(3)
+        if href.startswith("/"):
+            if link_ok(href):
+                return m.group(0)
+            DROPPED_LINKS.append((where, href))
+            return label
+        return f'<a href="{href}" target="_blank" rel="noopener noreferrer"{rest}>{label}</a>'
+    return _A.sub(sub, smart(text))
+
+
+def render_table(t, where):
+    head = t["head"]
+    cap = f'<caption>{inline(t["caption"], where)}</caption>' if t.get("caption") else ""
+    ths = "".join(f'<th scope="col">{inline(h, where)}</th>' for h in head)
+    rows = []
+    for row in t["rows"]:
+        cells = [f'<th scope="row">{inline(row[0], where)}</th>']
+        for label, cell in zip(head[1:], row[1:]):
+            cells.append(f'<td data-label="{attr(label)}">{inline(cell, where)}</td>')
+        rows.append("<tr>" + "".join(cells) + "</tr>")
+    note = f'<p class="lf-src">{inline(t["note"], where)}</p>' if t.get("note") else ""
+    return (f'<div class="tbl-wrap"><table class="tbl tbl--stack">{cap}<thead><tr>{ths}</tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div>{note}')
+
+
+def render_source(src):
+    return (f'<p class="lf-src">Source: <a href="{src["url"]}" target="_blank" rel="noopener noreferrer">{smart(src["name"])}</a>, '
+            f'checked {long_date(src["checked"])}.</p>')
+
+
+def render_blocks(blocks, where):
+    out = []
+    for b in blocks:
+        if "p" in b:
+            out.append(f'<p>{inline(b["p"], where)}</p>')
+        elif "h3" in b:
+            out.append(f'<h3>{inline(b["h3"], where)}</h3>')
+        elif "ul" in b:
+            out.append("<ul>" + "".join(f"<li>{inline(x, where)}</li>" for x in b["ul"]) + "</ul>")
+        elif "ol" in b:
+            out.append("<ol>" + "".join(f"<li>{inline(x, where)}</li>" for x in b["ol"]) + "</ol>")
+        elif "table" in b:
+            out.append(render_table(b["table"], where))
+        elif "note" in b:
+            out.append(f'<p class="lf-note">{inline(b["note"], where)}</p>')
+        elif "source" in b:
+            out.append(render_source(b["source"]))
+        else:
+            raise SystemExit(f"{where}: unknown block {list(b)}")
+    return "\n".join(out)
+
+
+def lf_head(sec, where, size="lg"):
+    eye = f'<span class="eyebrow">{smart(sec["eyebrow"])}</span>' if sec.get("eyebrow") else ""
+    intro = f'<p class="t-body-lg">{inline(sec["intro"], where)}</p>' if sec.get("intro") else ""
+    return f'<div class="sec-head reveal">{eye}<h2 class="t-display-{size}">{smart(sec["h2"])}</h2>{intro}</div>'
+
+
+def lf_section(inner, soft=False, extra=""):
+    cls = "section section--lf" + (" section--soft" if soft else "") + (f" {extra}" if extra else "")
+    return f'<section class="{cls}"><div class="container">\n{inner}\n</div></section>\n'
+
+
+def client_row(item, where):
+    c = CLIENT_BY_SLUG[item["slug"]]
+    href = f'/work/{c["slug"]}/'
+    host = c["url"].replace("https://", "").replace("www.", "").rstrip("/")
+    return (
+        f'<article class="crow">'
+        f'<a class="crow__shot" href="{href}" aria-label="{attr(c["full"])} case study">'
+        f'<img src="/assets/work/{c["img"]}-sm.webp" srcset="/assets/work/{c["img"]}-sm.webp 720w, /assets/work/{c["img"]}.webp 1280w" '
+        f'sizes="(max-width: 820px) 92vw, 440px" width="720" height="500" loading="lazy" decoding="async" '
+        f'alt="Home page of the {attr(c["full"])} website"></a>'
+        f'<div class="crow__body"><p class="crow__meta">{smart(c["industry"])} · {smart(c["location"])}</p>'
+        f'<h3 class="t-display-sm">{smart(c["full"])}</h3>'
+        f'<div class="prose">{render_blocks(item["body"], where)}</div>'
+        f'<p class="crow__links"><a class="tlink" href="{href}">Read the case study</a>'
+        f'<a class="tlink" href="{c["url"]}" target="_blank" rel="noopener noreferrer">{host}</a></p></div></article>'
+    )
+
+
+def render_section(sec, where, soft):
+    kind = sec["kind"]
+    if kind == "text":
+        inner = f'<div class="split">{lf_head(sec, where)}<div class="prose">\n{render_blocks(sec["body"], where)}\n</div></div>'
+    elif kind == "cards":
+        n = len(sec["cards"])
+        cols = {2: 2, 4: 2}.get(n, 3)
         cards = "".join(
-            f'<article class="card"><span class="card__num">0{i}</span><h3 class="t-display-sm">{t}</h3><p class="t-body">{p}</p></article>'
-            for i, (t, p) in enumerate(spec["cards"], 1)
+            f'<article class="card"><span class="card__num">{i:02d}</span><h3 class="t-display-sm">{smart(c["h"])}</h3>'
+            f'<p class="t-body">{inline(c["p"], where)}</p></article>'
+            for i, c in enumerate(sec["cards"], 1)
         )
-        body = hero(spec["eyebrow"], spec["h1"], spec["lead"], [("/", "Home"), (None, spec["crumb"])])
-        body += f"""<section class="section"><div class="container">
-<div class="sec-head reveal"><span class="eyebrow">/ The essentials</span><h2 class="t-display-lg">{spec["h2"]}</h2></div>
-<div class="grid grid--3 stagger">{cards}</div>
-</div></section>
-<section class="section section--soft"><div class="container">
-<div class="sec-head reveal"><span class="eyebrow">/ Live work</span><h2 class="t-display-lg">Client sites you can open.</h2></div>
-{work_tiles(clients)}
-<p class="t-body" style="margin-top:24px">See the <a href="/website-design">website design service</a> and the <a href="/website-cost-australia">Australian website cost guide</a>.</p>
-</div></section>
-<section class="section"><div class="container"><div class="faq-layout">
-<div class="sec-head reveal"><span class="eyebrow">/ Questions</span><h2 class="t-display-lg">Asked often.</h2></div>
-{faq_html(spec["faqs"])}
-</div></div></section>
-{cta_band("Your new website.<br><em>Before you pay a cent.</em>", "Send me your business name. I build your site and show it to you, with no obligation.")}"""
-        schemas = [
-            BUSINESS,
-            crumbs_ld([("/", "Home"), (spec["path"], spec["crumb"])], spec["path"]),
-            service_schema(spec["crumb"], spec["desc"], AU, spec["path"]),
-            faq_ld(spec["faqs"]),
-        ]
-        write_page(spec["file"], page(spec["path"], spec["title"], spec["desc"], "", body, schemas, spec["crumb"]))
+        inner = f'{lf_head(sec, where)}<div class="grid grid--{cols} stagger">{cards}</div>'
+    elif kind == "clients":
+        rows = "".join(client_row(item, where) for item in sec["items"])
+        inner = f'{lf_head(sec, where)}<div class="crows">{rows}</div>'
+    elif kind == "steps":
+        steps = "".join(
+            f'<li><span class="lsteps__n">{i:02d}</span><h3 class="t-display-sm">{smart(s["h"])}</h3>'
+            f'<p class="t-body">{inline(s["p"], where)}</p></li>'
+            for i, s in enumerate(sec["steps"], 1)
+        )
+        after = f'<div class="prose lsteps__after">{render_blocks(sec["after"], where)}</div>' if sec.get("after") else ""
+        inner = f'{lf_head(sec, where)}<ol class="lsteps">{steps}</ol>{after}'
+    else:
+        raise SystemExit(f"{where}: unknown section kind {kind}")
+    return lf_section(inner, soft)
 
 
-CITIES = [
-    {
-        "file": "web-design-melbourne.html",
-        "path": "/web-design-melbourne",
-        "title": "Web design Melbourne for small businesses | Next Digital Level",
-        "desc": "Web design in Melbourne for small businesses. Live client sites include Char’s Beauty Room in Altona Meadows, Greenedge Fencing in Tarneit and Epping, and more.",
-        "h1": "Web design in Melbourne.<br><em>Built before you pay.</em>",
-        "lead": "Custom websites for Melbourne small businesses, from Altona Meadows and Hoppers Crossing to Tarneit, Epping and the rest of the city. You see the site before you pay.",
-        "crumb": "Web design Melbourne",
-        "city": "melbourne",
-        "place": {"@type": "City", "name": "Melbourne"},
-        "copy": "Melbourne clients in the portfolio include Char’s Beauty Room in Altona Meadows, Jolly Nail Printing in Hoppers Crossing, Greenedge Fencing based in Tarneit and Epping, Talofa Support Services, Just Quality Lawn Care and All In 1 Party World in Truganina. Each site is live, and each has a case study on this domain.",
-        "faqs": [
-            ("Do you design websites for Melbourne businesses?",
-             "Yes. Live Melbourne-area work includes Char’s Beauty Room in Altona Meadows, Greenedge Fencing in Tarneit and Epping, Jolly Nail Printing in Hoppers Crossing and Talofa Support Services."),
-            ("Do I need to meet in person in Melbourne?",
-             "No. Most of the work happens by phone, WhatsApp or video call. You review the preview on your own phone."),
-            ("Do I pay before I see the Melbourne website?",
-             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
-        ],
-    },
-    {
-        "file": "web-design-sydney.html",
-        "path": "/web-design-sydney",
-        "title": "Web design Sydney for small businesses | Next Digital Level",
-        "desc": "Web design in Sydney for small businesses. Live client sites include Care United Group in Auburn, E&J Carpet Cleaning in Liverpool and Fairfield, and Immaculate Pool Services in Cobbitty.",
-        "h1": "Web design in Sydney.<br><em>Built before you pay.</em>",
-        "lead": "Custom websites for Sydney small businesses, including Auburn, Liverpool, Fairfield and Cobbitty. You see the site before you pay.",
-        "crumb": "Web design Sydney",
-        "city": "sydney",
-        "place": {"@type": "City", "name": "Sydney"},
-        "copy": "Sydney-area clients in the portfolio include Care United Group in Auburn, E&J Carpet Cleaning across Liverpool and Fairfield, and Immaculate Pool Services in Cobbitty. Each site is live, with a case study on this domain.",
-        "faqs": [
-            ("Do you design websites for Sydney businesses?",
-             "Yes. Live Sydney-area work includes Care United Group in Auburn, E&J Carpet Cleaning in Liverpool and Fairfield, and Immaculate Pool Services in Cobbitty."),
-            ("Can a Sydney trade or NDIS site show service areas?",
-             "Yes. Local sites usually name the suburbs or regions the business covers, with a clear call or enquiry action."),
-            ("Do I pay before I see the Sydney website?",
-             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
-        ],
-    },
-    {
-        "file": "web-design-gold-coast.html",
-        "path": "/web-design-gold-coast",
-        "title": "Web design Gold Coast for small businesses | Next Digital Level",
-        "desc": "Web design on the Gold Coast and in Queensland for small businesses. Live client sites include Trident Cross Marine on the Gold Coast and Noosa Food & Coffee Co.",
-        "h1": "Web design on the Gold Coast.<br><em>Built before you pay.</em>",
-        "lead": "Custom websites for Gold Coast and Queensland small businesses. You see the site before you pay: one payment, no monthly fees.",
-        "crumb": "Web design Gold Coast",
-        "city": "gold-coast",
-        "place": {"@type": "City", "name": "Gold Coast"},
-        "copy": "Queensland proof in the portfolio includes Trident Cross Marine Services, a mobile boat detailing business on the Gold Coast, and Noosa Food & Coffee Co in Noosa. Both sites are live, with case studies on this domain.",
-        "faqs": [
-            ("Do you design websites for Gold Coast businesses?",
-             "Yes. Trident Cross Marine Services is a live Gold Coast client site for mobile boat detailing, antifouling and restoration."),
-            ("Have you built a Queensland hospitality website?",
-             "Yes. Noosa Food & Coffee Co in Noosa is a live client site for roasted coffee and raw honey."),
-            ("Do I pay before I see the Gold Coast website?",
-             "No. I build the site first. A custom small-business website is $500 AUD in general. You only pay if you love it."),
-        ],
-    },
+def faq_block(spec, where, soft):
+    pairs = [(smart(f["q"]), inline(f["a"], where)) for f in spec["faqs"]]
+    head = {"eyebrow": "/ Questions", "h2": spec.get("faq_heading", "Asked often.")}
+    inner = f'<div class="faq-layout">{lf_head(head, where)}{faq_html(pairs)}</div>'
+    return lf_section(inner, soft)
+
+
+def faq_schema(spec):
+    return faq_ld([(plain(f["q"]), plain(f["a"])) for f in spec["faqs"]])
+
+
+def related_block(paths, where, extra_links=()):
+    pills = []
+    for p in paths:
+        if link_ok(p):
+            pills.append(f'<a href="{p}">{smart(LABELS[p])}</a>')
+    for href, label in extra_links:
+        pills.append(f'<a href="{href}">{smart(label)}</a>')
+    if not pills:
+        return ""
+    return ('<section class="section lf-related"><div class="container">'
+            '<span class="eyebrow">/ Related pages</span>'
+            f'<nav class="related" aria-label="Related pages">{"".join(pills)}</nav></div></section>\n')
+
+
+def lf_cta(spec):
+    return cta_band(smart(spec["cta"]["title"]), smart(spec["cta"]["lead"]))
+
+
+def lf_page(spec, body, schemas, og_type="website", extra_head=""):
+    path = spec["path"]
+    out = page(path, attr(spec["title"]), attr(spec["description"]), "", body, schemas, attr(spec.get("og_title", spec["title"])))
+    if og_type != "website":
+        out = out.replace('<meta property="og:type" content="website">', f'<meta property="og:type" content="{og_type}">{extra_head}', 1)
+    write_page(rel_for(path), out)
+
+
+def hub_crumb(kind):
+    hub = {"industry": ("/industries", "Industries"), "location": ("/locations", "Locations"),
+           "guide": ("/guides/", "Guides"), "cost": ("/guides/", "Guides")}[kind]
+    return [hub] if link_ok(hub[0]) else []
+
+
+def build_service(spec):
+    """Industry and location pages."""
+    path = spec["path"]
+    crumbs = [("/", "Home")] + hub_crumb(spec["type"]) + [(None, spec["crumb"])]
+    body = hero(smart(spec["eyebrow"]), smart(spec["h1"]), inline(spec["lead"], path), crumbs)
+    soft = False
+    for sec in spec["sections"]:
+        body += render_section(sec, path, soft)
+        soft = not soft
+    body += faq_block(spec, path, soft)
+    body += related_block(RELATED.get(path, []), path)
+    body += lf_cta(spec)
+    if spec["type"] == "location":
+        area = [{"@type": "Place", "name": n} for n in spec["areas"]]
+    else:
+        area = AU
+    schemas = [
+        BUSINESS,
+        crumbs_ld(crumbs, path),
+        service_schema(spec["crumb"], plain(spec["lead"]), area, path),
+        faq_schema(spec),
+    ]
+    lf_page(spec, body, schemas)
+
+
+CASE_PARTS = [
+    ("business", "/ The business", "The business"),
+    ("needed", "/ The brief", "What it needed"),
+    ("built", "/ The build", "What I built"),
+    ("after", "/ After launch", "What happened after launch"),
 ]
 
 
-def build_cities():
-    for spec in CITIES:
-        clients = [c for c in CLIENTS if c["city"] == spec["city"]]
-        body = hero("/ " + spec["crumb"], spec["h1"], spec["lead"], [("/", "Home"), (None, spec["crumb"])])
-        body += f"""<section class="section"><div class="container prose reveal">
-<h2 class="t-display-md">Local client proof</h2>
-<p>{spec["copy"]}</p>
-<p>The work sits on the same offer as the rest of Australia: a custom small-business website is $500 AUD in general. I build the website first, you look at it, and you only pay if you love it. See <a href="/website-design">website design</a> and <a href="/website-cost-australia">website cost in Australia</a>.</p>
-</div></section>
-<section class="section section--soft"><div class="container">
-<div class="sec-head reveal"><span class="eyebrow">/ Live work</span><h2 class="t-display-lg">Client sites from this city.</h2></div>
-{work_tiles(clients)}
-</div></section>
-<section class="section"><div class="container"><div class="faq-layout">
-<div class="sec-head reveal"><span class="eyebrow">/ Questions</span><h2 class="t-display-lg">Asked often.</h2></div>
-{faq_html(spec["faqs"])}
-</div></div></section>
-{cta_band("Your new website.<br><em>Before you pay a cent.</em>", "Send me your business name. I build your site and show it to you, with no obligation.")}"""
-        schemas = [
-            BUSINESS,
-            crumbs_ld([("/", "Home"), (spec["path"], spec["crumb"])], spec["path"]),
-            service_schema(spec["crumb"], spec["desc"], spec["place"], spec["path"]),
-            faq_ld(spec["faqs"]),
-        ]
-        write_page(spec["file"], page(spec["path"], spec["title"], spec["desc"], "", body, schemas, spec["crumb"]))
-
-
-def related_links(c):
-    links = [f'<a href="/website-design">Website design</a>']
-    if c["sector"] and c["sector"] in SECTOR_HREF:
-        links.append(f'<a href="{SECTOR_HREF[c["sector"]]}">{c["industry"]} websites</a>')
-    if c["city"] and c["city"] in CITY_HREF:
-        label = {"melbourne": "Web design Melbourne", "sydney": "Web design Sydney", "gold-coast": "Web design Gold Coast"}[c["city"]]
-        links.append(f'<a href="{CITY_HREF[c["city"]]}">{label}</a>')
-    links.append('<a href="/#work">All our work</a>')
-    return '<div class="related">' + "".join(links) + "</div>"
-
-
-def build_cases():
-    for c in CLIENTS:
-        path = f"/work/{c['slug']}"
-        title = f"{c['full']} website case study | Next Digital Level"
-        desc = f"Case study: the {c['full']} website, {c['industry']} in {c['location']}. See the live site and what Next Digital Level built."
-        crumbs = [("/", "Home"), ("/#work", "Our work"), (None, c["full"])]
-        body = f"""<section class="hero inner-hero page-hero">
+def build_case(spec):
+    c = CLIENT_BY_SLUG[spec["slug"]]
+    path = f'/work/{c["slug"]}/'
+    spec["path"] = path
+    host = c["url"].replace("https://", "").replace("www.", "").rstrip("/")
+    crumbs = [("/", "Home"), ("/#work", "Our work"), (None, c["full"])]
+    body = f"""<section class="hero inner-hero page-hero">
 <div class="hero__aura" aria-hidden="true"></div>
 <div class="container hero__inner">
-{crumbs_html(crumbs)}
+{crumbs_html([(h, smart(l)) for h, l in crumbs])}
 <span class="eyebrow">/ Case study</span>
-<h1 class="t-display-xl hero__title">{c["full"]}</h1>
-<p class="t-body-lg hero__lead">{c["industry"]} · {c["location"]}</p>
+<h1 class="t-display-xl hero__title">{smart(c["full"])}</h1>
+<p class="t-body-lg hero__lead">{inline(spec["lead"], path)}</p>
 <div class="hero__actions"><a class="btn btn--primary btn--lg" href="{c["url"]}" target="_blank" rel="noopener noreferrer">Visit the live site{ARROW}</a><a class="btn btn--ghost btn--lg" href="https://wa.me/61488894068" target="_blank" rel="noopener noreferrer">{WA}See my site for free</a></div>
 </div>
 </section>
-<section class="section"><div class="container">
-<figure class="case-shot reveal"><img src="/assets/work/{c["img"]}.webp" srcset="/assets/work/{c["img"]}-sm.webp 720w, /assets/work/{c["img"]}.webp 1280w" sizes="(max-width: 900px) 92vw, 1100px" width="1280" height="889" alt="Home page of the {c["full"]} website, built by Next Digital Level" decoding="async"></figure>
+<section class="section section--lf"><div class="container">
+<figure class="case-shot reveal"><img src="/assets/work/{c["img"]}.webp" srcset="/assets/work/{c["img"]}-sm.webp 720w, /assets/work/{c["img"]}.webp 1280w" sizes="(max-width: 900px) 92vw, 1100px" width="1280" height="889" alt="Home page of the {attr(c["full"])} website, built by Next Digital Level" decoding="async"></figure>
 <div class="case-meta" style="margin-top:22px">
-<div><span>Industry</span><b>{c["industry"]}</b></div>
-<div><span>Location</span><b>{c["location"]}</b></div>
-<div><span>Live site</span><b><a href="{c["url"]}" target="_blank" rel="noopener noreferrer">{c["url"].replace("https://","").rstrip("/")}</a></b></div>
+<div><span>Industry</span><b>{smart(c["industry"])}</b></div>
+<div><span>Location</span><b>{smart(c["location"])}</b></div>
+<div><span>Live site</span><b><a href="{c["url"]}" target="_blank" rel="noopener noreferrer">{host}</a></b></div>
 </div>
 </div></section>
-<section class="section section--soft"><div class="container prose reveal">
-<h2 class="t-display-md">Project overview</h2>
-<p>{c["overview"]}</p>
-<h2 class="t-display-md">What was built</h2>
-<p>{c["built"]}</p>
-<p>The screenshot above is the home page of the live site, captured for the Next Digital Level portfolio. Open the live website to see the current version.</p>
-<h2 class="t-display-md">Related pages</h2>
-{related_links(c)}
-</div></section>
-{cta_band("Want a site like this?<br><em>See yours before you pay.</em>", "Send me your business name. I build your site and show it to you, with no obligation.")}"""
-        creative = {
+"""
+    rows = []
+    for key, eyebrow, h2 in CASE_PARTS:
+        if spec.get(key):
+            head = {"eyebrow": eyebrow, "h2": h2}
+            rows.append(f'<div class="split">{lf_head(head, path, "md")}<div class="prose">\n{render_blocks(spec[key], path)}\n</div></div>')
+    live = (f'<div class="case-live"><div><span class="eyebrow">/ The live site</span>'
+            f'<p class="t-body-lg">{inline(spec["live"], path)}</p></div>'
+            f'<a class="btn btn--primary btn--lg" href="{c["url"]}" target="_blank" rel="noopener noreferrer">Open {host}{ARROW}</a></div>')
+    body += lf_section("\n".join(rows) + "\n" + live, True, "case-body")
+    body += related_block(CASE_LINKS.get(c["slug"], []) + ["/website-design"], path, [("/#work", "All our work")])
+    body += lf_cta(spec)
+    first = next(b["p"] for b in spec["business"] if "p" in b)
+    creative = {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": f'{c["full"]} website',
+        "url": SITE + path,
+        "image": f'{SITE}/assets/work/{c["img"]}.webp',
+        "description": plain(first),
+        "creator": {"@id": f"{SITE}/#business"},
+        "genre": c["industry"],
+        "about": {"@type": "Organization", "name": c["full"], "url": c["url"]},
+    }
+    schemas = [
+        BUSINESS,
+        {
             "@context": "https://schema.org",
-            "@type": "CreativeWork",
-            "name": f"{c['full']} website",
-            "url": SITE + path,
-            "image": f"{SITE}/assets/work/{c['img']}.webp",
-            "description": c["overview"],
-            "creator": {"@id": f"{SITE}/#business"},
-            "about": c["industry"],
-            "locationCreated": c["location"],
-        }
-        schemas = [
-            BUSINESS,
-            {
-                "@context": "https://schema.org",
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                    {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
-                    {"@type": "ListItem", "position": 2, "name": "Our work", "item": SITE + "/#work"},
-                    {"@type": "ListItem", "position": 3, "name": c["full"], "item": SITE + path},
-                ],
-            },
-            creative,
-        ]
-        write_page(f"work/{c['slug']}/index.html", page(path, title, desc, "", body, schemas, f"{c['full']} case study"))
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
+                {"@type": "ListItem", "position": 2, "name": "Our work", "item": SITE + "/#work"},
+                {"@type": "ListItem", "position": 3, "name": c["full"], "item": SITE + path},
+            ],
+        },
+        creative,
+    ]
+    spec.setdefault("og_title", f'{c["full"]} case study')
+    lf_page(spec, body, schemas)
+
+
+def byline(spec, word="Published"):
+    iso = spec["published"]
+    upd = spec.get("updated")
+    extra = (f'<span class="byline__sep" aria-hidden="true"></span><span>Updated <time datetime="{upd}">{long_date(upd)}</time></span>'
+             if upd and upd != iso else "")
+    return ('<div class="byline"><img class="byline__img" src="/images/amin.jpg" alt="" width="44" height="44" decoding="async">'
+            '<span>By <a href="/about">Amin Hamdi</a>, founder of Next Digital Level</span>'
+            f'<span class="byline__sep" aria-hidden="true"></span><span>{word} <time datetime="{iso}">{long_date(iso)}</time></span>{extra}</div>')
+
+
+def article_schema(spec, path):
+    return {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": plain(spec["h1"]),
+        "description": plain(spec["description"]),
+        "datePublished": spec["published"],
+        "dateModified": spec.get("updated", spec["published"]),
+        "inLanguage": "en-AU",
+        "mainEntityOfPage": SITE + path,
+        "image": f"{SITE}/assets/social-preview.png",
+        "author": {"@type": "Person", "name": "Amin Hamdi", "url": f"{SITE}/about", "jobTitle": "Founder, Next Digital Level"},
+        "publisher": {"@id": f"{SITE}/#business"},
+    }
+
+
+def build_guide(spec):
+    """Guides, and the cost guide (type "cost"), share the article layout."""
+    path = spec["path"]
+    is_cost = spec["type"] == "cost"
+    crumbs = [("/", "Home")] + hub_crumb(spec["type"]) + [(None, spec["crumb"])]
+    actions = ""
+    if is_cost:
+        actions = (f'<div class="hero__actions"><a class="btn btn--primary btn--lg" href="https://wa.me/61488894068" target="_blank" rel="noopener noreferrer" data-magnetic="">{WA}See my site for free</a>'
+                   f'<a class="btn btn--ghost btn--lg" href="tel:+61488894068">Call +61 488 894 068{ARROW}</a></div>')
+    body = f"""<section class="hero inner-hero page-hero guide-hero">
+<div class="hero__aura" aria-hidden="true"></div>
+<div class="container hero__inner">
+{crumbs_html([(h, smart(l)) for h, l in crumbs])}
+<span class="eyebrow">{smart(spec.get("eyebrow", "/ Guide"))}</span>
+<h1 class="t-display-xl hero__title">{smart(spec["h1"])}</h1>
+<p class="t-body-lg hero__lead">{inline(spec["answer"], path)}</p>
+{byline(spec)}
+{actions}
+</div>
+</section>
+"""
+    toc = "".join(f'<li><a href="#{s["id"]}">{smart(s.get("toc", s["h2"]))}</a></li>' for s in spec["sections"])
+    if spec.get("faqs"):
+        toc += '<li><a href="#questions">Questions and answers</a></li>'
+    parts = []
+    for s in spec["sections"]:
+        parts.append(f'<h2 id="{s["id"]}">{smart(s["h2"])}</h2>\n{render_blocks(s["body"], path)}')
+    sources = ""
+    if spec.get("sources"):
+        items = "".join(
+            f'<li><a href="{s["url"]}" target="_blank" rel="noopener noreferrer">{smart(s["name"])}</a>, checked {long_date(s["checked"])}</li>'
+            for s in spec["sources"]
+        )
+        sources = f'<div class="lf-sources"><span class="eyebrow">/ Sources checked</span><ol>{items}</ol></div>'
+    inner = (f'<div class="guide"><aside class="guide__toc" aria-label="On this page"><span class="eyebrow">/ On this page</span><ol>{toc}</ol></aside>'
+             f'<article class="guide__body prose">\n{chr(10).join(parts)}\n{sources}</article></div>')
+    body += lf_section(inner)
+    if spec.get("faqs"):
+        body += faq_block(spec, path, True).replace('<section class="section section--lf section--soft">', '<section class="section section--lf section--soft" id="questions">', 1)
+    body += related_block(RELATED.get(path, []), path)
+    body += lf_cta(spec)
+    schemas = [BUSINESS, crumbs_ld(crumbs, path), article_schema(spec, path)]
+    if is_cost:
+        schemas.append(service_schema("Custom small business website", plain(spec["answer"]), AU, path))
+    if spec.get("faqs"):
+        schemas.append(faq_schema(spec))
+    extra = (f'\n<meta property="article:published_time" content="{spec["published"]}">'
+             f'\n<meta property="article:modified_time" content="{spec.get("updated", spec["published"])}">'
+             '\n<meta property="article:author" content="Amin Hamdi">')
+    lf_page(spec, body, schemas, "article", extra)
+
+
+def build_hub(spec):
+    path = spec["path"]
+    crumbs = [("/", "Home"), (None, spec["crumb"])]
+    body = f"""<section class="hero inner-hero page-hero">
+<div class="hero__aura" aria-hidden="true"></div>
+<div class="container hero__inner">
+{crumbs_html(crumbs)}
+<span class="eyebrow">{smart(spec["eyebrow"])}</span>
+<h1 class="t-display-xl hero__title">{smart(spec["h1"])}</h1>
+<p class="t-body-lg hero__lead">{inline(spec["lead"], path)}</p>
+</div>
+</section>
+"""
+    listed = []
+    soft = False
+    for g in spec["groups"]:
+        cards = []
+        for it in g["items"]:
+            if not link_ok(it["href"]):
+                DROPPED_LINKS.append((path, it["href"]))
+                continue
+            meta = it.get("meta", "")
+            target = SPECS.get(it["href"])
+            if not meta and target and target.get("published"):
+                meta = long_date(target["published"])
+            meta_html = f'<span class="hub-card__meta">{smart(meta)}</span>' if meta else ""
+            cards.append(f'<a class="hub-card" href="{it["href"]}">{meta_html}<b>{smart(it["label"])}</b>'
+                         f'<span class="hub-card__line">{smart(it["line"])}</span><span class="hub-card__go">{smart(it.get("go", "Open the page"))}</span></a>')
+            listed.append((it["href"], plain(it["label"])))
+        if cards:
+            body += lf_section(f'{lf_head(g, path)}<div class="hub-grid stagger">{"".join(cards)}</div>', soft)
+            soft = not soft
+    for sec in spec.get("sections", []):
+        body += render_section(sec, path, soft)
+        soft = not soft
+    if spec.get("faqs"):
+        body += faq_block(spec, path, soft)
+    body += related_block(RELATED.get(path, []), path)
+    body += lf_cta(spec)
+    collection = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": plain(spec["h1"]),
+        "description": plain(spec["lead"]),
+        "url": SITE + path,
+        "isPartOf": {"@id": f"{SITE}/#business"},
+        "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": name, "url": SITE + href}
+                for i, (href, name) in enumerate(listed, 1)
+            ],
+        },
+    }
+    schemas = [BUSINESS, crumbs_ld(crumbs, path), collection]
+    if spec.get("faqs"):
+        schemas.append(faq_schema(spec))
+    lf_page(spec, body, schemas)
+
+
+BUILDERS = {"industry": build_service, "location": build_service, "case": build_case,
+            "guide": build_guide, "cost": build_guide, "hub": build_hub}
+ORDER = {"hub": 0, "cost": 1, "industry": 2, "location": 3, "guide": 4, "case": 5}
+
+
+def load_content():
+    """Read every content file. Case studies get their address from the client slug."""
+    SPECS.clear()
+    for f in sorted(CONTENT.rglob("*.json")):
+        spec = json.loads(f.read_text(encoding="utf-8"))
+        if spec["type"] == "case":
+            spec["path"] = f'/work/{spec["slug"]}/'
+        spec["_file"] = str(f.relative_to(ROOT))
+        if spec["path"] in SPECS:
+            raise SystemExit(f'{spec["_file"]}: {spec["path"]} is already defined by {SPECS[spec["path"]]["_file"]}')
+        SPECS[spec["path"]] = spec
+    return SPECS
+
+
+def build_content():
+    load_content()
+    DROPPED_LINKS.clear()
+    for spec in sorted(SPECS.values(), key=lambda s: (ORDER[s["type"]], s["path"])):
+        BUILDERS[spec["type"]](spec)
+    if DROPPED_LINKS:
+        missing = sorted({h for _, h in DROPPED_LINKS})
+        print(f"note: {len(DROPPED_LINKS)} links to pages that are not built yet were left as plain text: {', '.join(missing)}")
 
 
 def write_redirects():
@@ -1122,30 +1328,35 @@ def write_redirects():
     print("wrote websites.html redirect")
 
 
+def git_lastmod(rel):
+    """Real last-modified date of a file: today if it differs from the last commit, else that commit's date."""
+    try:
+        dirty = subprocess.run(["git", "status", "--porcelain", "--", rel], cwd=ROOT, capture_output=True, text=True, timeout=30).stdout.strip()
+        if not dirty:
+            d = subprocess.run(["git", "log", "-1", "--format=%cs", "--", rel], cwd=ROOT, capture_output=True, text=True, timeout=30).stdout.strip()
+            if d:
+                return d
+    except Exception:
+        pass
+    return TODAY
+
+
+def site_paths():
+    """Every indexable address, as it is finally served (no redirect)."""
+    core = ["/", "/website-design", "/website-cost-australia", "/about", "/reviews", "/privacy"]
+    rest = [s["path"] for s in sorted(SPECS.values(), key=lambda s: (ORDER[s["type"]], s["path"])) if s["path"] not in core]
+    return core + rest + ["/us/", "/us/privacy"]
+
+
 def write_sitemap():
-    urls = [
-        "/",
-        "/reviews",
-        "/privacy",
-        "/about",
-        "/website-design",
-        "/website-cost-australia",
-        "/tradie-websites",
-        "/beauty-salon-websites",
-        "/ndis-provider-websites",
-        "/cafe-hospitality-websites",
-        "/cleaning-business-websites",
-        "/web-design-melbourne",
-        "/web-design-sydney",
-        "/web-design-gold-coast",
-        "/us/",
-        "/us/privacy",
-    ]
-    urls += [f"/work/{c['slug']}" for c in CLIENTS]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    urls = site_paths()
     for u in urls:
-        lines.append(f"<url><loc>{SITE}{u}</loc><lastmod>2026-12-22</lastmod></url>")
+        rel = rel_for(u)
+        if not (ROOT / rel).is_file():
+            raise SystemExit(f"sitemap: {u} has no file {rel}")
+        lines.append(f"<url><loc>{SITE}{u}</loc><lastmod>{git_lastmod(rel)}</lastmod></url>")
     lines.append("</urlset>\n")
     (ROOT / "sitemap.xml").write_text("\n".join(lines), encoding="utf-8")
     print("wrote sitemap.xml", len(urls), "urls")
@@ -1164,6 +1375,9 @@ def local_page_exists(url_path: str) -> bool:
 
 
 def write_llms():
+    def of(kind):
+        return [(s.get("crumb") or plain(s["h1"]), s["path"]) for s in sorted(SPECS.values(), key=lambda s: s["path"]) if s["type"] == kind]
+
     pages = [
         ("Home", "/"),
         ("Website design", "/website-design"),
@@ -1171,34 +1385,22 @@ def write_llms():
         ("About", "/about"),
         ("Google reviews", "/reviews"),
         ("Privacy policy", "/privacy"),
-    ]
-    industries = [
-        ("Tradie websites", "/tradie-websites"),
-        ("Beauty salon websites", "/beauty-salon-websites"),
-        ("NDIS provider websites", "/ndis-provider-websites"),
-        ("Café and hospitality websites", "/cafe-hospitality-websites"),
-        ("Cleaning business websites", "/cleaning-business-websites"),
-    ]
-    cities = [
-        ("Web design Melbourne", "/web-design-melbourne"),
-        ("Web design Sydney", "/web-design-sydney"),
-        ("Web design Gold Coast", "/web-design-gold-coast"),
-    ]
-    work = [(c["full"], f"/work/{c['slug']}") for c in CLIENTS]
-    missing = [
-        path
-        for _, path in pages + industries + cities + work
-        if not local_page_exists(path)
-    ]
+    ] + [(label, path) for label, path in of("hub")]
+    industries = of("industry")
+    locations = of("location")
+    guides = of("guide")
+    work = [(c["full"], f"/work/{c['slug']}/") for c in CLIENTS]
+    missing = [path for _, path in pages + industries + locations + guides + work if not local_page_exists(path)]
     if missing:
         raise SystemExit("llms.txt links missing from the repo: " + ", ".join(missing))
 
     def links(items):
         return "\n".join(f"- [{label}]({SITE}{path})" for label, path in items)
 
+    guide_block = f"\n## Guides\n\n{links(guides)}\n" if guides else ""
     text = f"""# Next Digital Level
 
-> Custom websites for Australian small businesses — built before you pay. Clients see their custom site live before paying. The general price is $500 AUD.
+> Custom websites for Australian small businesses, built before you pay. Clients see their custom site live before paying. The general price is $500 AUD.
 
 Next Digital Level ({SITE}/) builds custom websites for Australian small businesses. The site is built first; the client sees it live before paying.
 
@@ -1206,7 +1408,7 @@ Next Digital Level ({SITE}/) builds custom websites for Australian small busines
 
 - Name: Next Digital Level
 - Website: {SITE}/
-- What we do: Custom websites for Australian small businesses — built before you pay (clients see their custom site live before paying).
+- What we do: Custom websites for Australian small businesses, built before you pay (clients see their custom site live before paying).
 - Pricing: $500 AUD in general for a custom small-business website under the built-before-you-pay model. One payment, no monthly or yearly fees. You pay only if you love the site.
 - Industries served: Tradies, beauty salons, NDIS providers, cafes & hospitality, cleaning businesses, and local Australian service businesses.
 - Locations served: Australia-wide, including Melbourne, Sydney, Gold Coast, Brisbane, Perth, Adelaide, and regional Australia. Address: 475 Spencer St, West Melbourne VIC 3003, Australia.
@@ -1223,10 +1425,10 @@ Next Digital Level ({SITE}/) builds custom websites for Australian small busines
 
 {links(industries)}
 
-## Cities
+## Locations
 
-{links(cities)}
-
+{links(locations)}
+{guide_block}
 ## Work
 
 {links(work)}
@@ -1240,10 +1442,9 @@ Next Digital Level ({SITE}/) builds custom websites for Australian small busines
 
 
 if __name__ == "__main__":
+    load_content()
     build_core()
-    build_industries()
-    build_cities()
-    build_cases()
+    build_content()
     write_redirects()
     write_sitemap()
     write_llms()

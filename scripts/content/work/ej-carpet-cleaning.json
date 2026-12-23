@@ -1,0 +1,52 @@
+{
+  "type": "case",
+  "slug": "ej-carpet-cleaning",
+  "title": "E&J Carpet Cleaning website: Liverpool NSW case study",
+  "description": "E&J cleans carpets, couches, tiles and windows around Liverpool and Fairfield NSW. Its website has eight suburb pages and a WhatsApp quote form.",
+  "lead": "E&J Carpet Cleaning cleans homes and businesses around Liverpool and Fairfield NSW. Carpet is one of its four services.",
+  "business": [
+    {
+      "p": "The four are carpets and rugs, upholstery, windows, and tiles and grout. Couches can be fabric or leather. E&J also cleans carpets at the end of a lease."
+    },
+    {
+      "p": "E&J has 13+ years of cleaning experience. Its site calls Liverpool \"home ground\" and lists where it cleans: \"households, offices, rentals, shops and shared spaces\"."
+    }
+  ],
+  "needed": [
+    {
+      "p": "Someone moving out of a rental in Casula and someone running a shop in Fairfield can both call E&J. The site should:"
+    },
+    {
+      "ul": [
+        "Tell them if E&J comes to their suburb. The home page names 65 areas, from Abbotsbury to Warwick Farm.",
+        "Show that it cleans couches, windows and grout, because the name only says carpet.",
+        "Answer what people usually ask, such as how long the carpet takes to dry.",
+        "Make it easy to ask for a free quote, as no prices are listed."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "I built a home page and eight suburb pages. The ABN, public liability insurance and police check are near the top of the home page. Below them are the four services, three before and after images and the full list of areas."
+    },
+    {
+      "p": "The text is different on every suburb page. All eight cover carpets, couches, tiles, windows, rentals and offices, under different headings and in a different order. Moorebank mentions reception seating, Cabramatta bench seating. Each page answers four questions and links to nearby suburbs."
+    },
+    {
+      "p": "To get a quote, people fill in their name, a phone number or email, and the service needed. For carpet plus a couch, they can pick \"Multiple Services\". Submitting the form opens WhatsApp with those details filled in. They can also call, or open WhatsApp directly."
+    },
+    {
+      "p": "If you clean for a living, read my page on <a href=\"/cleaning-business-websites\">cleaning business websites</a>. For other businesses nearby, there is <a href=\"/web-design-western-sydney\">web design in Liverpool, Fairfield and Auburn</a>."
+    }
+  ],
+  "after": [
+    {
+      "p": "On 23 December 2026 I added the eight suburb pages and submitted them to Google: Liverpool, Fairfield, Cabramatta, Green Valley, Bonnyrigg, Moorebank, Prestons and Casula."
+    }
+  ],
+  "live": "Look for your suburb in the list of areas. Then read the Liverpool page next to the Casula one.",
+  "cta": {
+    "title": "Do you clean more than carpets?<br><em>Put the couches and windows online too.</em>",
+    "lead": "Send me the list of what you clean, from rugs to shopfront windows. I will turn it into a site you can look through before you pay."
+  }
+}

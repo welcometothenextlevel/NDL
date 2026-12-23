@@ -1,0 +1,47 @@
+{
+  "type": "case",
+  "slug": "mama-africa-beauty",
+  "title": "Mama Africa Beauty website: afro hair salon case study",
+  "description": "Mama Africa Beauty is an afro hair salon and beauty shop in Payerne, Switzerland. Its site shows styles and prices, and takes requests on WhatsApp.",
+  "lead": "Mama Africa Beauty is an afro hair salon in Payerne, Switzerland, with a beauty shop under the same roof.",
+  "business": [
+    {
+      "p": "Neneth founded the salon. Before that she ran Neneth Beauty, doing eyelash extensions. Mama Africa Beauty braids hair for women, men and children: box braids, twists, rasta, crochet and braids with beads. It also does weaves, extensions, straightening, hair treatments and wigs, plus lashes, brows and make-up."
+    },
+    {
+      "p": "The shop sells hair extensions, wigs, hair care and cosmetics. Payerne station is three minutes away on foot. Clients also come from other towns, and the site names Estavayer-le-Lac, Avenches, Moudon and Fribourg."
+    }
+  ],
+  "needed": [
+    {
+      "p": "You need an appointment to get your hair done, but you can walk into the shop without one. Prices change with the style. So the site needed:"
+    },
+    {
+      "ul": [
+        "Pictures of the braid styles, with a way to say which one you want.",
+        "Prices in Swiss francs.",
+        "A separate page for each group of services.",
+        "Directions and travel times for people coming from other towns."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "I built 20 pages, all in French. Braids, men and children, weaves, hair care and lashes each have a page, and so does the full price list. On the offers page there are 25 cards, each with a description and a WhatsApp button. Tap the button and a message opens with the service already filled in."
+    },
+    {
+      "p": "The braids page shows nine models, numbered Code 1 to Code 9. On the booking page you tick services, add a code and see a running estimate. Then you choose a date, and the request opens in WhatsApp for the salon to confirm. There is also a link to the salon's external booking calendar, where you can pick a time slot at any hour."
+    },
+    {
+      "p": "The shop page shows the product categories and brands. You can't pay online: a button opens WhatsApp so you can ask about a product. Another page gives travel times from 11 towns. There are three articles, including one on looking after braids."
+    },
+    {
+      "p": "On a phone, the call, WhatsApp and booking buttons stay at the bottom of the screen. If you run a salon in Australia, read my page on <a href=\"/beauty-salon-websites\">beauty salon websites</a>."
+    }
+  ],
+  "live": "Go to the booking page and tick a few services. It is in French, but you can watch the estimate change.",
+  "cta": {
+    "title": "Do you braid, cut or colour hair?<br><em>Put your styles and prices online.</em>",
+    "lead": "Send me your price list and photos of your braids, cuts or colours. I will build your salon's site before you pay."
+  }
+}

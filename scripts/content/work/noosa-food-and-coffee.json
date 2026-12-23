@@ -1,0 +1,34 @@
+{
+  "type": "case",
+  "slug": "noosa-food-and-coffee",
+  "title": "Noosa Food & Coffee Co website: online shop case study",
+  "description": "Noosa Food & Coffee Co sells roasted coffee and raw honey from Noosa Heads. The site has an online shop, a wholesale page and six product pages.",
+  "lead": "Noosa Food & Coffee Co sells coffee roasted in Noosa and pure raw honey. It posts online orders across Australia and supplies wholesale coffee from Gympie to Brisbane.",
+  "business": [
+    {"p": "The business is in Noosa Heads, Queensland, and its products carry different labels. The four coffees are sold as Noosa Coffee Co: Sunrise Blend, Single Origin Brazilian, Single Origin Colombian and Decaf Colombian Tumbaga. Raw honey and honeycomb are sold as Noosa Tropical Farm."},
+    {"p": "Cafés, restaurants and shops can buy the coffee wholesale. Six IGA listings appear on the site as stockists, including Noosa, Cooroy, Caloundra and Bardon in Brisbane."}
+  ],
+  "needed": [
+    {"p": "You can buy a bag of coffee online, but wholesale prices are on enquiry. The biggest honey sizes are too. The site needed:"},
+    {"ul": [
+      "A cart that takes card payments, with postage anywhere in Australia.",
+      "Sizes, prices and tasting notes for each coffee.",
+      "A wholesale page with the delivery area and a form to ask for prices.",
+      "A way to ask about 3kg and 30kg honey, which you can't buy online."
+    ]}
+  ],
+  "built": [
+    {"p": "Coffee and honey share one page in the <a href=\"/online-shop-websites\">online shop</a> I built. You choose how many you want, and the size if there is a choice, then add it to the cart. The cart adds up the order, shows the postage and tells you how far you are from free postage. You pay through Stripe."},
+    {"p": "Coffee has six product pages. Sunrise Blend takes up three of them, one each for 250g, 500g and 1kg. Every page has a short video about that coffee, with sound and captions."},
+    {"p": "<a href=\"/cafe-hospitality-websites\">Cafés and restaurants</a> can ask for prices on the wholesale page. There is no minimum order, and four common questions are answered there. The form asks for a suburb, which coffees they want and roughly how much a week. For anything else there is a contact form, and a phone link in the footer."},
+    {"p": "The home page also announces a peanut butter for June 2027, under a third label, Noosa Nut Co."}
+  ],
+  "after": [
+    {"p": "The coffee products were approved and shown in Google Shopping free listings in December 2026."}
+  ],
+  "live": "Go to Sunrise Blend, switch from the 250g bag to the 1kg, and play the video with the sound on.",
+  "cta": {
+    "title": "Do you sell coffee, honey or other food?<br><em>I'll build the shop first.</em>",
+    "lead": "Send me your products, their sizes and prices, and a few photos. I will build a preview of the shop, and you look at it before you pay."
+  }
+}

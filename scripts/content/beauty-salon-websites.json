@@ -1,0 +1,142 @@
+{
+  "type": "industry",
+  "path": "/beauty-salon-websites",
+  "title": "Beauty salon websites with prices and booking",
+  "description": "I build websites for beauty salons and nail businesses, with treatments, prices and booking. See the one for Char's Beauty Room in Altona Meadows.",
+  "eyebrow": "/ Beauty salon websites",
+  "crumb": "Beauty salon websites",
+  "h1": "Beauty salon websites.<br><em>Treatments, prices and how to book.</em>",
+  "lead": "I build beauty salon websites for owners whose clients find them on Instagram or Google. They open the site on a phone to see your treatments, your studio and how to book. You see it finished before you pay.",
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ Instagram and your site",
+      "h2": "Instagram shows your work. Your site lists the prices.",
+      "body": [
+        {
+          "p": "Try finding a session time or a cancellation policy in an Instagram feed. The full treatment list, with times, prices and booking rules, belongs on a website."
+        },
+        {
+          "p": "A new client asks whether you do the treatment, what it costs and how to book. They also need your opening hours. I plan the pages around that."
+        },
+        {
+          "p": "If your work is closer to remedial massage, I have written about <a href=\"/massage-therapist-websites\">massage therapist websites</a> separately."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ On the site",
+      "h2": "Treatment pages, your photos and a booking button",
+      "cards": [
+        {
+          "h": "A page for each kind of treatment",
+          "p": "Waxing on one page, skin on another, then hair removal or braids. Each says what is included and how long it takes. Prices go there too, if you want them shown."
+        },
+        {
+          "h": "Your room, your colours",
+          "p": "I design from your colours and your own photos of the room and your work. I do not use a ready-made salon template."
+        },
+        {
+          "h": "One button to book",
+          "p": "It opens your booking page, your phone number or WhatsApp. Your hours, address and booking rules are easy to find as well."
+        }
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ Client sites",
+      "h2": "A skin studio, a nail machine and an afro hair salon",
+      "items": [
+        {
+          "slug": "chars-beauty-room",
+          "body": [
+            {
+              "p": "Charmayne sees every client herself, by appointment only. The site introduces her, then sends people to her Square page to book. On a phone, a Book Now bar stays at the bottom of the screen."
+            },
+            {
+              "p": "Corrective treatments, nano infusion and SHR hair removal are on separate pages, with session times and prices. Waxing has a page too, shared with tinting and makeup. New clients get their own menu, because a first visit has to start with one of five entry sessions."
+            }
+          ]
+        },
+        {
+          "slug": "jolly-nail-printing",
+          "body": [
+            {
+              "p": "This one is not a salon. It is a self-serve machine that prints the designs you choose onto artificial nail tips. Three pages explain it."
+            },
+            {
+              "p": "The home page has three steps and five videos of the machine. The nails page shows the seven nail sets and how to apply them. The locations page gives the address at Pacific Werribee in Hoppers Crossing, the rules, and details for venues that want a machine. There is no booking button, because nobody needs to book."
+            }
+          ]
+        },
+        {
+          "slug": "mama-africa-beauty",
+          "body": [
+            {
+              "p": "The salon is in Payerne, Switzerland, so the site is in French. Braids, weaves, hair treatments and lashes each have a page. Men and children share one. The braids page has nine models, each with a code."
+            },
+            {
+              "p": "That code is for the booking page. A client ticks the services, adds the code and sees a running estimate. The request opens in WhatsApp, ready to send, and the salon confirms the time. Clients can also pick a slot on Salonkee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ Building yours",
+      "h2": "What happens after you send your price list",
+      "steps": [
+        {
+          "h": "Your treatments come to me",
+          "p": "WhatsApp me the list with prices, plus your opening hours. Add photos of the studio and your work. If you take bookings online, send that link too."
+        },
+        {
+          "h": "I sort them into pages",
+          "p": "I group the treatments, design the site around your photos and send you the link. Nothing is paid yet."
+        },
+        {
+          "h": "You read it like a new client",
+          "p": "Check the prices and session times on your phone, then tap the booking button. Tell me what to change, and I keep adjusting it until you love it."
+        },
+        {
+          "h": "You pay, and I put it online",
+          "p": "You make one payment, and your salon's site goes live on your own domain. I link it to your Google Business Profile. If you do not love the site, there is no payment and you owe nothing."
+        }
+      ],
+      "after": [
+        {
+          "p": "A custom small business website is $500 AUD in general, with no monthly fees. First chat to live site is usually less than 48 hours. The scope can change with the number of pages, and with whether you already have photos."
+        }
+      ]
+    }
+  ],
+  "faq_heading": "What salon owners ask me",
+  "faqs": [
+    {
+      "q": "Do I have to show my prices online?",
+      "a": "No, that is up to you. Char's Beauty Room shows its treatment prices and marks some as POA. Mama Africa Beauty lists hair prices and keeps lashes and makeup on request."
+    },
+    {
+      "q": "I already use Square for bookings. Can I keep it?",
+      "a": "Yes. The button on your site can open the booking page you already use. Char's Beauty Room does this with Square."
+    },
+    {
+      "q": "Can I do my salon website myself on Wix?",
+      "a": "Yes, if you are happy to build it and keep it up to date yourself. My guide compares <a href=\"/guides/wix-vs-custom-website\">Wix and a custom website</a>."
+    },
+    {
+      "q": "What if my prices go up or I add a treatment?",
+      "a": "Message me the new price or treatment on WhatsApp, or email it, and I can update the site. What is included after launch is agreed on the call."
+    },
+    {
+      "q": "Do you build sites for salons outside Melbourne?",
+      "a": "Yes, anywhere in Australia. My studio is Swiss, and I work by phone, WhatsApp or video call. The two Melbourne examples are on my pages about <a href=\"/web-design-altona\">web design in Altona</a> and <a href=\"/web-design-werribee\">web design in Werribee</a>."
+    }
+  ],
+  "cta": {
+    "title": "Send me your price list<br><em>and your Instagram.</em>",
+    "lead": "Put your salon's name in the message too. I build the site, you look through it, and then you decide."
+  }
+}

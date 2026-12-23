@@ -1,0 +1,47 @@
+{
+  "type": "case",
+  "slug": "gs-service",
+  "title": "GS Service Gotsevski website: Swiss painter case study",
+  "description": "GS Service Gotsevski paints and renovates in Puidoux, Switzerland. Its website has 23 project photos and takes quote requests in three languages.",
+  "lead": "GS Service Gotsevski does painting and renovation in Puidoux, a village in the Lavaux area of Switzerland.",
+  "business": [
+    {
+      "p": "They paint inside and out, renovate, and work on façades. That last one means timber, render and roof eaves, with scaffolding. They also do handyman jobs for seniors at home: small repairs, paint touch-ups and assembly."
+    },
+    {
+      "p": "Puidoux is in the canton of Vaud. The site also lists Chexbres, Rivaz, Saint-Saphorin, and Lavaux and its surroundings as places the company works."
+    }
+  ],
+  "needed": [
+    {
+      "p": "GS Service Gotsevski prices a job after seeing it on site. So the website shows real work first, then helps people arrange that visit. It had to have:"
+    },
+    {
+      "ul": [
+        "A separate explanation for each of the four services, so the help for seniors is not lost under the painting.",
+        "Job photos sorted by type. Someone with a timber façade can skip the interiors.",
+        "The same information in French, English and German.",
+        "A quote request that says what the job is, where it is and when it should happen."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "There are three pages: home, project gallery and contact. I made each one in French, English and German. The language switch is in the header."
+    },
+    {
+      "p": "The gallery has 23 project photos. You can filter them by façades and exterior, interior, or wood and decks, and tap one to enlarge it. The underside of one roof eave gets a block to itself. Five photos show it before and during the work, and two videos show the result."
+    },
+    {
+      "p": "To ask for a quote, you tick the type of work, then fill in the location, the timing and a few words about the project. Choose WhatsApp or email and it opens with the request already written. On a phone, the call and WhatsApp buttons sit in a bar at the bottom of the screen."
+    },
+    {
+      "p": "The home page sets out a job in four steps. You call. They visit and quote. They protect the surroundings, then do the work and clean up. I have written more about sites for painters and other trades under <a href=\"/tradie-websites\">tradie websites</a>."
+    }
+  ],
+  "live": "In the gallery, filter the photos down to wood and decks. Then use the switch in the header to read the page in German.",
+  "cta": {
+    "title": "Are you a painter or renovator?<br><em>Start with your before and after photos.</em>",
+    "lead": "Send me a few, with the kinds of painting you take on and the areas you cover. I will build the site, and you look through it before paying."
+  }
+}

@@ -1,0 +1,132 @@
+{
+ "type": "cost",
+ "interim": true,
+ "path": "/website-cost-australia",
+ "title": "Website cost in Australia for small businesses",
+ "description": "A custom small-business website in Australia is $500 AUD in general. Built before you pay, one payment, no monthly fees. Cost factors, options and FAQs.",
+ "og_title": "Website cost in Australia",
+ "eyebrow": "/ Website cost in Australia",
+ "crumb": "Website cost in Australia",
+ "h1": "What a small business website<br><em>costs in Australia.</em>",
+ "answer": "A custom small-business website is $500 AUD in general. I build your website first, you look at it, and you only pay if you love it.",
+ "published": "2026-07-30",
+ "updated": "2026-12-22",
+ "sections": [
+  {
+   "id": "general-price",
+   "h2": "The general price",
+   "body": [
+    {
+     "p": "A custom small-business website from Next Digital Level is <strong>$500 AUD in general</strong>. That is the general price under the built-before-you-pay model: I build your site first, you see it live, and you pay once only if you love it. There are no monthly or yearly website fees."
+    }
+   ]
+  },
+  {
+   "id": "built-before-you-pay",
+   "h2": "Built before you pay",
+   "body": [
+    {
+     "p": "Most agencies ask for a deposit, then lock you into monthly fees before you have seen a single page. I do it the other way round. I build your site, you look at it on your phone, and you only pay if you love it. One payment. No monthly fees."
+    }
+   ]
+  },
+  {
+   "id": "included",
+   "h2": "What’s included",
+   "body": [
+    {
+     "ul": [
+      "Custom design, no template",
+      "Built for phones first",
+      "Google search basics: titles, descriptions, speed and page structure",
+      "Google Business Profile linked to the site",
+      "Hosting and security",
+      "Changes after launch by WhatsApp or email"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "what-changes-the-cost",
+   "h2": "What usually changes the cost",
+   "body": [
+    {
+     "p": "The general price is $500 AUD. Australian small businesses rarely need the same site. A tradie who wants quote requests, a beauty studio that needs treatment pages, and an NDIS provider that must explain supports clearly will not land on the same scope. The usual scope factors are:"
+    },
+    {
+     "ul": [
+      "How many pages the site needs",
+      "How much copy has to be written",
+      "Whether you already have photos of the work, the studio or the team",
+      "Extra features, such as a catalogue, bookings or a longer service-area section",
+      "Whether the site must replace an old domain and keep the same address"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "options",
+   "h2": "Comparing the usual options",
+   "body": [
+    {
+     "table": {
+      "caption": "Typical website options for Australian small businesses",
+      "head": [
+       "Option",
+       "What you see first",
+       "How you pay"
+      ],
+      "rows": [
+       [
+        "DIY builder",
+        "A template you fill in yourself",
+        "Usually a monthly platform fee, plus your own time"
+       ],
+       [
+        "Typical agency",
+        "A proposal and a deposit",
+        "Deposit upfront, then often monthly fees"
+       ],
+       [
+        "Next Digital Level",
+        "Your finished preview, built first",
+        "$500 AUD in general. One payment, only if you love it. No monthly fees"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Read the <a href=\"/website-design\">website design service</a> for what is included, or look at <a href=\"/#work\">live client sites</a>."
+    }
+   ]
+  }
+ ],
+ "faq_heading": "Cost questions, answered simply.",
+ "faqs": [
+  {
+   "q": "How much does a small business website cost in Australia?",
+   "a": "A custom small-business website from Next Digital Level is $500 AUD in general. The site is built before you pay. You see your preview live, then pay once only if you love it. There are no monthly or yearly website fees."
+  },
+  {
+   "q": "Do I pay a deposit before I see the site?",
+   "a": "No. The preview is built first. If you do not love the site, you pay nothing and owe nothing."
+  },
+  {
+   "q": "Are there monthly fees?",
+   "a": "No. You pay once. There are no monthly or yearly website fees. Hosting and security are included."
+  },
+  {
+   "q": "What changes the cost of a website?",
+   "a": "Scope can vary with the number of pages, whether copy needs to be written, extra features such as booking or a catalogue, and how much of the photography and content you already have."
+  },
+  {
+   "q": "Is a cheap template website a better deal?",
+   "a": "A template can look fine on day one, then cost more in monthly platform fees, plugins and a site that does not match the business. A custom site built before you pay lets you judge the real thing first."
+  }
+ ],
+ "sources": [],
+ "cta": {
+  "title": "See the site first.<br><em>Then decide.</em>",
+  "lead": "Tell me what your business does and where. I build the site, send you the link, and the price only matters if you want to keep it."
+ }
+}

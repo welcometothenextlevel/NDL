@@ -1,0 +1,52 @@
+{
+  "type": "case",
+  "slug": "my-massage-guy",
+  "title": "My Massage Guy website: Albury massage case study",
+  "description": "My Massage Guy is a one-person massage practice near central Albury, with mobile visits. The site shows prices, treatments and ways to book.",
+  "lead": "Troy gives massages at his clinic in Glenroy, a few minutes from central Albury. He also takes the table to people's homes and workplaces.",
+  "business": [
+    {
+      "p": "Troy runs My Massage Guy on his own and is a qualified remedial massage therapist. He works Monday to Friday. You can see him for remedial massage, relaxation massage, sports taping or dry needling."
+    },
+    {
+      "p": "For a mobile visit he brings the table, linen, towels and oils. The areas he covers include Albury, Wodonga, Wangaratta, Lavington, Thurgoona and Baranduda."
+    }
+  ],
+  "needed": [
+    {
+      "p": "Before booking, people have to pick one of four treatments, then choose the clinic or a visit. The site had to help with both:"
+    },
+    {
+      "ul": [
+        "Explain the four treatments one at a time, and say who each one suits.",
+        "List massage prices by session length.",
+        "Tell people what a mobile visit involves before they book one.",
+        "Show Troy and his treatment room."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "Each of the four treatments has its own page. It says what the treatment is, who it suits and how a session runs, then answers four questions. The fifth page is the home page, with the prices, the mobile service, Troy's portrait and three photos of the treatment room. Sports taping is marked as price on enquiry."
+    },
+    {
+      "p": "There is no online booking system. People call, text or message Troy on WhatsApp. Or they fill in a short form: pick a service, then the clinic or a mobile visit. The form opens their own email app with the details filled in, ready to send."
+    },
+    {
+      "p": "A mobile massage costs the same as one at the clinic, and the site says so. It also says how much room Troy needs: a quiet space of about two metres by three. The dry needling page asks people to say before booking if they are pregnant, take blood thinners, have a bleeding disorder or tend to faint around needles."
+    },
+    {
+      "p": "I have a page on <a href=\"/massage-therapist-websites\">massage therapist websites</a>, and one on <a href=\"/web-design-albury\">web design in Albury and Wodonga</a>."
+    }
+  ],
+  "after": [
+    {
+      "p": "Dry needling was added as a service after launch, and so were the service pages for Albury. The business was listed on Bing Places too, with the site's pages submitted to Bing."
+    }
+  ],
+  "live": "Open the dry needling page and read what it asks you to tell Troy before you book.",
+  "cta": {
+    "title": "Do you run a massage practice?<br><em>I'll build your site, then you decide.</em>",
+    "lead": "Send me your treatments, your session lengths and the towns you travel to. I will send back a link you can open between clients."
+  }
+}

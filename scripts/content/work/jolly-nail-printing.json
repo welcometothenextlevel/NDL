@@ -1,0 +1,55 @@
+{
+  "type": "case",
+  "slug": "jolly-nail-printing",
+  "title": "Jolly Nail Printing website: nail machine case study",
+  "description": "Jolly Nail Printing has a self-serve press-on nail machine in Hoppers Crossing VIC. Its website shows the nail sets, the machine on video and the rules.",
+  "lead": "Jolly Nail Printing runs vending machines that print press-on nails. The one listed on the site is in Pacific Werribee, the shopping centre in Hoppers Crossing.",
+  "business": [
+    {
+      "p": "Jolly Nail Printing describes its machines as \"self-service, automated nail-printing vending machines\". You choose a nail set on the touchscreen, then a design for each of your ten fingers. The machine prints the designs onto artificial nail tips. A 30-piece set takes about six minutes."
+    },
+    {
+      "p": "The machine closes when Pacific Werribee closes. Venues anywhere in Australia can ask about hosting one."
+    }
+  ],
+  "needed": [
+    {
+      "p": "You don't put your hand in this machine, and a shopper needs to know that before walking up to it. A venue with floor space has other questions. Between them, the pages had to:"
+    },
+    {
+      "ul": [
+        "Show the machine printing, and say that your fingers never go inside.",
+        "Let people look through the nail sets and shapes before they visit.",
+        "Give the machine's location and when it can be used.",
+        "Tell a venue how much floor space and power it takes."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "The site is three pages: home, nails and locations. Five videos of the machine are on the home page, and one is a printing demo. The same page has three steps, from picking a style to collecting your nails."
+    },
+    {
+      "p": "All seven sets are on the nails page. Each has a second photo showing the real 30-piece tray. There are instructions for glue and for jelly stickers, with how long each one lasts and how to take the nails off."
+    },
+    {
+      "p": "On the locations page, the Hoppers Crossing machine has a card with a link that opens Maps. There are also 12 rules. One covers what happens if the machine takes your money and doesn't print. Venues have a separate section, and its button starts an email about hosting."
+    },
+    {
+      "p": "You can't buy nails on the site. You pay at the machine with cash, card or contactless."
+    },
+    {
+      "p": "Two related pages: <a href=\"/beauty-salon-websites\">beauty salon websites</a>, and <a href=\"/web-design-werribee\">websites in Werribee and Hoppers Crossing</a>."
+    }
+  ],
+  "after": [
+    {
+      "p": "Jolly Nail Printing appears first on Google for its own business name."
+    }
+  ],
+  "live": "The printing demo is on the home page. For the trays, go to the nails page and look at the second photo of each set.",
+  "cta": {
+    "title": "Do people ask how your machine works?<br><em>Show them on a website.</em>",
+    "lead": "Film it running and send me the clip, with the address where people can find it. You see the preview first, and owe nothing if you don't love it."
+  }
+}

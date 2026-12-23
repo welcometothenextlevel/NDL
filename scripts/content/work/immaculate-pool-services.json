@@ -1,0 +1,55 @@
+{
+  "type": "case",
+  "slug": "immaculate-pool-services",
+  "title": "Immaculate Pool Services website: pool heating case study",
+  "description": "Kyle supplies, installs and repairs pool heaters and equipment from Cobbitty NSW. His website has nine area pages, job photos and a WhatsApp quote form.",
+  "lead": "Immaculate Pool Services is Kyle's pool equipment, heating and plumbing business in Cobbitty NSW.",
+  "business": [
+    {
+      "p": "Kyle has 15 years in the pool industry. He supplies, installs and repairs pool equipment, heat pumps and pipework. He also repairs hot tub equipment. For heat pumps he uses three brands: Madimack, Pure Blue and Henden."
+    },
+    {
+      "p": "The site calls the Macarthur region, where Cobbitty is, home ground. Kyle also works across Sydney, Wollongong, the Central Coast, Canberra and surrounding areas."
+    }
+  ],
+  "needed": [
+    {
+      "p": "One pool owner wants a certain brand of heater. Another has a pump to repair. They could be in Camden or in Canberra. For them, the site needs to:"
+    },
+    {
+      "ul": [
+        "Name the regions Kyle travels to, and say he is based in Cobbitty.",
+        "Give Madimack, Pure Blue and Henden a page each.",
+        "Keep repairs and replacements on separate pages.",
+        "Show photos of finished heater, plumbing and equipment installs."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "The site has 25 pages. Nine cover pool heater installation, each for a different area. The Northern Beaches, Wollongong and Canberra each get one. The Macarthur page lists 16 suburbs, Camden, Narellan and Oran Park among them."
+    },
+    {
+      "p": "Each heat pump brand has its own page. So do equipment repair and equipment replacement. There are also four guides: what affects installation cost, what size heat pump to get, how the three brands compare, and when to repair a pump or replace it."
+    },
+    {
+      "p": "The work page has 19 photos with captions, all of the business's own installations. You can filter them by brand and tap one to enlarge it."
+    },
+    {
+      "p": "Quote requests go to Kyle on WhatsApp. The visitor fills in a short form, taps the button, and WhatsApp opens with the message already written. If they came from a quote link on the services page, that service is already chosen. On a phone, a call button stays on screen."
+    },
+    {
+      "p": "I have more on <a href=\"/pool-service-websites\">pool service websites</a>, and on <a href=\"/web-design-macarthur\">web design in Camden, Cobbitty and Campbelltown</a>."
+    }
+  ],
+  "after": [
+    {
+      "p": "The site went live in December 2026. Within two days it appeared first on Google for the business's own name. After launch I added extra pages for pool heating in nearby areas."
+    }
+  ],
+  "live": "On the work page, tap Madimack to filter the photos. Then open the Macarthur page and find the suburb list.",
+  "cta": {
+    "title": "Do you install or repair pool gear?<br><em>I'll build your site first.</em>",
+    "lead": "Send me your suburb, the pool equipment you work on and a few job photos. You see the preview before you pay."
+  }
+}

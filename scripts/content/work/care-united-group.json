@@ -1,0 +1,50 @@
+{
+  "type": "case",
+  "slug": "care-united-group",
+  "title": "Care United Group website: NDIS provider case study",
+  "description": "Care United Group is a registered NDIS provider in Auburn NSW. Its site lists the supports, links to the NDIS register and takes enquiries by WhatsApp.",
+  "lead": "Care United Group is a registered NDIS provider in Auburn. It supports people with disability across Sydney.",
+  "business": [
+    {
+      "p": "The support happens at home and out in the community. The site names four core services: health assistance, home care, support with daily personal activities, and community participation. There is also transport, in the group's own wheelchair-accessible van."
+    },
+    {
+      "p": "The NDIS Quality and Safeguards Commission has approved it for 13 registration groups, from daily personal activities to Supported Independent Living. It is open Monday to Saturday."
+    }
+  ],
+  "needed": [
+    {
+      "p": "The person enquiring may be a participant, a relative or a support coordinator, and a block on the home page speaks to all three. Four things had to be on the site:"
+    },
+    {
+      "ul": [
+        "A way for anyone to check the NDIS registration for themselves.",
+        "All 13 registration groups, in plain English.",
+        "The van, and how a wheelchair gets into it.",
+        "A form that asks who is enquiring, how the NDIS plan is managed and how they prefer to be contacted."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "There are four pages: home, services, about and contact. The services page gives each core service its own section, followed by transport. The 13 registration groups come after that, with their names simplified. All four pages link to the NDIS Commission register."
+    },
+    {
+      "p": "Each service section has a link to ask about it. Tap it and the contact form opens with that service already ticked. The form then asks if you are a participant, a family member or carer, a support coordinator or someone else. It also asks if the plan is self-managed, plan-managed or NDIA-managed. You can answer \"Not sure\"."
+    },
+    {
+      "p": "Nothing is sent until the visitor taps send. The form writes the enquiry into WhatsApp or a text message, and they send it from there. There is a call button for anyone who would rather talk, and a shorter form on the home page."
+    },
+    {
+      "p": "The van has its own block on the home page. Three captioned photos show the van, the side entry and the wheelchair lift."
+    },
+    {
+      "p": "If you are a provider too, read what I think <a href=\"/ndis-provider-websites\">NDIS provider websites</a> should cover. I also have a page on <a href=\"/web-design-western-sydney\">web design in Western Sydney</a> for other businesses around Auburn."
+    }
+  ],
+  "live": "On the services page, tap \"Ask about this service\" under home care. The form opens with home care ticked.",
+  "cta": {
+    "title": "Which supports do you provide?<br><em>I'll put them on a site.</em>",
+    "lead": "Send me your registration groups and the suburbs you cover. I will build the site first, and you check it before you pay."
+  }
+}

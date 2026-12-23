@@ -1,0 +1,31 @@
+{
+  "type": "case",
+  "slug": "christus-jewelry",
+  "title": "Christus Jewelry website: one-page jewellery case study",
+  "description": "Christus Jewelry is a one-page website for The Christus Collection by Celestial Ringdom: nine necklaces, medallions and tie bars, each linked to the shop.",
+  "lead": "Christus Jewelry is one page of necklaces, medallions and tie bars by Celestial Ringdom. They are inspired by a statue of Christ from 1838.",
+  "business": [
+    {"p": "The jewellery is called The Christus Collection. The statue behind it is the Christus, by Bertel Thorvaldsen. It shows the resurrected Christ with his arms extended in welcome."},
+    {"p": "There are nine pieces on the site. Necklace #744, a small figure of Christ, is listed in stainless steel, gold plate, sterling silver and 14K gold. The others are a two-tone necklace, two medallions and two tie bars. You can't order on the page. Each piece links to Celestial Ringdom's own shop, which is a separate website."}
+  ],
+  "needed": [
+    {"p": "The cart is on another website. This page has to introduce the pieces, then send people there. So it needed:"},
+    {"ul": [
+      "The story of the statue, above the jewellery.",
+      "A photo of every piece, because the same figure looks different in steel, silver and gold.",
+      "The metal and the size in writing. A 25mm pendant is hard to judge from a photo.",
+      "A link to the shop on every piece."
+    ]}
+  ],
+  "built": [
+    {"p": "The statue comes first, with a photo of a silver and a gold pendant. Two short paragraphs explain the sculpture. They quote its Danish inscription, \"Kommer til mig\", and give the English: \"Come unto me\"."},
+    {"p": "Scroll down and you reach the jewellery, under the heading \"Always Remember Him\". Every piece has a card with its photo, name, model number and a short description. Tap anywhere on the card and Celestial Ringdom's site opens. On a computer the cards sit three across. On a phone it is one at a time."},
+    {"p": "Below the cards are two buttons, one for the full collection and one for contact. Both go to Celestial Ringdom's website too. Tap the phone number in the footer and it starts a call."},
+    {"p": "The page has no cart and no prices. Taking payment on your own site is a different build. I explain it under <a href=\"/online-shop-websites\">online shop websites</a>."}
+  ],
+  "live": "Scroll to the nine cards and compare the same figure in steel, silver and gold.",
+  "cta": {
+    "title": "Do you make or sell jewellery?<br><em>Show the metals side by side.</em>",
+    "lead": "Send me a photo of each piece, with its metal and size. If you already have a shop, add the link. I build the page before you pay for it."
+  }
+}

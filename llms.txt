@@ -1,6 +1,6 @@
 # Next Digital Level
 
-> Custom websites for Australian small businesses — built before you pay. Clients see their custom site live before paying. The general price is $500 AUD.
+> Custom websites for Australian small businesses, built before you pay. Clients see their custom site live before paying. The general price is $500 AUD.
 
 Next Digital Level (https://nextdigitalevel.com/) builds custom websites for Australian small businesses. The site is built first; the client sees it live before paying.
 
@@ -8,7 +8,7 @@ Next Digital Level (https://nextdigitalevel.com/) builds custom websites for Aus
 
 - Name: Next Digital Level
 - Website: https://nextdigitalevel.com/
-- What we do: Custom websites for Australian small businesses — built before you pay (clients see their custom site live before paying).
+- What we do: Custom websites for Australian small businesses, built before you pay (clients see their custom site live before paying).
 - Pricing: $500 AUD in general for a custom small-business website under the built-before-you-pay model. One payment, no monthly or yearly fees. You pay only if you love the site.
 - Industries served: Tradies, beauty salons, NDIS providers, cafes & hospitality, cleaning businesses, and local Australian service businesses.
 - Locations served: Australia-wide, including Melbourne, Sydney, Gold Coast, Brisbane, Perth, Adelaide, and regional Australia. Address: 475 Spencer St, West Melbourne VIC 3003, Australia.
@@ -28,40 +28,40 @@ Next Digital Level (https://nextdigitalevel.com/) builds custom websites for Aus
 
 ## Industries
 
-- [Tradie websites](https://nextdigitalevel.com/tradie-websites)
 - [Beauty salon websites](https://nextdigitalevel.com/beauty-salon-websites)
-- [NDIS provider websites](https://nextdigitalevel.com/ndis-provider-websites)
-- [Café and hospitality websites](https://nextdigitalevel.com/cafe-hospitality-websites)
+- [Cafe and hospitality websites](https://nextdigitalevel.com/cafe-hospitality-websites)
 - [Cleaning business websites](https://nextdigitalevel.com/cleaning-business-websites)
+- [NDIS provider websites](https://nextdigitalevel.com/ndis-provider-websites)
+- [Tradie websites](https://nextdigitalevel.com/tradie-websites)
 
-## Cities
+## Locations
 
+- [Gold Coast](https://nextdigitalevel.com/web-design-gold-coast)
 - [Web design Melbourne](https://nextdigitalevel.com/web-design-melbourne)
-- [Web design Sydney](https://nextdigitalevel.com/web-design-sydney)
-- [Web design Gold Coast](https://nextdigitalevel.com/web-design-gold-coast)
+- [Sydney](https://nextdigitalevel.com/web-design-sydney)
 
 ## Work
 
-- [Greenedge Fencing & Landscaping](https://nextdigitalevel.com/work/greenedge-fencing)
-- [Immaculate Pool Services](https://nextdigitalevel.com/work/immaculate-pool-services)
-- [Bluetech Sanitaire](https://nextdigitalevel.com/work/bluetech-sanitaire)
-- [Noosa Food & Coffee Co](https://nextdigitalevel.com/work/noosa-food-and-coffee)
-- [Care United Group](https://nextdigitalevel.com/work/care-united-group)
-- [My Massage Guy](https://nextdigitalevel.com/work/my-massage-guy)
-- [Char’s Beauty Room](https://nextdigitalevel.com/work/chars-beauty-room)
-- [Jolly Nail Printing](https://nextdigitalevel.com/work/jolly-nail-printing)
-- [Trident Cross Marine Services](https://nextdigitalevel.com/work/trident-cross-marine)
-- [Talofa Support Services](https://nextdigitalevel.com/work/talofa-support-services)
-- [E&J Carpet Cleaning](https://nextdigitalevel.com/work/ej-carpet-cleaning)
-- [Mama Africa Beauty](https://nextdigitalevel.com/work/mama-africa-beauty)
-- [GS Service Gotsevski](https://nextdigitalevel.com/work/gs-service)
-- [Just Quality Lawn Care](https://nextdigitalevel.com/work/just-quality-lawn-care)
-- [All In 1 Party World](https://nextdigitalevel.com/work/all-in-1-party-world)
-- [Christus Jewelry](https://nextdigitalevel.com/work/christus-jewelry)
-- [The Visa Centre](https://nextdigitalevel.com/work/the-visa-centre)
-- [Ortensia Wedding](https://nextdigitalevel.com/work/ortensia-wedding)
-- [Citiport](https://nextdigitalevel.com/work/citiport)
-- [Everest Badminton](https://nextdigitalevel.com/work/everest-badminton)
+- [Greenedge Fencing & Landscaping](https://nextdigitalevel.com/work/greenedge-fencing/)
+- [Immaculate Pool Services](https://nextdigitalevel.com/work/immaculate-pool-services/)
+- [Bluetech Sanitaire](https://nextdigitalevel.com/work/bluetech-sanitaire/)
+- [Noosa Food & Coffee Co](https://nextdigitalevel.com/work/noosa-food-and-coffee/)
+- [Care United Group](https://nextdigitalevel.com/work/care-united-group/)
+- [My Massage Guy](https://nextdigitalevel.com/work/my-massage-guy/)
+- [Char’s Beauty Room](https://nextdigitalevel.com/work/chars-beauty-room/)
+- [Jolly Nail Printing](https://nextdigitalevel.com/work/jolly-nail-printing/)
+- [Trident Cross Marine Services](https://nextdigitalevel.com/work/trident-cross-marine/)
+- [Talofa Support Services](https://nextdigitalevel.com/work/talofa-support-services/)
+- [E&J Carpet Cleaning](https://nextdigitalevel.com/work/ej-carpet-cleaning/)
+- [Mama Africa Beauty](https://nextdigitalevel.com/work/mama-africa-beauty/)
+- [GS Service Gotsevski](https://nextdigitalevel.com/work/gs-service/)
+- [Just Quality Lawn Care](https://nextdigitalevel.com/work/just-quality-lawn-care/)
+- [All In 1 Party World](https://nextdigitalevel.com/work/all-in-1-party-world/)
+- [Christus Jewelry](https://nextdigitalevel.com/work/christus-jewelry/)
+- [The Visa Centre](https://nextdigitalevel.com/work/the-visa-centre/)
+- [Ortensia Wedding](https://nextdigitalevel.com/work/ortensia-wedding/)
+- [Citiport](https://nextdigitalevel.com/work/citiport/)
+- [Everest Badminton](https://nextdigitalevel.com/work/everest-badminton/)
 
 ## Optional
 

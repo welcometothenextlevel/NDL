@@ -1,0 +1,47 @@
+{
+  "type": "case",
+  "slug": "trident-cross-marine",
+  "title": "Trident Cross Marine Services website case study",
+  "description": "A mobile boat detailing and antifouling business on the Gold Coast. One page with its services, job photos, videos and a quote form.",
+  "lead": "Trident Cross Marine Services details, antifouls and restores boats on the Gold Coast. It is mobile, so the work happens where the boat is.",
+  "business": [
+    {
+      "p": "The site describes \"a fully mobile operation servicing the Gold Coast and surrounding areas\". That means the marina, your home or the boatyard, for commercial and recreational vessels. Joe answers the enquiries."
+    },
+    {
+      "p": "Above the waterline, the work starts with a wash or a cut and polish. It goes up to gelcoat repairs, colour-matched paint, ceramic protection and stainless restoration. Below it, Trident applies antifouling and takes the old coating off with a dustless system. The site states 25 years of marine industry experience and full insurance."
+    }
+  ],
+  "needed": [
+    {
+      "p": "Ten services need explaining, from gelcoat repairs to dustless antifouling removal. Boat owners also need to know that Trident comes to them. The page had to:"
+    },
+    {
+      "ul": [
+        "Explain each service in a line or two.",
+        "Say near the top that the work is mobile and insured.",
+        "Show real boats being worked on, with video of the old antifouling coming off.",
+        "Ask for the boat type and length in the quote form."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "I put the ten services on a single page, numbered, each with a short description. Menu links go to the services, the work, the service area, the reviews and the contact form. The service area section names three places to meet the boat: marina, home or boatyard."
+    },
+    {
+      "p": "Stainless hull vents are shown before and finished. The same section has three clips of dustless antifouling removal and a gallery of 15 photos called \"Recent vessels\". Three customer reviews sit below the gallery. A brand video higher up is captioned \"Everything we do, at a glance.\""
+    },
+    {
+      "p": "On a phone, Call Now and WhatsApp stay on the screen in a bar. The quote form asks for a name, a phone number, the boat type and length, and what needs doing. The button opens an email to Joe in the visitor's own app, with the answers filled in. The visitor presses send."
+    },
+    {
+      "p": "Other mobile trades can start with <a href=\"/tradie-websites\">tradie websites</a>. For businesses near Joe, there is <a href=\"/web-design-gold-coast\">web design on the Gold Coast</a>."
+    }
+  ],
+  "live": "Play the three clips of the old antifouling coming off, then look through \"Recent vessels\".",
+  "cta": {
+    "title": "Do you work on boats?<br><em>Look over the website first.</em>",
+    "lead": "Send me your list of marine services, the marinas or yards you work at and a few photos of boats you have done. I will build the preview, and you pay only if you love it."
+  }
+}

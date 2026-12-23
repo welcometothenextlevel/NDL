@@ -1,0 +1,76 @@
+{
+  "type": "location",
+  "path": "/web-design-gold-coast",
+  "title": "Web design Gold Coast: see your site before you pay",
+  "description": "Web design for Gold Coast small businesses, $500 AUD in general. Your site is built first. Example: Trident Cross Marine Services, mobile boat detailing.",
+  "eyebrow": "/ Gold Coast",
+  "crumb": "Gold Coast",
+  "h1": "Web design on the Gold Coast.<br><em>For small businesses.</em>",
+  "lead": "My name is Amin. I do web design for Gold Coast small businesses, and I work remotely. You will see your finished site before you pay for it, and you only pay if you love it.",
+  "areas": ["Gold Coast"],
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ Where you work",
+      "h2": "Coomera to Coolangatta, or only part of it?",
+      "body": [
+        {"p": "If you work across the whole Gold Coast, say that. If you don't, name the suburbs. A cleaner who stays around Robina and Burleigh Heads should put both names on the site, so nobody in Coomera has to ring and ask."},
+        {"p": "A postcode is too vague here. 4217 takes in Main Beach, Surfers Paradise and Bundall. Up north, 4216 is Runaway Bay, Paradise Point, Hollywell and more. I write out the suburb names, and only the ones you work in."},
+        {"p": "Down south there is the border. Coolangatta is in Queensland. Tweed Heads, next door, is in New South Wales. If you take jobs on both sides, your site should say so."}
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ On your pages",
+      "h2": "Your services, your number and your Google profile",
+      "cards": [
+        {"h": "Every service has a heading", "p": "Under it goes a plain description of the job, in the words your customers use."},
+        {"h": "One tap to call", "p": "I design for phones first. The buttons call you or open a message. If you have a shop, another one gives directions."},
+        {"h": "Linked to your Google profile", "p": "If you have no Google Business Profile, I create it. If yours has gaps, I fill them in. Then I link it to the site. To see how a profile works, read <a href=\"/guides/get-your-business-on-google-maps\">how to get your business on Google Maps</a>."}
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ Gold Coast client",
+      "h2": "A mobile boat detailer, my one Gold Coast client",
+      "intro": "I show 20 live client sites, and this is the only one for a Gold Coast business. I also built one for a coffee roaster in Noosa, Queensland. That is a separate region, north of Brisbane, so it has its own page: <a href=\"/web-design-noosa\">web design in Noosa</a>.",
+      "items": [
+        {
+          "slug": "trident-cross-marine",
+          "body": [
+            {"p": "Joe goes to the boat. The site says where he can do the work: at the marina, at home or at the boatyard. It gives the service area as \"Gold Coast & surrounding areas\"."},
+            {"p": "It is a single page with ten numbered services. Boat washing comes first, and antifouling and gelcoat repairs are further down. Three video clips show old antifouling being removed with a dustless system. Below them is a gallery of 15 photos of recent vessels."},
+            {"p": "The quote form asks for the boat type and length, and what needs doing. Pressing \"Send Enquiry\" opens the visitor's own email app with the message to Joe already written. On a phone, the call and WhatsApp buttons stay on screen."}
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ Working at a distance",
+      "h2": "You're on the Gold Coast, I'm not",
+      "steps": [
+        {"h": "Send me what you have", "p": "That means your services, the suburbs you cover, your logo and photos of real jobs. WhatsApp works. If you would rather talk, ask for a phone or video call."},
+        {"h": "You get a link", "p": "It opens a finished preview, designed around your photos and services. You have paid nothing at this point."},
+        {"h": "Tell me what to fix", "p": "Look at it on your phone. Start with the suburbs, because you know them and I am not there. A wrong photo or a clumsy line? I change it."},
+        {"h": "You love it, you pay, I publish", "p": "There is one payment. Then I put the site on your own domain and connect your Google Business Profile."}
+      ],
+      "after": [
+        {"p": "A custom small business website is <strong>$500 AUD</strong> in general. You pay once, with no monthly fees. If you don't love the site, you owe nothing. The time from first chat to going live is usually less than 48 hours."}
+      ]
+    }
+  ],
+  "faq_heading": "Questions from Gold Coast owners",
+  "faqs": [
+    {"q": "How much does a website cost on the Gold Coast?", "a": "I charge $500 AUD in general for a custom small business site, paid once. The scope can change with the number of pages, how much I have to write, and extras such as bookings or a catalogue."},
+    {"q": "Can I meet you in person?", "a": "No. My studio is Swiss, and I do everything by phone, WhatsApp or video call. I am the only person you deal with, any day of the week. My number is an Australian one: +61 488 894 068."},
+    {"q": "I'm mobile and have no shop. What do I put on the site?", "a": "Where you go, what you do there, and a form that asks what you need for a quote. Trident asks for the boat type and length. My page on <a href=\"/tradie-websites\">tradie websites</a> shows other businesses that travel to the job."},
+    {"q": "Do I need a website if I already have a Facebook page?", "a": "Not always. If you have all the work you want, it can wait. A website puts your services and suburbs on a domain that belongs to you. I go through both sides in my guide on <a href=\"/guides/do-tradies-need-a-website\">whether tradies need a website</a>."},
+    {"q": "Will I come up on Google for every Gold Coast suburb?", "a": "I can't promise that, for every suburb or for one. What I do is the groundwork: page titles, descriptions, speed and structure, plus your Google Business Profile."},
+    {"q": "Who owns the website and the domain?", "a": "You do, and the code is yours too. Already have a domain? I put the new site on it. If you don't, I help you pick one, and it is registered in your name."}
+  ],
+  "cta": {
+    "title": "No shopfront?<br><em>Show people where you go.</em>",
+    "lead": "Tell me what you do and how far you travel, from two suburbs to the whole coast."
+  }
+}

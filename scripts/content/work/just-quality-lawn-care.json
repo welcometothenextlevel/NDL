@@ -1,0 +1,35 @@
+{
+  "type": "case",
+  "slug": "just-quality-lawn-care",
+  "title": "Just Quality Lawn Care website: Delahey case study",
+  "description": "A one-page website for a lawn mowing and landscaping business in Delahey, VIC. It shows seven services, with a tap-to-call button and a free quote form.",
+  "lead": "Just Quality Lawn Care does lawn mowing, landscaping and garden maintenance from Delahey, in Melbourne's west.",
+  "business": [
+    {"p": "Veli and the team work in \"Delahey and the surrounding western Melbourne suburbs\", on residential and commercial properties. Their hours are Monday to Saturday, 7am to 5pm."},
+    {"p": "Mowing is one of seven services. They also do landscaping, turf laying, garden maintenance and rubbish removal, and they cut and trim trees and hedges. Hedge work is for houses, but also for schools, hotels, apartment complexes and strata-managed sites."}
+  ],
+  "needed": [
+    {"p": "If your hedge is overgrown or you have a pile of green waste, you might not think to ring a lawn care business. So the page has to:"},
+    {"ul": [
+      "Show all seven services, so nobody assumes it is mowing only.",
+      "Say where the work is done, starting with Delahey.",
+      "Give the working hours, including that Sunday is closed.",
+      "Keep the phone number within reach on a mobile."
+    ]}
+  ],
+  "built": [
+    {"p": "It is all on one page, with no separate service or suburb pages. The menu jumps to the services, the reasons to choose the business, the reviews, the service area and the contact section."},
+    {"p": "Each service has a card with a photo and a short description. The mowing card says regular or one-off, for homes, units and commercial grounds. Further down are four customer reviews. Below them, three steps show how a job runs: contact, quote, job done."},
+    {"p": "A visitor can ring or fill in the quote form:"},
+    {"ul": [
+      "<strong>Call.</strong> The number is in the header, the contact section and the footer. On a phone, a \"Call Now\" bar stays at the bottom of the screen.",
+      "<strong>Ask for a free quote.</strong> The form has three fields: name, phone and \"What do you need done?\". It opens the visitor's own email app with those details filled in. The site does not send the message itself."
+    ]},
+    {"p": "If you do this kind of work, read about <a href=\"/landscaping-lawn-care-websites\">landscaping and lawn care websites</a>. For businesses elsewhere in the city, there is <a href=\"/web-design-melbourne\">web design in Melbourne</a>."}
+  ],
+  "live": "Use your phone for this one. Scroll past the seven service cards and the \"Call Now\" bar is still there.",
+  "cta": {
+    "title": "Do you mow lawns or lay turf?<br><em>See the page and love it before you pay.</em>",
+    "lead": "Tell me the garden jobs you take on, the suburbs you drive to and your working days. I will use them to build your preview."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "type": "case",
+  "slug": "everest-badminton",
+  "title": "Everest Badminton website: 12-court centre case study",
+  "description": "Everest Badminton Centre has twelve courts in Campbellfield, Melbourne. Its site has pages for coaching, juniors and competitions, plus a WhatsApp form.",
+  "lead": "Everest Badminton Centre has twelve indoor courts in Campbellfield, in Melbourne's north.",
+  "business": [
+    {
+      "p": "The centre is open from 7am to 11pm, seven days a week. You can hire a court, or join a coaching group, a social competition or a league night. The pro shop sells and rents equipment."
+    },
+    {
+      "p": "Junior squads take ages 6 to 17. Clubs, schools and work teams can book a block of courts."
+    }
+  ],
+  "needed": [
+    {
+      "p": "A parent asking about junior squads doesn't need to read about work nights. A manager booking courts for the office can skip the squads. The pages were planned around that:"
+    },
+    {
+      "ul": [
+        "Coaching, juniors, social competitions and group hire get a page each.",
+        "People who already play can check the courts, floor and lighting.",
+        "Beginners can see that they are welcome.",
+        "A map shows where the centre is, and the nearby suburbs are named."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "The screenshot shows my version, which I built before the centre opened. It has seven pages: home, coaching, juniors, social competitions, corporate hire, memberships and booking."
+    },
+    {
+      "p": "The home page starts with the building: twelve courts, an eight-layer surface and anti-glare honeycomb lighting. Below that are six program cards, under the line \"Six routes up, one mountain\"."
+    },
+    {
+      "p": "Coaching has three levels: First Racquet, Improvers and Competitive. A beginner starts at the first. Juniors are grouped by age instead: 6 to 9, 10 to 13 and 14 to 17."
+    },
+    {
+      "p": "You can call, tap the WhatsApp button or fill in the \"Register your interest\" form. The form asks for your name, your email address and what you are interested in. When you send it, WhatsApp opens with those details already typed. The map is on the home page too, along with suburbs such as Craigieburn, Broadmeadows and Roxburgh Park."
+    },
+    {
+      "p": "The live site has been edited since then. Court bookings and membership signups now go through an outside booking system, and I did not build that part. My page on <a href=\"/website-design\">website design</a> explains how I work."
+    }
+  ],
+  "live": "On the home page, find the heading \"The name isn't decoration\". Then open the coaching page and compare First Racquet with Competitive.",
+  "cta": {
+    "title": "Do you run a sports venue?<br><em>Give each program its own page.</em>",
+    "lead": "Send me your opening hours, your programs and the age groups you coach. The preview comes first. If you don't love it, there is no bill."
+  }
+}

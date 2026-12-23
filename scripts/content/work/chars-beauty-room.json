@@ -1,0 +1,31 @@
+{
+  "type": "case",
+  "slug": "chars-beauty-room",
+  "title": "Char's Beauty Room website: skin studio case study",
+  "description": "Char's Beauty Room is a one-person skin and beauty studio in Altona Meadows. The site explains treatments, shows prices and links to online booking.",
+  "lead": "Char's Beauty Room is a private skin and beauty studio in Altona Meadows, Melbourne. Charmayne does every appointment.",
+  "business": [
+    {"p": "Charmayne, or Char, is the founder and therapist. She works by appointment, with one client in each slot. Her site says she has over 20 years in the skin and beauty industry."},
+    {"p": "Her skin treatments include Microneedling, Nano Infusion and Dermo Peel + LED. She also does SHR hair removal for women and men, waxing, brow and lash tinting, and special occasion makeup. The studio opens Wednesday to Saturday."}
+  ],
+  "needed": [
+    {"p": "A new client may not know what Nano Infusion or SHR means. They also have to start with the New Client Menu, whatever they came for. The site had to:"},
+    {"ul": [
+      "Explain the treatments, with prices and appointment lengths on the treatment pages.",
+      "Send first-timers to the right menu.",
+      "Keep the booking button within reach, because every appointment is booked online.",
+      "Put the rules in writing, such as 48 hours' notice to cancel or change."
+    ]}
+  ],
+  "built": [
+    {"p": "Each group of treatments has its own page: Bespoke Skin Reset, Corrective Treatments, Nano Infusion, SHR Hair Removal, Beauty Rituals and Treatment Journeys. That last one sets out the four and six-treatment plans. The New Client Menu gets one too, with five entry sessions. I explain this layout under <a href=\"/beauty-salon-websites\">beauty salon websites</a>."},
+    {"p": "You might know what bothers you about your skin but not which treatment to ask for. The home page has six skin concern tiles for that, and they lead to treatment pages. The gallery has 10 client results, each linked to its treatment."},
+    {"p": "\"Book Now\" is in the header of every page. Phones get a second button, fixed to the bottom edge. Both go to Char's Square booking page. To ring instead, tap the number in the footer."},
+    {"p": "The site answers 53 questions, spread over six pages. Corrective Treatments has 27 of them. Cancellations, late arrivals and parking are on the Salon Policy page. For businesses near Char's, there is my page on <a href=\"/web-design-altona\">web design in Altona</a>."}
+  ],
+  "live": "Pick a result in the gallery and follow its link. You land on the page for that treatment.",
+  "cta": {
+    "title": "Is your treatment menu a long one?<br><em>See it laid out as a website.</em>",
+    "lead": "Send me the treatment list with prices, and the link you use for bookings. I'll build a preview for you to look through."
+  }
+}

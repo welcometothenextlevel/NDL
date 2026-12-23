@@ -1,0 +1,125 @@
+{
+  "type": "industry",
+  "path": "/cafe-hospitality-websites",
+  "title": "Cafe websites and hospitality website design in Australia",
+  "description": "Websites for cafes, roasters and food producers, built before you pay. See the shop and wholesale page I built for Noosa Food & Coffee Co.",
+  "eyebrow": "/ Cafe and hospitality websites",
+  "crumb": "Cafe and hospitality websites",
+  "h1": "Cafe and hospitality websites.<br><em>What you sell and where to find it.</em>",
+  "lead": "I build cafe websites and hospitality websites for Australian owners. Your menu or products go at the top, then your address or your stockists. You see the finished site before you pay.",
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ What to show",
+      "h2": "Put the menu first, then the address and hours",
+      "body": [
+        {
+          "p": "A cafe's menu should be typed on the page, with prices. Nobody wants to pinch and zoom a PDF. If you roast coffee, list each one with its tasting notes and bag sizes."
+        },
+        {
+          "p": "Under that goes where to find you. For a cafe: the street address, the opening hours and a button for directions. If you make a product and have no counter, list your stockists."
+        },
+        {
+          "p": "Check that your hours match on your site and on your Google Business Profile. A wrong closing time on either one can send somebody to a locked door."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ What I build",
+      "h2": "Do you want people to visit, order or enquire?",
+      "intro": "Pick the one that matters most and I build the site around it. The other two can sit lower down.",
+      "cards": [
+        {
+          "h": "Visit",
+          "p": "For a cafe with tables. The menu, hours and address sit near the top, and one tap calls you or opens directions. The photos are of your own room and your own food."
+        },
+        {
+          "h": "Order",
+          "p": "For roasters and producers who post their goods. Each product has a photo, a price, its sizes and an Add to cart button. I have a separate page about <a href=\"/online-shop-websites\">online shop websites</a>."
+        },
+        {
+          "h": "Wholesale enquiry",
+          "p": "For anyone who supplies cafes, restaurants or grocers. Wholesale gets its own page and its own form. It asks for the business name, the suburb, the products and a rough weekly quantity."
+        }
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ Client example",
+      "h2": "A coffee and honey shop for a Noosa roaster",
+      "intro": "Noosa Food & Coffee Co is a roaster and honey seller, not a cafe with tables. Look at it for the shop and the wholesale page.",
+      "items": [
+        {
+          "slug": "noosa-food-and-coffee",
+          "body": [
+            {
+              "p": "The site sells roasted coffee, raw honey and honeycomb. There are four coffees on the coffee page, each with a tasting note and its own short video. The home page lists six IGA stores under \"Find us in store\", including Noosa, Caloundra and Bardon in Brisbane."
+            },
+            {
+              "p": "Sunrise Blend comes in 250g, 500g or 1kg. Shoppers pick a size and add it to the cart, which shows the subtotal, the postage and how close they are to free postage. They pay by card, through Stripe."
+            },
+            {
+              "p": "Cafes have their own wholesale page. It says there is no minimum order and that delivery runs from Gympie to Brisbane. Buyers tick the coffees they want and ask for prices. In December 2026 the coffee products were approved and shown in Google Shopping free listings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ How it works",
+      "h2": "How I build it, and when you pay",
+      "steps": [
+        {
+          "h": "You send me the menu",
+          "p": "WhatsApp is fine, or call me. I need your menu or product list with prices, and your opening hours or stockists. Add photos of the food, the room or the packaging."
+        },
+        {
+          "h": "I turn it into a website",
+          "p": "I lay out the pages with your photos, colours and words, then send you a link to look at. You still have not paid anything."
+        },
+        {
+          "h": "You look for mistakes",
+          "p": "Open it on your phone. You will spot things I cannot: a dish you stopped serving, last year's price, the wrong Sunday hours. I keep changing it until you love it."
+        },
+        {
+          "h": "You pay once and I publish it",
+          "p": "Your menu or shop goes live on your own domain, linked to your Google Business Profile. You only pay if you love the site. If you do not, you owe nothing."
+        }
+      ],
+      "after": [
+        {
+          "p": "A custom small business website is $500 AUD in general, with no monthly fees. It usually takes less than 48 hours from the first chat to the site being live. For what can change the scope, read the <a href=\"/website-cost-australia\">website cost guide for Australia</a>."
+        }
+      ]
+    }
+  ],
+  "faq_heading": "What cafe and food business owners ask",
+  "faqs": [
+    {
+      "q": "Can customers order and pay on my website?",
+      "a": "Yes. I can build a shop with a cart and card payment, as I did for the Noosa coffee roaster. If you only want people to come in, leave the shop out."
+    },
+    {
+      "q": "Does an online shop cost more than a simple cafe website?",
+      "a": "It can. A product catalogue can change the scope, and so can the number of pages. Tell me how many products you sell when you first message me."
+    },
+    {
+      "q": "Can I change the menu or prices once the site is live?",
+      "a": "Yes. Send me the new dish, price or hours on WhatsApp or by email. How much of that is included gets agreed on the call."
+    },
+    {
+      "q": "Will my products show up in Google Shopping?",
+      "a": "I cannot promise that. Noosa Food & Coffee Co's coffee products were approved and shown in free listings in December 2026, but your shop may go differently. My guide to <a href=\"/guides/google-shopping-free-listings-australia\">Google Shopping free listings in Australia</a> explains what a shop needs."
+    },
+    {
+      "q": "Do you need to come to my cafe?",
+      "a": "No. I work remotely, so a phone call, WhatsApp or a video call is enough. That goes for <a href=\"/web-design-noosa\">web design in Noosa and on the Sunshine Coast</a> too."
+    }
+  ],
+  "cta": {
+    "title": "Got a menu?<br><em>That is enough to start.</em>",
+    "lead": "A product list works too. Send it over, and pay nothing until you have seen the site and love it."
+  }
+}

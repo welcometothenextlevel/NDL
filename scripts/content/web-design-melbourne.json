@@ -1,0 +1,161 @@
+{
+  "type": "location",
+  "path": "/web-design-melbourne",
+  "title": "Web design in Melbourne for small businesses",
+  "description": "Web design in Melbourne for small businesses. See six sites, from Altona Meadows to Epping. $500 AUD in general, and you see yours before you pay.",
+  "eyebrow": "/ Melbourne",
+  "crumb": "Web design Melbourne",
+  "h1": "Web design in Melbourne<br><em>for small businesses.</em>",
+  "lead": "My web design clients in Melbourne are mostly in the west: Altona Meadows, Hoppers Crossing, Tarneit, Truganina and Delahey. You see your finished site before you pay for it.",
+  "areas": [
+    "Melbourne"
+  ],
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ Your suburbs",
+      "h2": "\"Melbourne\" does not tell people where you work",
+      "body": [
+        {
+          "p": "Someone in Tarneit with a broken fence can search for \"fencing Tarneit\". If your site only says \"Melbourne\", they cannot tell whether you would drive out there. You might be based in Epping, on the other side of the city."
+        },
+        {
+          "p": "A postcode is no clearer. Hoppers Crossing, Tarneit and Truganina all share 3029. So I write your suburbs on the site by name, next to the services you do there."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ What it says",
+      "h2": "A van or a shopfront changes what the site says",
+      "cards": [
+        {
+          "h": "You drive to customers",
+          "p": "The site gives your base, the suburbs around it and what you do there. From Delahey, that could mean Sydenham, St Albans and Taylors Hill."
+        },
+        {
+          "h": "Customers come to you",
+          "p": "They need your address, your hours and a button for directions. If you are in a shopping centre, the site names the centre and the suburb."
+        },
+        {
+          "h": "Your Google profile",
+          "p": "I create or complete your Google Business Profile and link it to the site. Doing it yourself? Use my <a href=\"/guides/get-your-business-on-google-maps\">Google Maps guide</a>."
+        }
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ Melbourne sites",
+      "h2": "Six Melbourne businesses, west and north",
+      "intro": "The smallest is one page. The biggest has 19.",
+      "items": [
+        {
+          "slug": "chars-beauty-room",
+          "body": [
+            {
+              "p": "Char works by appointment in Altona Meadows. Skin treatments and SHR hair removal have their own pages, with prices and session times. New clients have to start with a separate menu, which has its own page. \"Book now\" opens her Square booking page."
+            }
+          ]
+        },
+        {
+          "slug": "jolly-nail-printing",
+          "body": [
+            {
+              "p": "This is a vending machine in Hoppers Crossing that prints press-on nails. Five videos on the home page show it working. A second page has the seven nail sets. The third says where to find it inside Pacific Werribee and lists the rules. Venues that want one can email from there."
+            }
+          ]
+        },
+        {
+          "slug": "greenedge-fencing",
+          "body": [
+            {
+              "p": "Greenedge has two bases, Tarneit in the west and Epping in the north. Both have a page, and so do four other suburbs and all seven services. The Epping page explains how a shared fence gets replaced. You can call from every page."
+            }
+          ]
+        },
+        {
+          "slug": "talofa-support-services",
+          "body": [
+            {
+              "p": "Talofa works in the north and west, and says support is available across greater Melbourne. Its five pages include NDIS support and in-home aged care with Trilogy Care. The enquiry form has a choice for participants, one for family and carers, and one for support coordinators."
+            }
+          ]
+        },
+        {
+          "slug": "just-quality-lawn-care",
+          "body": [
+            {
+              "p": "Everything is on one page. The main heading names Delahey and western Melbourne. Below it are seven services with a photo each, from lawn mowing to rubbish removal. It gives the hours too, Monday to Saturday. On a phone, a \"Call Now\" bar stays in view as you scroll."
+            }
+          ]
+        },
+        {
+          "slug": "all-in-1-party-world",
+          "body": [
+            {
+              "p": "This one is a sample redesign of a Truganina party shop's home page. It shows 12 products with prices, and you can filter for balloons, decorations or gifts. To buy, you go through to the shop's existing online store. The address, opening hours and a map are further down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ Working remotely",
+      "h2": "I build it from Switzerland, you check it in Melbourne",
+      "steps": [
+        {
+          "h": "Start with your suburb list",
+          "p": "WhatsApp or ring me on my Australian number. A video call is fine too. I need your suburbs, your services and some photos."
+        },
+        {
+          "h": "A link arrives on your phone",
+          "p": "That is the free preview. I design it around your services, photos and colours."
+        },
+        {
+          "h": "Read it like a customer",
+          "p": "Is a suburb missing? Is that the right photo? I adjust it until you love it."
+        },
+        {
+          "h": "Pay once, and it is yours",
+          "p": "The site goes live on your domain. Both belong to you. First chat to live usually takes less than 48 hours."
+        }
+      ],
+      "after": [
+        {
+          "p": "A custom small business website is $500 AUD in general. There are no monthly fees. You only pay if you love it. If you do not, you owe nothing."
+        },
+        {
+          "p": "Three parts of the west have their own page: <a href=\"/web-design-werribee\">Werribee and Hoppers Crossing</a>, <a href=\"/web-design-tarneit\">Tarneit and Truganina</a>, and <a href=\"/web-design-altona\">Altona and Altona Meadows</a>."
+        }
+      ]
+    }
+  ],
+  "faq_heading": "What Melbourne owners might ask",
+  "faqs": [
+    {
+      "q": "What would make my website cost more or less?",
+      "a": "The number of pages, how much writing there is, whether you already have photos, and extras such as bookings."
+    },
+    {
+      "q": "Can you come and meet me in Melbourne?",
+      "a": "No. I am in Switzerland, so it is phone, WhatsApp or video call, any day of the week."
+    },
+    {
+      "q": "Do you only build for the western suburbs?",
+      "a": "No. Greenedge also has a base in Epping, and I can build for a business anywhere in Melbourne."
+    },
+    {
+      "q": "I work in ten suburbs. Do I need ten pages?",
+      "a": "Probably not. A suburb gets a page when there is something different to say about it. The rest can go in a list."
+    },
+    {
+      "q": "Will my site come up first for my suburb?",
+      "a": "No promises there. I do the search basics: titles, descriptions, speed and page structure."
+    }
+  ],
+  "cta": {
+    "title": "Where in Melbourne do you work?<br><em>Name the suburbs.</em>",
+    "lead": "Message me the list and what you do. I will send back a preview you can open on your phone."
+  }
+}

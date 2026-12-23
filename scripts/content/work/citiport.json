@@ -1,0 +1,47 @@
+{
+  "type": "case",
+  "slug": "citiport",
+  "title": "Citiport website: Sydney airport shuttle case study",
+  "description": "Citiport runs airport, cruise and NDIS transport across Sydney. Its six-page site lists fares by route and keeps a Call button on screen on a phone.",
+  "lead": "Citiport drives people door to door to Sydney Airport and the cruise terminals. The shuttle runs 24 hours a day.",
+  "business": [
+    {
+      "p": "At the airport, Citiport covers T1 International and the T2 and T3 Domestic terminals. For cruises, it goes to Circular Quay and White Bay. The vans are 11-seat Toyota HiAces. Large groups and oversized baggage get a luggage trailer."
+    },
+    {
+      "p": "It also does NDIS and accessible transport, corporate and group transfers, and private trips for weddings, formals and nights out. The site gives its area as Sydney Metro, Western Sydney, the North Shore and the Northern Suburbs."
+    }
+  ],
+  "needed": [
+    {
+      "p": "Someone with a flight to catch wants two things from a shuttle site: the fare and the phone number. Citiport's site needed:"
+    },
+    {
+      "ul": [
+        "Fares by route, so someone in Parramatta or Bondi sees a price before calling.",
+        "A phone number that is easy to reach at any hour, since the vans run day and night.",
+        "Separate details for airport, cruise, NDIS and corporate trips.",
+        "The NSW passenger transport accreditation, near the top."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "The site has six pages: home, services, fares, about, contact and book. Services are in seven numbered sections, from airport transfers to the luggage trailer. The fares page lists seven one-way routes for up to four passengers. Sydney CBD to the airport is $75. From Parramatta it is $95. The site calls these prices indicative."
+    },
+    {
+      "p": "On the home page, you pick a pickup area, a drop-off area, a date and the number of passengers. That takes you to a booking request in three steps: trip, contact, confirm. It asks for a flight number only if you chose the airport."
+    },
+    {
+      "p": "The booking form, the enquiry form and online payment are laid out but not connected yet. For now, people book by phone. On a mobile, the Call and Book now buttons are fixed in a bar, so they don't scroll away. The accreditation number is in a badge at the top of the home page."
+    },
+    {
+      "p": "To see what I include in every site, read about <a href=\"/website-design\">small business website design</a>."
+    }
+  ],
+  "live": "Find the Parramatta fare on the fares page. Then go to the services page and read the NDIS section.",
+  "cta": {
+    "title": "Do you drive passengers?<br><em>Put your fares where they can see them.</em>",
+    "lead": "Send me your routes, what you charge for each and a photo of the van. I will build a preview first. You pay after you have looked at it, and only if you love it."
+  }
+}

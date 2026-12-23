@@ -1,0 +1,145 @@
+{
+  "type": "location",
+  "path": "/web-design-sydney",
+  "title": "Web design in Sydney for small businesses",
+  "description": "Web design in Sydney for small businesses, $500 AUD in general. See sites I built for clients in Auburn, Cobbitty and around Liverpool and Fairfield.",
+  "eyebrow": "/ Web design Sydney",
+  "crumb": "Sydney",
+  "h1": "Web design in Sydney.<br><em>Start with the suburbs you work in.</em>",
+  "lead": "I do web design for small businesses, and three of my clients work in Sydney. One is in Auburn, one is in Cobbitty and one cleans carpets around Liverpool and Fairfield. You see your site before you pay.",
+  "areas": [
+    "Sydney"
+  ],
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ Your part of Sydney",
+      "h2": "You probably don't work in all of Sydney",
+      "body": [
+        {
+          "p": "A carpet cleaner in Liverpool may not want a job in Palm Beach. If the site only says \"Sydney\", someone there could still ring."
+        },
+        {
+          "p": "My first question is where you go. Someone might type \"carpet cleaning Casula\" or \"pool heater Castle Hill\". Your site should use those same plain words."
+        },
+        {
+          "p": "Some names need a second look. Fairfield is a suburb, but also a council area of 27 suburbs, and Victoria has a Fairfield too. There is more local detail in <a href=\"/web-design-western-sydney\">web design in Liverpool, Fairfield and Auburn</a> and <a href=\"/web-design-macarthur\">web design in Camden, Cobbitty and Campbelltown</a>."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ What I build",
+      "h2": "Suburbs, services and a call button",
+      "cards": [
+        {
+          "h": "Your suburbs, by name",
+          "p": "It can be one suburb, or a region like the Inner West. If you can describe your work in Casula, Casula can have a page. If you can't, it goes in a list."
+        },
+        {
+          "h": "Services in your customers' words",
+          "p": "I name each service the way a customer would say it on the phone."
+        },
+        {
+          "h": "A button that calls you",
+          "p": "One tap calls you or opens a message. I also write the page titles and descriptions, and link your Google Business Profile to the site."
+        }
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ Sydney clients",
+      "h2": "An NDIS provider, a carpet cleaner and a pool business",
+      "items": [
+        {
+          "slug": "care-united-group",
+          "body": [
+            {
+              "p": "This provider is in Auburn but supports people all over Sydney. The site lists no suburbs and invites you to ask about yours. The services page explains four core services and transport, then lists 13 registration groups in plain English."
+            },
+            {
+              "p": "The wheelchair-accessible van has its own section, with photos of the side entry and the lift. You can call, open WhatsApp or fill in a quote form. I also have a page about <a href=\"/ndis-provider-websites\">websites for NDIS providers</a>."
+            }
+          ]
+        },
+        {
+          "slug": "ej-carpet-cleaning",
+          "body": [
+            {
+              "p": "The home page has four services and a list of 65 areas. Eight suburb pages were added and submitted to Google on 23 December 2026: Liverpool, Fairfield, Cabramatta, Green Valley, Bonnyrigg, Moorebank, Prestons and Casula."
+            },
+            {
+              "p": "Each suburb page shows the postcode, answers four questions and has a quote form that opens WhatsApp. The Liverpool page says: \"Tiles are easy to mop. Grout is not.\" For other cleaners, see <a href=\"/cleaning-business-websites\">cleaning business websites</a>."
+            }
+          ]
+        },
+        {
+          "slug": "immaculate-pool-services",
+          "body": [
+            {
+              "p": "Kyle is based in Cobbitty but works across Sydney and beyond. His site has nine area pages for pool heater installation. One is for the Hills District, another for the Northern Beaches, and each has a \"WhatsApp Kyle\" button."
+            },
+            {
+              "p": "Within two days of going live in December 2026, the site appeared first on Google for its own business name. Extra pages for pool heating in nearby areas were added after launch. If you look after pools, see <a href=\"/pool-service-websites\">pool service websites</a>."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ Build and payment",
+      "h2": "I build it from a distance, and you check the suburbs",
+      "steps": [
+        {
+          "h": "Tell me where you want work",
+          "p": "WhatsApp me or ring my Australian number. Video calls are fine too. Tell me your services and the suburbs you want jobs in, then send your logo and some photos."
+        },
+        {
+          "h": "Then you get a preview",
+          "p": "I write it and design it with your colours, photos and suburb names. You open it from a link and pay nothing at this point."
+        },
+        {
+          "h": "Try it like a customer",
+          "p": "Tap the call button on your own phone. Then read the suburb list. If I left one out or got a service wrong, tell me and I fix it."
+        },
+        {
+          "h": "Pay once and go live",
+          "p": "The site goes live on your domain, and you own both. Usually that is less than 48 hours after you and I first talk."
+        }
+      ],
+      "after": [
+        {
+          "p": "For a custom small business website, the price is $500 AUD in general. That is one payment and no monthly fees. You only pay if you love it. If you don't, you owe nothing."
+        }
+      ]
+    }
+  ],
+  "faq_heading": "Questions from Sydney business owners",
+  "faqs": [
+    {
+      "q": "How much does a website cost in Sydney?",
+      "a": "Mine are $500 AUD in general, in Auburn or on the Northern Beaches. More area pages, or extras like bookings, can change the scope."
+    },
+    {
+      "q": "Do you come to Sydney to meet clients?",
+      "a": "No, I work remotely. Pick a time that suits you, any day of the week, and I will talk to you by phone, WhatsApp or video call."
+    },
+    {
+      "q": "Can you get me to the top of Google for all of Sydney?",
+      "a": "No, and I will not promise you a position for one suburb either. I can put your services and suburbs in the page titles, the descriptions and the text."
+    },
+    {
+      "q": "I work all over Sydney. Which areas do I put on the site?",
+      "a": "Your base first, then the places where you want more work. The others can go in a list, as on the E&J home page."
+    },
+    {
+      "q": "Can I add another suburb later?",
+      "a": "Yes. Message me the suburb and what you do there. You and I agree on the call what is included after launch."
+    }
+  ],
+  "cta": {
+    "title": "Which suburbs do you work in?<br><em>Start with three.</em>",
+    "lead": "Send me three suburbs and your business name. I will build a site around them for you to look at."
+  }
+}

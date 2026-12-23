@@ -1,0 +1,136 @@
+{
+  "type": "industry",
+  "path": "/cleaning-business-websites",
+  "title": "Cleaning business websites | Next Digital Level",
+  "description": "Websites for carpet cleaners and cleaning businesses, with suburb pages and a call button. See the one I built for E&J in Liverpool and Fairfield.",
+  "eyebrow": "/ Cleaning business websites",
+  "crumb": "Cleaning business websites",
+  "h1": "Cleaning business websites.<br><em>Built around your suburbs.</em>",
+  "lead": "I build websites for carpet cleaners and other cleaning businesses. People can see what you clean and which suburbs you go to, then call or message you. I build the site first. You look at it, then decide whether to pay.",
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ The first thing to say",
+      "h2": "Say what you clean and where you go",
+      "body": [
+        {
+          "p": "A tenant in Casula with a stained carpet should not have to ring to find out if you do carpets, or if you come to Casula. Both belong on the site, in words, where they are easy to spot."
+        },
+        {
+          "p": "You also work inside people's homes. The Green Valley page I built for E&J Carpet Cleaning says it outright: \"It is fair to ask who you are letting in\". If you have insurance, a police check or an ABN, I put that near the top."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ What I build",
+      "h2": "Your services, your suburbs and a quote form",
+      "cards": [
+        {
+          "h": "Every cleaning job by name",
+          "p": "Each one gets a line on what it covers. End of lease is the one to spell out: carpets only, or the full clean?"
+        },
+        {
+          "h": "A page for each main suburb",
+          "p": "The suburb goes in the title and the heading. The text is about the work you do there."
+        },
+        {
+          "h": "Call, WhatsApp or a short form",
+          "p": "The call and WhatsApp buttons are on the suburb pages too. The form asks for a name, a contact and the type of cleaning."
+        }
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ A real example",
+      "h2": "E&J Carpet Cleaning, Liverpool and Fairfield",
+      "items": [
+        {
+          "slug": "ej-carpet-cleaning",
+          "body": [
+            {
+              "p": "E&J cleans more than carpets, so the home page has four service cards: carpets and rugs, upholstery, windows, and tiles and grout. The full list of areas is further down. Eight suburb pages make up the rest of the site."
+            },
+            {
+              "p": "Those eight are Liverpool, Fairfield, Cabramatta, Green Valley, Bonnyrigg, Moorebank, Prestons and Casula. I submitted them to Google on 23 December 2026. No two have the same text. Each answers four questions, links to nearby suburbs and covers end of lease carpet cleaning."
+            },
+            {
+              "p": "There is a call button, a WhatsApp button and a quote form that asks which service is needed. Sending the form opens WhatsApp with the person's details already typed in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "eyebrow": "/ Suburb pages",
+      "h2": "Which suburbs get their own page",
+      "body": [
+        {
+          "p": "Pick the suburbs you most want to work in. The rest can go in a list on the home page. E&J names 65 areas there, and eight of them have a page."
+        },
+        {
+          "p": "I would rather build you four suburb pages with something to say than thirty with only the name changed. On the E&J site, Cabramatta mentions bench seating. Moorebank mentions reception seating."
+        },
+        {
+          "p": "For cleaners in the same part of Sydney, I have a page about <a href=\"/web-design-western-sydney\">web design in Liverpool, Fairfield and Auburn</a>. If you do trade work as well, there is one about <a href=\"/tradie-websites\">websites for tradies</a>."
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ How it works",
+      "h2": "How I build your cleaning website",
+      "steps": [
+        {
+          "h": "Tell me what you clean",
+          "p": "WhatsApp me or call. I need your services, your suburbs, and whether you do homes, offices or both. Job photos help if you have some."
+        },
+        {
+          "h": "I write and build the pages",
+          "p": "That covers the service list, the suburb pages and the buttons. You get a link to the finished site, and there is nothing to pay yet."
+        },
+        {
+          "h": "You check the suburbs and the number",
+          "p": "Go through it on your phone. Is there a suburb you do not go to, or a service you no longer do? Does the call button ring your number? Send me the changes."
+        },
+        {
+          "h": "I put it on your domain",
+          "p": "It is usually live less than 48 hours after the first chat. I also link it to your Google Business Profile. If you do not have a profile yet, read my guide to <a href=\"/guides/get-your-business-on-google-maps\">getting your business on Google Maps</a>."
+        }
+      ],
+      "after": [
+        {
+          "p": "A custom small business website is $500 AUD in general. That is one payment, with no monthly fees. You only pay if you love it. If you do not, you owe nothing. Give me your suburb list in the first chat, because the number of suburb pages can change the scope."
+        }
+      ]
+    }
+  ],
+  "faq_heading": "What cleaners ask about a website",
+  "faqs": [
+    {
+      "q": "Do I have to put my cleaning prices on the site?",
+      "a": "No. The E&J site shows no prices and offers a free quote. If you charge a set price per room and want it on the site, I can show it."
+    },
+    {
+      "q": "I clean homes and offices. Do I need two websites?",
+      "a": "No, one will do. Each E&J suburb page covers both, with a part about offices and shops."
+    },
+    {
+      "q": "Will suburb pages put me first on Google?",
+      "a": "I make no promise about that. A suburb page tells someone in Prestons that you clean there, and what you clean. For timing, read my guide on <a href=\"/guides/how-long-to-appear-on-google\">how long a new site takes to appear on Google</a>."
+    },
+    {
+      "q": "What if I start doing tiles and grout later?",
+      "a": "I can add it to the site. Message me on WhatsApp or by email. You and I agree on the call what is included."
+    },
+    {
+      "q": "I already have a domain. Can I keep it?",
+      "a": "Yes. The new site goes on it, so your web address stays the same. If you still need a domain, I help you choose one and it is registered in your name."
+    }
+  ],
+  "cta": {
+    "title": "What do you clean, and where?<br><em>Send me the list.</em>",
+    "lead": "Carpets, windows, whole offices: write it the way you would tell a customer. I will build the site from that, and you see it before you pay."
+  }
+}

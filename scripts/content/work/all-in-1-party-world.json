@@ -1,0 +1,52 @@
+{
+  "type": "case",
+  "slug": "all-in-1-party-world",
+  "title": "All In 1 Party World website: party shop case study",
+  "description": "A home page design for a party supplies, gift and event hire shop in Truganina, with links into its online store and calls in one tap.",
+  "lead": "All In 1 Party World is a party shop in Truganina, Victoria. It sells party supplies, balloons and gifts, makes up gift hampers and hires out event equipment.",
+  "business": [
+    {
+      "p": "Balloons come in latex, foil and custom. The shop also stocks streamers, banners and garlands, and the plates, cups, napkins and tablecloths for the table. Costumes, toys, favours and homeware are in the range too."
+    },
+    {
+      "p": "Pick several items and the team can turn them into a gift hamper. Party and event equipment is under Hire Shop. The doors are open seven days, and there is an online store as well."
+    }
+  ],
+  "needed": [
+    {
+      "p": "The online store handles the buying. A home page has to show a first-time visitor the range, then send them to the right part of the store. It needs:"
+    },
+    {
+      "ul": [
+        "Categories, because hiring equipment and buying balloons are different errands.",
+        "Occasions, for someone who knows it is a baby shower but not what to buy.",
+        "An explanation of hampers: the customer picks the items and the team puts them together.",
+        "Opening hours, a map and a phone number, for people who prefer to go in."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "This is a one-page sample at its own web address. It does not replace the store. Buying still happens there, and the cart icon links to it."
+    },
+    {
+      "ul": [
+        "<strong>Seven category cards.</strong> Decorations, Hire Shop, Party Supplies, Festive, Gifts / Toys, Homeware and Specials. Each opens the matching part of the store.",
+        "<strong>Six occasion cards.</strong> Birthdays, baby showers, weddings, kids' parties, seasonal, and gifts and hampers.",
+        "<strong>Twelve products with prices.</strong> You can search them, or filter by decorations, balloons or gifts. Tap one and it opens on the store.",
+        "<strong>A hamper section.</strong> It has two buttons. One starts an email with the subject already filled in, and the other calls the shop."
+      ]
+    },
+    {
+      "p": "There is no enquiry form. People call, email or tap for directions. The hire section names no items or prices, and links to the Hire Shop category instead."
+    },
+    {
+      "p": "If you supply weddings, see <a href=\"/wedding-event-websites\">wedding and event websites</a>. If your shop is nearby, see <a href=\"/web-design-tarneit\">web design in Tarneit and Truganina</a>."
+    }
+  ],
+  "live": "Filter the twelve products by balloons and tap one to see it open on the store. Then find the two hamper buttons.",
+  "cta": {
+    "title": "Do you sell or hire party gear?<br><em>Ask me for a sample home page.</em>",
+    "lead": "Send me your product categories, the occasions you supply and a few photos of the shop. I will build the page, and you pay nothing until you have seen it."
+  }
+}

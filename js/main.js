@@ -91,26 +91,26 @@
     }).observe(region);
   });
   var WORK = [
-    { name: "Greenedge Fencing", cat: "Fencing & landscaping · Melbourne", url: "https://greenedgefencing.com.au/", img: "greenedge", caseUrl: "/work/greenedge-fencing" },
-    { name: "Immaculate Pool Services", cat: "Pool heating & equipment · Cobbitty, NSW", url: "https://immaculatepoolservices.com.au/", img: "immaculatepool", caseUrl: "/work/immaculate-pool-services" },
-    { name: "Bluetech Sanitaire", cat: "Plumbing · Prilly, Switzerland", url: "https://bluetech-sarl.com/", img: "bluetech", caseUrl: "/work/bluetech-sanitaire" },
-    { name: "Noosa Food & Coffee Co", cat: "Roasted coffee & raw honey · Noosa, QLD", url: "https://noosafoodandcoffeeco.com.au/", img: "noosa", caseUrl: "/work/noosa-food-and-coffee" },
-    { name: "Care United Group", cat: "NDIS provider · Auburn, Sydney", url: "https://www.cugndis.com.au/", img: "careunited", caseUrl: "/work/care-united-group" },
-    { name: "My Massage Guy", cat: "Remedial massage · Albury, NSW", url: "https://mymassageguy.com.au/", img: "mymassageguy", caseUrl: "/work/my-massage-guy" },
-    { name: "Char's Beauty Room", cat: "Beauty studio · Altona Meadows, VIC", url: "https://charsbeautyroom.com.au/", img: "charsbeautyroom", caseUrl: "/work/chars-beauty-room" },
-    { name: "Jolly Nail Printing", cat: "Nail printing · Hoppers Crossing, VIC", url: "https://jollynailprinting.com.au/", img: "jollynail", caseUrl: "/work/jolly-nail-printing" },
-    { name: "Trident Cross Marine", cat: "Mobile boat detailing · Gold Coast", url: "https://tridentcrossmarineservices.com/", img: "trident", caseUrl: "/work/trident-cross-marine" },
-    { name: "Talofa Support Services", cat: "NDIS services · Melbourne", url: "https://talofasupportservices.com.au/", img: "talofa", caseUrl: "/work/talofa-support-services" },
-    { name: "E&J Carpet Cleaning", cat: "Carpet cleaning · Liverpool & Fairfield, NSW", url: "https://ej-carpetcleaning.com/", img: "ejcarpet", caseUrl: "/work/ej-carpet-cleaning" },
-    { name: "Mama Africa Beauty", cat: "Braids & hair care · Payerne, Switzerland", url: "https://mamaafrica-beauty.ch/", img: "mamaafrica", caseUrl: "/work/mama-africa-beauty" },
-    { name: "GS Service Gotsevski", cat: "Painting & renovation · Puidoux, Switzerland", url: "https://welcometothenextlevel.github.io/GS-Service/", img: "gsservice", caseUrl: "/work/gs-service" },
-    { name: "Just Quality Lawn Care", cat: "Lawn & garden · Melbourne", url: "https://welcometothenextlevel.github.io/justqualitylawncare/", img: "justquality", caseUrl: "/work/just-quality-lawn-care" },
-    { name: "All In 1 Party World", cat: "Party hire · Victoria", url: "https://welcometothenextlevel.github.io/allin1partyworld/", img: "allin1", caseUrl: "/work/all-in-1-party-world" },
-    { name: "Christus Jewelry", cat: "Jewellery · online shop", url: "https://christusjewelry.com/", img: "christusjewelry", caseUrl: "/work/christus-jewelry" },
-    { name: "The Visa Centre", cat: "Migration agency", url: "https://welcometothenextlevel.github.io/thevisacentre/", img: "thevisacentre", caseUrl: "/work/the-visa-centre" },
-    { name: "Ortensia Wedding", cat: "Wedding planning", url: "https://welcometothenextlevel.github.io/ortensiawedding/", img: "ortensia", caseUrl: "/work/ortensia-wedding" },
-    { name: "Citiport", cat: "Transport & booking", url: "https://welcometothenextlevel.github.io/citiport/", img: "citiport", caseUrl: "/work/citiport" },
-    { name: "Everest Badminton", cat: "Sports club", url: "https://welcometothenextlevel.github.io/badminton/", img: "everest", caseUrl: "/work/everest-badminton" }
+    { name: "Greenedge Fencing", cat: "Fencing & landscaping · Melbourne", url: "https://greenedgefencing.com.au/", img: "greenedge", caseUrl: "/work/greenedge-fencing/" },
+    { name: "Immaculate Pool Services", cat: "Pool heating & equipment · Cobbitty, NSW", url: "https://immaculatepoolservices.com.au/", img: "immaculatepool", caseUrl: "/work/immaculate-pool-services/" },
+    { name: "Bluetech Sanitaire", cat: "Plumbing · Prilly, Switzerland", url: "https://bluetech-sarl.com/", img: "bluetech", caseUrl: "/work/bluetech-sanitaire/" },
+    { name: "Noosa Food & Coffee Co", cat: "Roasted coffee & raw honey · Noosa, QLD", url: "https://noosafoodandcoffeeco.com.au/", img: "noosa", caseUrl: "/work/noosa-food-and-coffee/" },
+    { name: "Care United Group", cat: "NDIS provider · Auburn, Sydney", url: "https://www.cugndis.com.au/", img: "careunited", caseUrl: "/work/care-united-group/" },
+    { name: "My Massage Guy", cat: "Remedial massage · Albury, NSW", url: "https://mymassageguy.com.au/", img: "mymassageguy", caseUrl: "/work/my-massage-guy/" },
+    { name: "Char's Beauty Room", cat: "Beauty studio · Altona Meadows, VIC", url: "https://charsbeautyroom.com.au/", img: "charsbeautyroom", caseUrl: "/work/chars-beauty-room/" },
+    { name: "Jolly Nail Printing", cat: "Nail printing · Hoppers Crossing, VIC", url: "https://jollynailprinting.com.au/", img: "jollynail", caseUrl: "/work/jolly-nail-printing/" },
+    { name: "Trident Cross Marine", cat: "Mobile boat detailing · Gold Coast", url: "https://tridentcrossmarineservices.com/", img: "trident", caseUrl: "/work/trident-cross-marine/" },
+    { name: "Talofa Support Services", cat: "NDIS services · Melbourne", url: "https://talofasupportservices.com.au/", img: "talofa", caseUrl: "/work/talofa-support-services/" },
+    { name: "E&J Carpet Cleaning", cat: "Carpet cleaning · Liverpool & Fairfield, NSW", url: "https://ej-carpetcleaning.com/", img: "ejcarpet", caseUrl: "/work/ej-carpet-cleaning/" },
+    { name: "Mama Africa Beauty", cat: "Braids & hair care · Payerne, Switzerland", url: "https://mamaafrica-beauty.ch/", img: "mamaafrica", caseUrl: "/work/mama-africa-beauty/" },
+    { name: "GS Service Gotsevski", cat: "Painting & renovation · Puidoux, Switzerland", url: "https://welcometothenextlevel.github.io/GS-Service/", img: "gsservice", caseUrl: "/work/gs-service/" },
+    { name: "Just Quality Lawn Care", cat: "Lawn & garden · Melbourne", url: "https://welcometothenextlevel.github.io/justqualitylawncare/", img: "justquality", caseUrl: "/work/just-quality-lawn-care/" },
+    { name: "All In 1 Party World", cat: "Party hire · Victoria", url: "https://welcometothenextlevel.github.io/allin1partyworld/", img: "allin1", caseUrl: "/work/all-in-1-party-world/" },
+    { name: "Christus Jewelry", cat: "Jewellery · online shop", url: "https://christusjewelry.com/", img: "christusjewelry", caseUrl: "/work/christus-jewelry/" },
+    { name: "The Visa Centre", cat: "Migration agency", url: "https://welcometothenextlevel.github.io/thevisacentre/", img: "thevisacentre", caseUrl: "/work/the-visa-centre/" },
+    { name: "Ortensia Wedding", cat: "Marriage celebrant", url: "https://welcometothenextlevel.github.io/ortensiawedding/", img: "ortensia", caseUrl: "/work/ortensia-wedding/" },
+    { name: "Citiport", cat: "Transport & booking", url: "https://welcometothenextlevel.github.io/citiport/", img: "citiport", caseUrl: "/work/citiport/" },
+    { name: "Everest Badminton", cat: "Badminton centre · Melbourne", url: "https://everestbadmintoncentre.com.au/", img: "everest", caseUrl: "/work/everest-badminton/" }
   ];
   // Auto-scroll for the looping strips. A frame moves the strip by about half
   // a pixel and iOS Safari rounds scrollLeft to whole pixels, so adding to

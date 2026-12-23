@@ -9,20 +9,18 @@ from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent
 CORE = ["index.html", "reviews.html", "privacy.html", "404.html"]
-INDEXABLE = CORE[:-1] + [
-    "about.html",
-    "website-design.html",
-    "website-cost-australia.html",
-    "tradie-websites.html",
-    "beauty-salon-websites.html",
-    "ndis-provider-websites.html",
-    "cafe-hospitality-websites.html",
-    "cleaning-business-websites.html",
-    "web-design-melbourne.html",
-    "web-design-sydney.html",
-    "web-design-gold-coast.html",
-]
-INDEXABLE += [str(p.relative_to(ROOT)) for p in sorted((ROOT / "work").glob("*/index.html"))]
+import importlib.util
+
+_spec = importlib.util.spec_from_file_location("build_au_pages", ROOT / "scripts" / "build-au-pages.py")
+GEN = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(GEN)
+GEN.load_content()
+# every indexable Australian page, from the generator's own list (so new pages are checked as soon as they exist)
+INDEXABLE = [GEN.rel_for(p) for p in GEN.site_paths() if not p.startswith("/us/")]
+SERVICE_PAGES = {"website-design.html", "website-cost-australia.html"} | {
+    GEN.rel_for(p) for p, sp in GEN.SPECS.items() if sp["type"] in ("industry", "location")
+}
+ARTICLE_PAGES = {GEN.rel_for(p) for p, sp in GEN.SPECS.items() if sp["type"] == "guide"}
 FORBIDDEN = re.compile(
     r"free audit|Request (my|a) (free )?audit|Google Ads|Meta ads|guaranteed|exclusive (calls|enquir)|ad budget|lead generation|"
     r"Création de site|Suisse romande|nextdigitallevel|CHF|no public price list|does not publish a fixed price list|there is no price list",
@@ -80,19 +78,12 @@ for name in INDEXABLE:
         errors.append(f"{name}: missing BreadcrumbList")
     if name.startswith("work/") and "CreativeWork" not in s:
         errors.append(f"{name}: missing CreativeWork")
-    if name in {
-        "website-design.html",
-        "website-cost-australia.html",
-        "tradie-websites.html",
-        "beauty-salon-websites.html",
-        "ndis-provider-websites.html",
-        "cafe-hospitality-websites.html",
-        "cleaning-business-websites.html",
-        "web-design-melbourne.html",
-        "web-design-sydney.html",
-        "web-design-gold-coast.html",
-    } and '"@type":"Service"' not in s and '"@type": "Service"' not in s:
+    if name in SERVICE_PAGES and '"@type":"Service"' not in s and '"@type": "Service"' not in s:
         errors.append(f"{name}: missing Service schema")
+    if name in ARTICLE_PAGES and '"@type":"Article"' not in s:
+        errors.append(f"{name}: missing Article schema")
+    for ref in re.findall(r'href="(/work/[a-z0-9-]+)"', s):
+        errors.append(f"{name}: {ref} redirects, link to {ref}/")
 
 # 404 stays noindex
 s404 = (ROOT / "404.html").read_text()
@@ -149,7 +140,7 @@ for name in CORE:
 home = (ROOT / "index.html").read_text()
 if 'hreflang="en-AU"' not in home or 'hreflang="en-US"' not in home:
     errors.append("index.html: hreflang pairing missing")
-if "Websites for Australian small businesses, built before you pay" not in home:
+if "<title>Small business web design Australia | Built before you pay</title>" not in home:
     errors.append("index.html: homepage title changed")
 if "Web design for Australian small businesses" not in home:
     errors.append("index.html: homepage H1 kicker missing")
@@ -160,8 +151,13 @@ try:
     ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     locs = [el.text for el in tree.findall("sm:url/sm:loc", ns)]
     lastmods = [el.text for el in tree.findall("sm:url/sm:lastmod", ns)]
-    if any(d != "2026-12-22" for d in lastmods):
-        errors.append("sitemap.xml: lastmod must be 2026-12-22")
+    import datetime
+    today = datetime.date.today().isoformat()
+    if any(not re.fullmatch(r"\d{4}-\d\d-\d\d", d or "") or d > today for d in lastmods):
+        errors.append("sitemap.xml: lastmod must be a real date, not in the future")
+    for loc in locs:
+        if re.fullmatch(r"https://nextdigitalevel\.com/work/[a-z0-9-]+", loc):
+            errors.append(f"sitemap.xml: {loc} redirects, list it with the trailing slash")
     needed = [
         "https://nextdigitalevel.com/",
         "https://nextdigitalevel.com/reviews",

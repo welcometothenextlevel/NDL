@@ -1,0 +1,44 @@
+{
+ "type": "case",
+ "slug": "the-visa-centre",
+ "title": "The Visa Centre website: migration consultancy case study",
+ "description": "A four-page draft website for a migration consultancy: seven visa services, a paid first consultation explained, and two enquiry forms.",
+ "lead": "A draft website for a migration consultancy that works by phone or video. The design is done. The real details still have to go in.",
+ "business": [
+  {
+   "p": "The site describes a small consultancy. Because consultations are by phone or video, it says it can act for clients anywhere in Australia and offshore. No city or suburb is named."
+  },
+  {
+   "p": "Seven services are listed: skilled and points-tested visas, partner and family visas, student and graduate visas, employer sponsorship, visitor and temporary visas, citizenship, and refusals, reviews and appeals. That list is still to be confirmed."
+  }
+ ],
+ "needed": [
+  {
+   "p": "Someone finishing a course has different questions from a business that wants to sponsor a worker. Someone with a refusal may be short of time: the draft says timeframes are strict. The site had to:"
+  },
+  {
+   "ul": [
+    "Keep the visa types apart, so people can find their own case.",
+    "Explain what happens before an application is lodged, and that the first consultation is paid.",
+    "Take enquiries from people who don't know which visa applies to them.",
+    "Leave an obvious spot for the registration number and the consultant's credentials."
+   ]
+  }
+ ],
+ "built": [
+  {
+   "p": "I built a home page and three others: services, about and contact. All seven services are on the services page, numbered, with a list of what each one covers. Partner and family visas, for example, covers partner (onshore and offshore), prospective marriage, parent and child. Four cards on the home page link straight to the matching part of that page."
+  },
+  {
+   "p": "The home page has a short enquiry form. Its menu offers the seven services and \"Not sure yet\". The contact page has a longer form, which also asks for nationality and current visa. The \"Book a Consultation\" buttons lead there. Neither form sends anything by itself: the visitor's email app opens with the enquiry ready to send."
+  },
+  {
+   "p": "You can open the draft online, but parts of it are unfinished. The registration number, consultant's name, consultation fee and client testimonials are marked as placeholders. The contact details are stand-ins. All of that has to be filled in before the site is final. If you run a similar practice, I have a separate page on <a href=\"/migration-agent-websites\">migration agent websites</a>."
+  }
+ ],
+ "live": "On the services page, scroll down to refusals, reviews and appeals, the last of the seven. Please don't use the contact details, because they are not final.",
+ "cta": {
+  "title": "Do you give visa advice?<br><em>Read your own site before you pay.</em>",
+  "lead": "Send me the visa types you handle, your registration number and how you run a first consultation. I build the pages first. If you don't love them, you owe nothing."
+ }
+}

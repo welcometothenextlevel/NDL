@@ -1,0 +1,132 @@
+{
+  "type": "industry",
+  "path": "/ndis-provider-websites",
+  "title": "NDIS provider websites, built before you pay",
+  "description": "Websites for NDIS providers, $500 AUD in general. See what I built for Care United Group in Auburn and for Talofa Support Services, serving Melbourne.",
+  "eyebrow": "/ NDIS provider websites",
+  "crumb": "NDIS provider websites",
+  "h1": "NDIS provider websites.<br><em>In plain English.</em>",
+  "lead": "A family member or support coordinator opens your site to find out which supports you offer, where you work and how to reach you. I build NDIS provider websites that tell them in plain words. You see yours before you pay anything.",
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ Who reads it",
+      "h2": "Participants, families and support coordinators",
+      "body": [
+        {
+          "p": "Both provider sites below have a contact form that asks who you are: a participant, a family member or carer, a support coordinator, or other. I write the pages for the first three. They want to know what you can help with, if you come to their suburb and who to call."
+        },
+        {
+          "p": "I answer that in plain words and keep the phone number and the form easy to reach."
+        },
+        {
+          "p": "The NDIS Commission has its own rules. For those, and for what to check before you publish, read the <a href=\"/guides/ndis-provider-website-checklist\">NDIS provider website checklist</a>."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ On the site",
+      "h2": "What I put on a provider's site",
+      "cards": [
+        {
+          "h": "Your supports and areas, by name",
+          "p": "Personal care, transport and household tasks each get a heading and a short description. Your areas are written out too. If you only work in the northern suburbs, the site says that."
+        },
+        {
+          "h": "A form that says who is writing",
+          "p": "The sender picks participant, family member or carer, or support coordinator, so you know who you are replying to. Anyone who would rather talk can tap to call or open WhatsApp."
+        },
+        {
+          "h": "Google setup",
+          "p": "Page titles, descriptions, speed and page structure are part of the build. If your Google Business Profile is missing or half filled in, I create or complete it, then link it to the site."
+        }
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ Care United and Talofa",
+      "h2": "Two NDIS provider websites I built",
+      "intro": "Care United Group is based in Auburn and supports people across Sydney. Talofa Support Services covers Melbourne's northern and western suburbs, with support available across greater Melbourne.",
+      "items": [
+        {
+          "slug": "care-united-group",
+          "body": [
+            {
+              "p": "Care United Group's site has four pages: home, services, about and contact. The services page covers four core services, then transport in the provider's own wheelchair-accessible van. Each core service has an \"Ask about this service\" link, which ticks that service for you in the contact form."
+            },
+            {
+              "p": "The form asks who is writing and how the NDIS plan is managed. It then puts the enquiry into a WhatsApp or text message, ready to send. Every page also links to the provider's entry on the NDIS Commission register, so a reader can look it up."
+            }
+          ]
+        },
+        {
+          "slug": "talofa-support-services",
+          "body": [
+            {
+              "p": "NDIS services and aged care are on separate pages here. There are five pages in all. The NDIS page lists six supports, from daily living support to respite care, with one line on each. Visitors can call, open WhatsApp or fill in an enquiry form."
+            },
+            {
+              "p": "The aged care page explains a partnership. The partner organisation handles care planning, funding administration and service oversight. Talofa provides the agreed day-to-day support in the home. The page also states that Talofa does not claim independent aged care provider registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ Build and payment",
+      "h2": "How your provider site gets built",
+      "steps": [
+        {
+          "h": "Tell me what you offer",
+          "p": "Message me on WhatsApp or call. I need your supports, areas, hours and who usually contacts you. Send your logo, and photos if you have any."
+        },
+        {
+          "h": "I write and design it",
+          "p": "I write up your supports, design the site in your colours and send you a link. You owe nothing yet."
+        },
+        {
+          "h": "Read it line by line",
+          "p": "Open the link on your phone. Is each support named correctly? Are the areas, the hours and the phone number right? Send me the corrections and I make them."
+        },
+        {
+          "h": "I put it online",
+          "p": "Once you approve it, the site goes live on your own domain, linked to your Google Business Profile. That is usually less than 48 hours after the first chat."
+        }
+      ],
+      "after": [
+        {
+          "p": "A custom small business website is $500 AUD in general. You pay once, and there are no monthly fees. You only pay if you love it. If you do not, you owe nothing. More pages or more writing can change the scope. I explain that in <a href=\"/website-cost-australia\">what a website costs in Australia</a>."
+        }
+      ]
+    }
+  ],
+  "faq_heading": "NDIS website questions",
+  "faqs": [
+    {
+      "q": "Do I need a separate page for every support?",
+      "a": "No. Talofa's six NDIS services share one page, and so do Care United Group's services. You can have more pages, but that can change the scope."
+    },
+    {
+      "q": "Where do the enquiries go when someone fills in the form?",
+      "a": "It depends on the form. Care United Group's opens WhatsApp or a text message with the enquiry filled in. Talofa's is a standard web form with a \"Send enquiry\" button."
+    },
+    {
+      "q": "I have no photos. Can you still build the site?",
+      "a": "Yes. Talofa's site has no photographs at all. It uses the logo and a decorative pattern."
+    },
+    {
+      "q": "Who checks that my supports are described correctly?",
+      "a": "You do, on the preview. You know your services and your registration details, so read those lines closely. Nothing is published until you approve it."
+    },
+    {
+      "q": "Do you only work with NDIS providers in Sydney and Melbourne?",
+      "a": "No. I work by phone, WhatsApp or video call, so your suburb does not matter. If you are in one of those two cities, see <a href=\"/web-design-western-sydney\">web design in Western Sydney</a> or <a href=\"/web-design-melbourne\">web design in Melbourne</a>."
+    }
+  ],
+  "cta": {
+    "title": "Which supports do you offer?<br><em>Send me the list.</em>",
+    "lead": "Add your provider name and the areas you cover. You get a preview to show your team before you decide."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "type": "case",
+  "slug": "greenedge-fencing",
+  "title": "Greenedge Fencing website: Melbourne fencer case study",
+  "description": "Greenedge builds fences, lawns and driveways from Tarneit and Epping. Seven services and six suburbs have their own page, and quotes go through WhatsApp.",
+  "lead": "Greenedge builds fences all over Melbourne, from bases in Tarneit and Epping.",
+  "business": [
+    {
+      "p": "The fences are for homes: Colorbond, timber paling or slats. Greenedge also lays synthetic grass, pours concrete driveways, builds retaining walls and does landscaping."
+    },
+    {
+      "p": "The site gives its bases as \"Tarneit in the west and Epping in the north\". It says the same crew builds \"the fence, lawn, driveway or garden wherever the block is\"."
+    }
+  ],
+  "needed": [
+    {
+      "p": "Someone replacing a paling fence should not have to scroll past driveways to find it. Greenedge does seven kinds of work, too many for one long page. So this <a href=\"/landscaping-lawn-care-websites\">landscaping and fencing website</a> needs to:"
+    },
+    {
+      "ul": [
+        "Explain each service on its own page.",
+        "Give Tarneit and Epping a page each, plus four more suburbs.",
+        "Show finished work, sorted by type.",
+        "Let people ask for a quote from any page, because the site publishes no prices."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "Seven of the 19 pages are for services. Each says who the work suits, what you can choose and how it gets built. On the Colorbond, timber, synthetic grass and driveway pages there is also a list of what affects the price."
+    },
+    {
+      "p": "Six pages are for suburbs: Tarneit, Point Cook, Werribee, Truganina, Epping and Craigieburn. Between them they cover clay, basalt, wind, slope and old paling fences. Epping is laid out differently from the other five, with four steps for replacing a shared fence. If you work out that way too, read about <a href=\"/web-design-tarneit\">web design in Tarneit and Truganina</a>."
+    },
+    {
+      "p": "There are two guides. One is about dividing fences in Victoria. The other compares Colorbond with timber."
+    },
+    {
+      "p": "The gallery is small: eight photos, which the site says are from Greenedge's own jobs. Filters split them by type of work."
+    },
+    {
+      "p": "You can call or ask for a quote from any page. The quote form takes a name, phone number, suburb, service and message. It then opens WhatsApp with those answers filled in, and the visitor presses send. Start from the driveway page and the form already has driveways selected."
+    }
+  ],
+  "live": "Open the Colorbond page and check which service the quote form has picked. Then go to Epping and find the four steps for a shared fence.",
+  "cta": {
+    "title": "Do you build fences or driveways?<br><em>See the website, then decide.</em>",
+    "lead": "Send me your business name, the jobs you do and a few photos from site. I will build your website before you pay anything."
+  }
+}

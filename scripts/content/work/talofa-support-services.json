@@ -1,0 +1,53 @@
+{
+  "type": "case",
+  "slug": "talofa-support-services",
+  "title": "Talofa Support Services website: NDIS case study",
+  "description": "Talofa Support Services provides NDIS disability support in Melbourne's north and west. Its five-page site has an enquiry form, call and WhatsApp buttons.",
+  "lead": "Talofa Support Services provides NDIS disability support in Melbourne's northern and western suburbs. Support is also available across greater Melbourne.",
+  "business": [
+    {
+      "p": "Talofa means \"hello\" in Samoan. The site explains that. The line on the home page is \"Welcoming support for Pasifika people and all communities\"."
+    },
+    {
+      "p": "There are six NDIS services: daily living support, community participation, personal care, transport assistance, household tasks and respite care."
+    },
+    {
+      "p": "Talofa also does in-home aged care support, in partnership with Trilogy Care. Trilogy Care looks after care planning, funding administration and service oversight. The agreed day-to-day support in the home comes from Talofa."
+    }
+  ],
+  "needed": [
+    {
+      "p": "A message to Talofa could come from an NDIS participant, a family member or carer, or a support coordinator. Before they get in touch, the site has to tell them:"
+    },
+    {
+      "ul": [
+        "What each of the six NDIS services covers.",
+        "Which part is aged care, and that a second organisation is involved in it.",
+        "Whether Talofa covers their side of Melbourne.",
+        "How to call, message or write."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "I built Talofa a site with five pages: home, NDIS services, aged care, about and contact. All six NDIS services are on one page, with a line about each. Under household tasks it says \"Help with cleaning, laundry and meal preparation.\""
+    },
+    {
+      "p": "Aged care has a page to itself, which sets out who does what. It also says that Talofa does not claim independent aged care provider registration. This support is delivered through the partnership."
+    },
+    {
+      "p": "Every page has a call button at the top, in the header, and a floating WhatsApp button. On the contact page, the enquiry form has an \"I am a\" menu: NDIS participant, family member or carer, support coordinator, or other. People can skip that menu. They do have to fill in their name, phone, email and a message."
+    },
+    {
+      "p": "You won't find any photographs. The only images are the logo and a strip of hand patterns."
+    },
+    {
+      "p": "If you provide supports yourself, I have written about what goes on <a href=\"/ndis-provider-websites\">NDIS provider websites</a>. Other local businesses can read about <a href=\"/web-design-melbourne\">web design in Melbourne</a>."
+    }
+  ],
+  "live": "Go to the aged care page and read which jobs are Talofa's and which are Trilogy Care's.",
+  "cta": {
+    "title": "Do you provide NDIS supports?<br><em>Look at your site, then decide.</em>",
+    "lead": "Tell me which supports you provide, the parts of your city you cover and who usually contacts you first. I will build a preview, and there is nothing to pay until you have seen it."
+  }
+}

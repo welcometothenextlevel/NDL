@@ -1,0 +1,139 @@
+{
+  "type": "industry",
+  "path": "/tradie-websites",
+  "title": "Tradie websites in Australia, built before you pay",
+  "description": "Websites for Australian tradies: suburbs, job photos and a call button. $500 AUD in general, one payment. See Greenedge Fencing in Melbourne.",
+  "eyebrow": "/ Tradie websites",
+  "crumb": "Tradie websites",
+  "h1": "Tradie websites<br><em>for local jobs.</em>",
+  "lead": "I build websites for tradies in Australia: fencing, pools, lawns, boat detailing. You look at the finished site first, and pay after that if you love it.",
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ What it needs",
+      "h2": "What a homeowner checks before calling a tradie",
+      "body": [
+        {
+          "p": "Say the fence is leaning. The owner wants to know if you do fences, if you come to their suburb, and what your last few looked like. Your site should answer that before they ring."
+        },
+        {
+          "p": "So I write the job and the place together. \"Fencing\" could be anyone, anywhere. \"Colorbond fencing in Tarneit\" tells a homeowner there that they have the right page."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ What I build",
+      "h2": "Suburbs, job photos and a call button",
+      "cards": [
+        {
+          "h": "The suburbs you drive to",
+          "p": "Send me the list and I name them on the site. If there is enough to say about a suburb, it can have its own page."
+        },
+        {
+          "h": "Photos of your own jobs",
+          "p": "Each photo goes beside the service it shows. Greenedge has a gallery with filters, so someone after a slat screen can skip the driveways."
+        },
+        {
+          "h": "A call button under the thumb",
+          "p": "Open any of the four sites below on a phone and scroll. The call button stays at the bottom."
+        }
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ Live sites",
+      "h2": "Four tradie websites you can open now",
+      "intro": "There is more on two of these trades in <a href=\"/landscaping-lawn-care-websites\">landscaping and lawn care websites</a> and <a href=\"/pool-service-websites\">pool service websites</a>. I have also built for two trades in Switzerland: <a href=\"/work/bluetech-sanitaire/\">Bluetech Sanitaire, a plumber</a>, and <a href=\"/work/gs-service/\">GS Service Gotsevski, a painter</a>.",
+      "items": [
+        {
+          "slug": "greenedge-fencing",
+          "body": [
+            {
+              "p": "Colorbond, timber and slat fencing each have a page. So do retaining walls, synthetic grass, driveways and landscaping. Six suburbs have one too. Go to the quote form from a service page and that service is already picked. Sending it opens WhatsApp with the details typed in."
+            }
+          ]
+        },
+        {
+          "slug": "immaculate-pool-services",
+          "body": [
+            {
+              "p": "Pool owners can look up a heater by brand or by area. There are nine area pages, including the Northern Beaches, Wollongong and Canberra. The work page has 19 job photos with captions, and you can filter them by Madimack, Pure Blue or Henden. For a quote, people call or message Kyle on WhatsApp."
+            }
+          ]
+        },
+        {
+          "slug": "trident-cross-marine",
+          "body": [
+            {
+              "p": "Everything is on one page, from a boat wash to gelcoat repairs. There are 15 photos in the gallery and three videos of dustless antifouling removal. Boat owners can call or message on WhatsApp. The quote form asks for the boat type and length, then opens an email to Joe, ready to send."
+            }
+          ]
+        },
+        {
+          "slug": "just-quality-lawn-care",
+          "body": [
+            {
+              "p": "This is a single page with seven services, and each has a photo. Mowing is one. Turf laying, hedges and rubbish removal are there too. The page says the business is based in Delahey and works in the surrounding western Melbourne suburbs. It gives the hours, Monday to Saturday, 7am to 5pm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ How it works",
+      "h2": "What happens after you message me",
+      "steps": [
+        {
+          "h": "Send me your jobs and suburbs",
+          "p": "Message or call any day of the week. I need your services, the suburbs you cover and photos of finished work. I work remotely, by phone, WhatsApp or video call."
+        },
+        {
+          "h": "I build it from your photos",
+          "p": "The design uses your own jobs and your colours. I send you a link when it is ready. Still nothing to pay."
+        },
+        {
+          "h": "Try it like a customer would",
+          "p": "Open the link on your phone. Read the suburb list and tap the call button. Tell me if a job is missing or a photo is wrong. I keep changing it until you love it."
+        },
+        {
+          "h": "I publish it",
+          "p": "It goes live on your own domain, linked to your Google Business Profile. I look after the hosting."
+        }
+      ],
+      "after": [
+        {
+          "p": "A custom small business website is $500 AUD in general. You make one payment and there are no monthly fees. You only pay if you love it. If you do not, you owe nothing. Extra pages or a long list of service areas can change the scope. The <a href=\"/website-cost-australia\">website cost guide</a> explains how."
+        }
+      ]
+    }
+  ],
+  "faq_heading": "Timing, suburb pages and your domain",
+  "faqs": [
+    {
+      "q": "How long until my site is up?",
+      "a": "Usually less than 48 hours, counted from the first chat."
+    },
+    {
+      "q": "Do I need a page for every suburb I work in?",
+      "a": "No. Just Quality Lawn Care names its area on one page, while Greenedge has six suburb pages. More pages can change the scope, so list the suburbs you want when you first message."
+    },
+    {
+      "q": "Can I add a service or a suburb later?",
+      "a": "Yes. I added pages about pool heating in nearby areas to the Immaculate Pool Services site after it went live. What is included is agreed on the call."
+    },
+    {
+      "q": "Can you promise I will come up on Google?",
+      "a": "No. I do the search basics: titles, descriptions, speed and how the pages are structured. If you have no Google Business Profile, I create one. If yours is half finished, I complete it."
+    },
+    {
+      "q": "Do I own the website and the domain?",
+      "a": "Yes, both, and the code as well. I can use a domain you already have. If you need one, I help you choose it and it is registered in your name."
+    }
+  ],
+  "cta": {
+    "title": "Tell me your trade and suburbs.<br><em>I will start on the site.</em>",
+    "lead": "Look over the finished site between jobs, then decide if you want it."
+  }
+}
