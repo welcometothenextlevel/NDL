@@ -33,7 +33,7 @@
       "p": "On the home page, you pick a pickup area, a drop-off area, a date and the number of passengers. That takes you to a booking request in three steps: trip, contact, confirm. It asks for a flight number only if you chose the airport."
     },
     {
-      "p": "The booking form, the enquiry form and online payment are laid out but not connected yet. For now, people book by phone. On a mobile, the Call and Book now buttons are fixed in a bar, so they don't scroll away. The accreditation number is in a badge at the top of the home page."
+      "p": "The last step opens WhatsApp with the whole trip written out, and the passenger presses send. The enquiry form works the same way. People pay the driver, by EFTPOS if they like. On a mobile, the Call and Book now buttons are fixed in a bar, so they don't scroll away. The accreditation number is in a badge at the top of the home page."
     },
     {
       "p": "To see what I include in every site, read about <a href=\"/website-design\">small business website design</a>."
