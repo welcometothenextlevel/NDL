@@ -560,6 +560,7 @@ def page(path, title, description, h1_unused, body, schemas, og_title=None):
 {schema_tags}
 <script src="/js/i18n.js?v={V}" defer=""></script>
 <script src="/js/main.js?v={V}" defer=""></script>
+<script src="/js/analytics.js?v=1" defer=""></script>
 <script src="/js/motion.js?v={V}" defer=""></script>
 </head>
 <body>
