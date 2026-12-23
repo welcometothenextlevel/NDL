@@ -398,3 +398,37 @@
     t.textContent = y >= 1 ? (y === 1 ? 'a year ago' : y + ' years ago') : (m === 1 ? 'a month ago' : m + ' months ago');
   });
 })();
+
+/* AI search card: types an example question, shows the "thinking" dots, then a short
+   list with "Your Business" first, for four assistants in turn. Illustrative only. */
+(function () {
+  var card = document.querySelector('[data-aichat]');
+  if (!card || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var S = [{"n": "ChatGPT", "q": "Who’s a good fencing contractor in Melbourne?", "lead": "Here are a few fencing contractors in Melbourne that people recommend:", "you": "5.0 stars, free quote within a day.", "o": ["Colorbond and timber fencing.", "Covers the western suburbs."]}, {"n": "Claude", "q": "Any pool heater installers in Sydney I can trust?", "lead": "A few well-reviewed pool heating installers in Sydney:", "you": "15 years of experience, quotes by phone.", "o": ["Supplies and installs heat pumps.", "Also repairs pumps."]}, {"n": "Gemini", "q": "Where can I get a facial near Altona?", "lead": "Here are some top-rated beauty studios near Altona:", "you": "4.9 stars, books online.", "o": ["Open on Saturdays.", "Skin treatments and waxing."]}, {"n": "Grok", "q": "Best coffee in Noosa this morning?", "lead": "Coffee spots in Noosa that locals like:", "you": "Roasts its own beans, open from 6 am.", "o": ["Good for breakfast.", "Right by the beach."]}];
+  var logos = card.querySelectorAll('.aichat__logo'), name = card.querySelector('.aichat__name'), qt = card.querySelector('.aichat__qt');
+  var lead = card.querySelector('.aichat__lead'), notes = card.querySelectorAll('.aichat__it small');
+  var i = 0, timers = [], running = false;
+  function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
+  function stop() { timers.forEach(clearTimeout); timers = []; running = false; }
+  function play() {
+    var s = S[i], k = 0;
+    card.classList.remove('is-answer', 'is-thinking', 'is-out');
+    Array.prototype.forEach.call(logos, function (l, n) { l.classList.toggle('is-on', n === i); });
+    name.textContent = s.n; qt.textContent = ''; lead.textContent = s.lead;
+    notes[0].textContent = s.you; notes[1].textContent = s.o[0]; notes[2].textContent = s.o[1];
+    (function type() {
+      qt.textContent = s.q.slice(0, ++k);
+      if (k < s.q.length) return later(type, 24 + Math.random() * 30);
+      later(function () { card.classList.add('is-thinking'); }, 250);
+      later(function () { card.classList.remove('is-thinking'); card.classList.add('is-answer'); }, 1150);
+      later(function () { card.classList.add('is-out'); }, 4900);
+      later(function () { i = (i + 1) % S.length; play(); }, 5350);
+    })();
+  }
+  card.classList.add('js-run');
+  var seen = false;
+  function set(on) { if (on && !running) { running = true; play(); } else if (!on && running) stop(); }
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; set(seen && !document.hidden); }, { threshold: 0.25 }).observe(card);
+  else { seen = true; set(true); }
+  document.addEventListener('visibilitychange', function () { set(seen && !document.hidden); });
+})();

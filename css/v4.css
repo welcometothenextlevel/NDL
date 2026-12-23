@@ -211,3 +211,51 @@
   .how__h { font-size: clamp(2.6rem, 13vw, 4.4rem); }
   .how__card { top: calc(88px + var(--i) * 14px); min-height: 300px; border-radius: 22px; margin-bottom: 20px; }
 }
+
+/* ── AI search: example chat card + heading and WhatsApp button ── */
+.aisec { background: var(--canvas); padding: clamp(40px, 6vw, 96px) 0 clamp(56px, 8vw, 120px); }
+.aisec__in { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.aisec__pic { display: grid; place-items: center; padding: clamp(18px, 3.6vw, 48px); border-radius: 30px; background: #fff; box-shadow: 0 1px 0 rgba(20, 17, 14, 0.04); }
+.aisec__txt { display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
+.aisec__h { margin: 0; font-family: var(--font-body); font-weight: 560; font-size: clamp(2.5rem, 4.9vw, 4.9rem); line-height: 1; letter-spacing: -0.052em; color: var(--ink); text-wrap: balance; }
+.aisec__lead { margin: 0; max-width: 34ch; font-size: clamp(1.1rem, 1rem + 0.5vw, 1.4rem); line-height: 1.45; color: var(--body-mid); }
+.aisec__perk { margin-top: -6px; font-size: 0.95rem; color: var(--body-mid); }
+.aichat { width: 100%; max-width: 520px; min-height: 484px; display: flex; flex-direction: column; gap: 18px; padding: clamp(18px, 2.4vw, 28px); border: 1px solid rgba(20, 17, 14, 0.14); border-radius: 22px; background: #fff; color: #14110e; font-family: var(--font-body); box-shadow: 0 30px 50px -34px rgba(20, 17, 14, 0.4); }
+.aichat__hd { display: flex; align-items: center; gap: 10px; }
+.aichat__logos { position: relative; width: 22px; height: 22px; flex: none; }
+.aichat__logo { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.3s; }
+.aichat__logo.is-on { opacity: 1; }
+.aichat__name { font-weight: 500; font-size: 1.02rem; }
+.aichat__tag { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; background: #f3f2f0; color: #7a746c; font-size: 0.8rem; }
+.aichat__tag svg { width: 13px; height: 13px; }
+.aichat__body { display: flex; flex-direction: column; gap: 14px; transition: opacity 0.35s; }
+.aichat__q { align-self: flex-end; max-width: 88%; min-height: 2.6em; padding: 9px 15px; border-radius: 18px 18px 5px 18px; background: #f1f0ee; font-size: clamp(0.98rem, 0.94rem + 0.25vw, 1.08rem); line-height: 1.4; }
+.aichat__think { display: none; gap: 5px; padding: 4px 2px; }
+.aichat__think i { width: 7px; height: 7px; border-radius: 50%; background: #b9b3ab; animation: aiDot 1s ease-in-out infinite; }
+.aichat__think i:nth-child(2) { animation-delay: 0.15s; }
+.aichat__think i:nth-child(3) { animation-delay: 0.3s; }
+@keyframes aiDot { 0%, 100% { opacity: 0.35; transform: none; } 50% { opacity: 1; transform: translateY(-3px); } }
+.aichat__lead { min-height: 2.9em; font-size: clamp(0.98rem, 0.94rem + 0.25vw, 1.08rem); line-height: 1.45; }
+.aichat__it { display: flex; gap: 14px; padding: 10px 14px; border-radius: 12px; font-size: 1rem; line-height: 1.35; }
+.aichat__it > b { font-weight: 400; color: #8a8379; }
+.aichat__it em { display: block; font-style: normal; font-weight: 500; color: #14110e; }
+.aichat__it small { display: block; font-size: 0.88rem; color: #6f6860; }
+.aichat__it--you { background: rgba(11, 110, 79, 0.1); }
+.aichat__it--you em { font-weight: 600; color: var(--accent-deep, #07503a); }
+.aichat__blur { filter: blur(5px); user-select: none; }
+.aichat.js-run .aichat__lead, .aichat.js-run .aichat__it { opacity: 0; transform: translateY(8px); transition: opacity 0.4s ease, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
+.aichat.js-run.is-answer .aichat__lead, .aichat.js-run.is-answer .aichat__it { opacity: 1; transform: none; }
+.aichat.js-run.is-answer .aichat__it:nth-of-type(1) { transition-delay: 0.12s; }
+.aichat.js-run.is-answer .aichat__it--you { transition-delay: 0.22s; }
+.aichat.js-run.is-answer .aichat__it--you + .aichat__it { transition-delay: 0.34s; }
+.aichat.js-run.is-answer .aichat__it--you + .aichat__it + .aichat__it { transition-delay: 0.46s; }
+.aichat.js-run.is-thinking .aichat__think { display: flex; }
+.aichat.js-run.is-thinking .aichat__lead { display: none; }
+.aichat.js-run.is-out .aichat__body { opacity: 0; }
+@media (max-width: 900px) {
+  .aisec__in { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+  .aisec__txt { order: -1; }
+  .aisec__h { font-size: clamp(2.6rem, 13vw, 4.4rem); }
+  .aisec__pic { border-radius: 24px; padding: 14px; }
+  .aichat { min-height: 478px; border-radius: 18px; }
+}
