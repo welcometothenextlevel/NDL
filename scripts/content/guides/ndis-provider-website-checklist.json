@@ -1,0 +1,311 @@
+{
+ "type": "guide",
+ "path": "/guides/ndis-provider-website-checklist",
+ "title": "What should an NDIS provider website include?",
+ "description": "A checklist for NDIS provider websites: registration, supports, areas, referrals, complaints, NDIS wording, accessibility and privacy, with sources.",
+ "crumb": "NDIS provider website checklist",
+ "h1": "What an NDIS provider website should include",
+ "answer": "An NDIS provider website should say whether you are registered, which supports you offer and where, how to enquire or refer someone, and how to make a complaint. Keep every NDIS claim accurate, make the site usable for people with disability, and explain what you do with personal details.",
+ "published": "2026-12-23",
+ "card": "What to put on an NDIS provider website, item by item, with the official page behind each rule.",
+ "sections": [
+  {
+   "id": "registration",
+   "h2": "Who you are and whether you are registered",
+   "toc": "Who you are",
+   "body": [
+    {
+     "note": "This is a practical checklist, not legal advice. Check the rules for your own business with the NDIS Quality and Safeguards Commission (NDIS Commission) or an adviser."
+    },
+    {
+     "p": "Put these where people can find them before they call:"
+    },
+    {
+     "ul": [
+      "Your trading name, and your legal name if it is different.",
+      "Your ABN.",
+      "One plain sentence saying whether you are registered with the NDIS Commission.",
+      "If you are registered, your registration groups in everyday words and a link to your entry on the register."
+     ]
+    },
+    {
+     "p": "People can check you on the NDIS Commission's <a href=\"https://www.ndiscommission.gov.au/provider-registration/find-registered-provider\">Find a registered provider</a> page. It has search fields for business name, legal name, ABN and registration status. Currently registered providers show as \"Approved\"."
+    },
+    {
+     "table": {
+      "caption": "What your website can say",
+      "head": [
+       "Wording",
+       "Registered",
+       "Unregistered"
+      ],
+      "rows": [
+       [
+        "\"Registered provider\"",
+        "Allowed",
+        "Not allowed. Nor is wording that falsely implies it, such as \"official NDIS provider\""
+       ],
+       [
+        "Who you support",
+        "Can include participants with NDIA-managed funding",
+        "Self-managed and plan-managed participants only"
+       ],
+       [
+        "Heart or support logos with the \"Registered Provider\" tagline",
+        "Allowed",
+        "Not allowed"
+       ]
+      ],
+      "note": "Sources: the NDIS Commission on <a href=\"https://www.ndiscommission.gov.au/provider-registration/about-registration\">registration</a>, which also lists the supports only registered providers can deliver, and the <a href=\"https://www.ndis.gov.au/contact/feedback-and-enquiries/ndis-logo-guidelines\">NDIS logo guidelines</a> of the National Disability Insurance Agency (NDIA)."
+     }
+    },
+    {
+     "p": "<a href=\"/work/care-united-group/\">Care United Group</a> in Auburn is a registered provider. Every page of its site links to its register entry, and the services page lists its 13 registration groups in plain English."
+    }
+   ]
+  },
+  {
+   "id": "supports-and-areas",
+   "h2": "Which supports you offer, and where",
+   "toc": "Supports and areas",
+   "body": [
+    {
+     "p": "Name each support the way a family would say it on the phone. \"Help with showering and getting dressed\" is clearer than \"assistance with daily personal activities\". Give two or three examples under each one. Say what you do not do as well."
+    },
+    {
+     "p": "<a href=\"/work/talofa-support-services/\">Talofa Support Services</a> is one of my <a href=\"/web-design-melbourne\">Melbourne website clients</a>. Its site gives each NDIS support one short line, such as this one for household tasks: \"Help with cleaning, laundry and meal preparation.\""
+    },
+    {
+     "p": "List your suburbs if you only cover some of them."
+    },
+    {
+     "p": "Talofa's site says \"Melbourne's northern and western suburbs, with support available across greater Melbourne\". Care United Group, one of my <a href=\"/web-design-western-sydney\">Western Sydney clients</a>, covers Sydney and adds: \"Not sure if we cover your suburb? Just ask.\""
+    }
+   ]
+  },
+  {
+   "id": "enquiries",
+   "h2": "How to enquire or refer someone",
+   "toc": "Enquiries and referrals",
+   "body": [
+    {
+     "p": "Write your contact page for participants, for family members or carers, and for support coordinators. Give them:"
+    },
+    {
+     "ul": [
+      "A phone number that opens a call with one tap, with the hours you answer it.",
+      "A way to reach you without speaking: a form, a text or an email.",
+      "A question that asks who is enquiring.",
+      "A line saying what support coordinators should send, and when you reply."
+     ]
+    },
+    {
+     "p": "Both client sites ask who is enquiring: participant, family member or carer, support coordinator, or other. Care United Group's contact form also asks how the NDIS plan is managed, and \"Not sure\" is one of the answers."
+    },
+    {
+     "p": "Both sites are on my page about <a href=\"/ndis-provider-websites\">NDIS provider websites</a>. They are examples of the items I name here, not of every point in this checklist."
+    }
+   ]
+  },
+  {
+   "id": "complaints",
+   "h2": "How someone can make a complaint",
+   "toc": "Complaints",
+   "body": [
+    {
+     "p": "Put your complaints process on a page linked in the footer. The NDIS Commission's <a href=\"https://www.ndiscommission.gov.au/complaints/complaints-about-supports-and-services-you-provide\">page on complaints</a> says registered providers must have a complaints management and resolution system, as part of their conditions of registration. It expects all NDIS providers to have effective complaints practices."
+    },
+    {
+     "p": "The <a href=\"https://www.legislation.gov.au/F2018L00634/latest/text\">Complaints Management and Resolution Rules</a> apply to registered providers. They require two details to be \"readily available and accessible to the public\": how to complain to you, and how to complain to the Commissioner. The Rules do not name a website, so the footer link is my advice. Ask the NDIS Commission or an adviser what else applies."
+    },
+    {
+     "p": "I would give the page four parts:"
+    },
+    {
+     "ol": [
+      "How to complain to you, and the role of the person who reads it.",
+      "That a complaint can be anonymous. The Rules say a registered provider's system must allow it.",
+      "When you reply.",
+      "How to go to the NDIS Commission instead."
+     ]
+    },
+    {
+     "p": "For the last part, link the NDIS Commission's <a href=\"https://www.ndiscommission.gov.au/complaints/report\">report an issue or make a complaint</a> page. People can report online, call 1800 035 544 or write a letter. The page says a report can be anonymous or confidential."
+    }
+   ]
+  },
+  {
+   "id": "ndis-wording",
+   "h2": "What you can say about the NDIS",
+   "toc": "NDIS wording and logos",
+   "body": [
+    {
+     "p": "Check every line that mentions the NDIS, starting with these:"
+    },
+    {
+     "ul": [
+      "<strong>\"NDIS approved\" and \"100% NDIS funded\".</strong> The NDIA's <a href=\"https://www.ndis.gov.au/contact/feedback-and-enquiries/ndis-logo-guidelines\">logo guidelines</a> say providers should refrain from statements like these. They should also refrain from using the heart or support logos to indicate NDIS funding. The <a href=\"https://www.accc.gov.au/business/specific-products-and-activities/provider-obligations-under-the-NDIS\">ACCC</a> says no product or service is automatically NDIS approved or funded for all participants.",
+      "<strong>The NDIS logo.</strong> The NDIA says no provider may use it without its written consent.",
+      "<strong>Gifts and sign-up offers.</strong> The NDIS Commission's <a href=\"https://www.ndiscommission.gov.au/rules-and-standards/quality-practice/avoiding-inducements\">page on inducements</a> says providers, registered or not, must not offer participants inducements. One of its examples is a referral scheme that rewards participants with gift vouchers."
+     ]
+    },
+    {
+     "note": "Check your name before you buy a domain. The NDIA's <a href=\"https://www.ndis.gov.au/contact/feedback-and-enquiries/ndis-logo-guidelines\">logo guidelines</a> give the NDIS acronym in business names, trading names and domain names as examples of misleading statements of affiliation."
+    },
+    {
+     "p": "The Federal Court ordered a registered NDIS provider to pay $800,000 in penalties, the <a href=\"https://www.accc.gov.au/media-release/ndis-provider-ordered-to-pay-800000-for-misleading-consumers\">ACCC reported</a> on 4 December 2026. The provider admitted breaching Australian Consumer Law in statements on its website and in online ads. It also admitted making false or misleading statements that some products were \"NDIS approved\"."
+    },
+    {
+     "p": "If people could assume you hold a registration you do not have, say so. Talofa delivers in-home aged care support through a partnership with another organisation. Its site says: \"Talofa does not claim independent aged care provider registration.\" If your own wording is a close call, ask the NDIA, the NDIS Commission or an adviser before you publish it."
+    }
+   ]
+  },
+  {
+   "id": "accessibility",
+   "h2": "Whether people with disability can use the site",
+   "toc": "Accessibility",
+   "body": [
+    {
+     "p": "Aim for WCAG 2.2, Level AA. WCAG is an accessibility standard, and the Australian Human Rights Commission (AHRC) says organisations should conform with that level at a minimum. You can read this in its <a href=\"https://humanrights.gov.au/resource-hub/by-resource-type/guidelines-and-standards/guides-and-standards-disability-rights/chapter-3-standards-and-guidelines-digital-accessibility\">chapter on digital accessibility</a>. The AHRC's <a href=\"https://humanrights.gov.au/resource-hub/by-resource-type/guidelines-and-standards/guides-and-standards-disability-rights/guidelines-equal-access-digital-goods-and-services\">guidelines</a> are not legally binding, and it says to read them with the Disability Discrimination Act."
+    },
+    {
+     "p": "You can do a first check yourself:"
+    },
+    {
+     "ol": [
+      "Set the text on your phone to its largest size. Can you still read and tap everything?",
+      "On a computer, use only the keyboard. Can you see where you are and send the form?",
+      "Turn on your phone's screen reader. Does every button and photo have a useful name?"
+     ]
+    },
+    {
+     "p": "Passing these does not prove Level AA. Add testing to your list of <a href=\"/guides/questions-to-ask-a-web-designer\">questions to ask a web designer</a>."
+    }
+   ]
+  },
+  {
+   "id": "privacy",
+   "h2": "What you do with people's details",
+   "toc": "Privacy",
+   "body": [
+    {
+     "p": "Ask for as little as you can on the enquiry form. The <a href=\"https://www.ndiscommission.gov.au/rules-and-standards/ndis-code-conduct\">NDIS Code of Conduct</a> applies to registered and unregistered providers, and it includes respecting the privacy of people with disability. Start here:"
+    },
+    {
+     "ul": [
+      "Ask for a name, a contact detail and a short message. Leave diagnosis and plan documents for later.",
+      "Say who reads the message and what you use it for.",
+      "Add a consent box. Care United Group's forms require one.",
+      "Get written permission before you publish a photo or video of a participant."
+     ]
+    },
+    {
+     "p": "Find out whether the Privacy Act covers you. The <a href=\"https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/organisations/small-business\">Office of the Australian Information Commissioner</a> (OAIC) says most small businesses are not. It defines small as an annual turnover of $3 million or less, and says some are covered regardless of turnover, including health service providers. That page does not mention NDIS providers, so ask an adviser which side you are on."
+    },
+    {
+     "p": "If the Act covers you, the <a href=\"https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-1-app-1-open-and-transparent-management-of-personal-information\">OAIC guidelines</a> say you must have a clear, up-to-date privacy policy. They also say you are generally expected to publish it on your website."
+    }
+   ]
+  }
+ ],
+ "faq_heading": "Service pages, testimonials and register dates",
+ "faqs": [
+  {
+   "q": "Do I need a separate page for each support?",
+   "a": "Not to begin with. Care United Group and Talofa each keep their NDIS supports on one services page. Split one off when you have enough to say about it."
+  },
+  {
+   "q": "Can I publish testimonials from participants?",
+   "a": "Get permission first, and publish only what the person said. The <a href=\"https://www.accc.gov.au/business/advertising-and-promotions/false-or-misleading-claims\">ACCC</a> says business claims must be accurate, truthful and based on reasonable grounds, testimonials included."
+  },
+  {
+   "q": "What if the end date on my register entry has passed?",
+   "a": "You may still be registered. The NDIS Commission's <a href=\"https://www.ndiscommission.gov.au/provider-registration/find-registered-provider\">register page</a> says providers listed as \"Approved\" can continue to deliver the supports they are registered for, even if that date has passed."
+  },
+  {
+   "q": "How often should I check the site?",
+   "a": "Whenever your registration, supports, areas or hours change. Reread the official pages linked here at the same time."
+  }
+ ],
+ "sources": [
+  {
+   "name": "NDIS Commission: About registration",
+   "url": "https://www.ndiscommission.gov.au/provider-registration/about-registration",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "NDIS Commission: Find a registered provider",
+   "url": "https://www.ndiscommission.gov.au/provider-registration/find-registered-provider",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "NDIA: NDIS logo guidelines",
+   "url": "https://www.ndis.gov.au/contact/feedback-and-enquiries/ndis-logo-guidelines",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "NDIS Commission: NDIS Code of Conduct",
+   "url": "https://www.ndiscommission.gov.au/rules-and-standards/ndis-code-conduct",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "NDIS Commission: Complaints about supports and services you provide",
+   "url": "https://www.ndiscommission.gov.au/complaints/complaints-about-supports-and-services-you-provide",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "NDIS (Complaints Management and Resolution) Rules 2018",
+   "url": "https://www.legislation.gov.au/F2018L00634/latest/text",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "NDIS Commission: Report an issue or make a complaint",
+   "url": "https://www.ndiscommission.gov.au/complaints/report",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "ACCC: Provider obligations under the NDIS",
+   "url": "https://www.accc.gov.au/business/specific-products-and-activities/provider-obligations-under-the-NDIS",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "ACCC: NDIS provider ordered to pay $800,000 for misleading consumers",
+   "url": "https://www.accc.gov.au/media-release/ndis-provider-ordered-to-pay-800000-for-misleading-consumers",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "ACCC: False or misleading claims",
+   "url": "https://www.accc.gov.au/business/advertising-and-promotions/false-or-misleading-claims",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "NDIS Commission: Avoiding inducements",
+   "url": "https://www.ndiscommission.gov.au/rules-and-standards/quality-practice/avoiding-inducements",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "AHRC: Guidelines on equal access to digital goods and services",
+   "url": "https://humanrights.gov.au/resource-hub/by-resource-type/guidelines-and-standards/guides-and-standards-disability-rights/guidelines-equal-access-digital-goods-and-services",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "AHRC: Standards and Guidelines on digital accessibility",
+   "url": "https://humanrights.gov.au/resource-hub/by-resource-type/guidelines-and-standards/guides-and-standards-disability-rights/chapter-3-standards-and-guidelines-digital-accessibility",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "OAIC: Small business",
+   "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/organisations/small-business",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "OAIC: APP guidelines, Chapter 1",
+   "url": "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-1-app-1-open-and-transparent-management-of-personal-information",
+   "checked": "2026-12-23"
+  }
+ ],
+ "cta": {
+  "title": "Send me your list of supports.<br><em>Pay nothing until you have seen the site.</em>",
+  "lead": "Tell me which suburbs you cover too. I build the pages around both."
+ }
+}

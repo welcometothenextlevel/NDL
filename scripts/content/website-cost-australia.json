@@ -1,132 +1,468 @@
 {
  "type": "cost",
- "interim": true,
  "path": "/website-cost-australia",
- "title": "Website cost in Australia for small businesses",
- "description": "A custom small-business website in Australia is $500 AUD in general. Built before you pay, one payment, no monthly fees. Cost factors, options and FAQs.",
+ "title": "Website cost in Australia for a small business, 2026",
+ "description": "What a small business website costs in Australia: dated prices from builders, freelancers and agencies, yearly extras, and my price, $500 AUD in general.",
  "og_title": "Website cost in Australia",
  "eyebrow": "/ Website cost in Australia",
  "crumb": "Website cost in Australia",
- "h1": "What a small business website<br><em>costs in Australia.</em>",
- "answer": "A custom small-business website is $500 AUD in general. I build your website first, you look at it, and you only pay if you love it.",
+ "h1": "What a website costs in Australia<br><em>for a small business.</em>",
+ "answer": "Anywhere from A$6 a month to $25,000, going by the examples in the table below. The low end is a builder you fill in yourself, billed yearly before tax, and the top is one freelancer's highest price. I charge $500 AUD in general, paid once, and only if you love the site I built.",
  "published": "2026-07-30",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "sections": [
   {
-   "id": "general-price",
-   "h2": "The general price",
+   "id": "prices",
+   "h2": "Website prices side by side",
    "body": [
     {
-     "p": "A custom small-business website from Next Digital Level is <strong>$500 AUD in general</strong>. That is the general price under the built-before-you-pay model: I build your site first, you see it live, and you pay once only if you love it. There are no monthly or yearly website fees."
+     "p": "Builders charge by the month in these examples, and people who build it for you price the job. The last row is mine. The others come from each provider's own page, read on 23 December 2026. I have not surveyed the whole market."
+    },
+    {
+     "table": {
+      "caption": "What builders, freelancers, agencies, studios and I charge",
+      "head": [
+       "Option",
+       "What you pay",
+       "What recurs",
+       "What you see before paying"
+      ],
+      "rows": [
+       [
+        "<strong>Do it yourself:</strong> WordPress.com Personal",
+        "A$6 a month billed yearly, or A$14 paid monthly, before tax",
+        "The plan",
+        "There is a free plan to start on"
+       ],
+       [
+        "<strong>Do it yourself:</strong> Wix Light to Business Elite",
+        "AU$21 to AU$199 a month at standard prices, GST included",
+        "The plan, a year at a time, paid in full",
+        "A free plan lets you try the editor"
+       ],
+       [
+        "<strong>Freelancer:</strong> Thoughtful Web",
+        "Projects begin at $3,000 AUD. Hourly work is $140 plus GST",
+        "Squarespace hosting, not included",
+        "60% is paid upfront, 30% to publish, 10% upon completion"
+       ],
+       [
+        "<strong>Freelancer:</strong> Aaron Knight, Sydney",
+        "$4,000 to $25,000 for a full website",
+        "Ask him",
+        "A free working concept. Projects then start with a 50% deposit"
+       ],
+       [
+        "<strong>Agency:</strong> Quikclicks, Sydney",
+        "From $1,990 + GST for a Starter site, up to 20 pages",
+        "Ask what care costs after the build",
+        "Ask for the payment schedule"
+       ],
+       [
+        "<strong>Studio:</strong> WebCraft Studio, Adelaide",
+        "$1,499 for up to 8 pages, no GST added",
+        "Hosting at $30 a month",
+        "A draft. No deposit, you pay once you approve"
+       ],
+       [
+        "<strong>My offer:</strong> Next Digital Level",
+        "$500 AUD in general, one payment",
+        "No monthly or yearly fees from me",
+        "The finished site, on your phone"
+       ]
+      ],
+      "note": "Aaron Knight's page does not say whether his prices include GST. Thoughtful Web's does not say it for the $3,000."
+     }
+    },
+    {
+     "source": {
+      "name": "WordPress.com: pricing in Australian dollars",
+      "url": "https://wordpress.com/pricing/?currency=AUD",
+      "checked": "2026-12-23"
+     }
+    },
+    {
+     "source": {
+      "name": "Wix: pricing page, Australia",
+      "url": "https://www.wix.com/plans?country=AU",
+      "checked": "2026-12-23"
+     }
+    },
+    {
+     "source": {
+      "name": "Thoughtful Web: FAQs",
+      "url": "https://thoughtfulweb.com.au/faqs",
+      "checked": "2026-12-23"
+     }
+    },
+    {
+     "source": {
+      "name": "Aaron Knight: web design prices",
+      "url": "https://aaronknight.com.au/",
+      "checked": "2026-12-23"
+     }
+    },
+    {
+     "source": {
+      "name": "Quikclicks: website design packages",
+      "url": "https://www.quikclicks.com.au/website-design-packages/",
+      "checked": "2026-12-23"
+     }
+    },
+    {
+     "source": {
+      "name": "WebCraft Studio: website packages",
+      "url": "https://webcraftstudio.com.au/small-business-website-packages",
+      "checked": "2026-12-23"
+     }
+    },
+    {
+     "p": "I am not the only one near my price: some studios charge about the same, and WebCraft Studio also waits until you approve before you pay."
     }
    ]
   },
   {
-   "id": "built-before-you-pay",
-   "h2": "Built before you pay",
+   "id": "by-the-month",
+   "h2": "Websites you pay for by the month",
+   "toc": "Pay-monthly websites",
    "body": [
     {
-     "p": "Most agencies ask for a deposit, then lock you into monthly fees before you have seen a single page. I do it the other way round. I build your site, you look at it on your phone, and you only pay if you love it. One payment. No monthly fees."
-    }
-   ]
-  },
-  {
-   "id": "included",
-   "h2": "What’s included",
-   "body": [
+     "p": "Some companies spread the cost over monthly bills. Check the minimum term before you look at the price."
+    },
     {
      "ul": [
-      "Custom design, no template",
-      "Built for phones first",
-      "Google search basics: titles, descriptions, speed and page structure",
-      "Google Business Profile linked to the site",
-      "Hosting and security",
-      "Changes after launch by WhatsApp or email"
+      "<a href=\"https://webdevise.com.au/pricing\">WebDevise</a>, a Gold Coast studio, charges $99, $129 or $199 a month plus GST for 3, 5 or 10 pages. You pay $0 upfront, with no lock-in and 30 days written notice to cancel.",
+      "<a href=\"https://business.localsearch.com.au/websites\">Localsearch</a> charges from $249 a month ex GST for 5 pages, plus a $799 setup fee, with a 24-month minimum term."
      ]
+    },
+    {
+     "p": "At Localsearch, 24 months at $249 is $5,976 before GST, by my sum. The setup fee goes on top."
     }
    ]
   },
   {
    "id": "what-changes-the-cost",
-   "h2": "What usually changes the cost",
+   "h2": "What changes the cost",
    "body": [
     {
-     "p": "The general price is $500 AUD. Australian small businesses rarely need the same site. A tradie who wants quote requests, a beauty studio that needs treatment pages, and an NDIS provider that must explain supports clearly will not land on the same scope. The usual scope factors are:"
+     "p": "A bigger job costs more, and these five things can make it bigger."
+    },
+    {
+     "h3": "The number of pages"
+    },
+    {
+     "p": "Every page needs its own words. My client E&J Carpet Cleaning has eight pages for suburbs alone, from Liverpool to Casula. <a href=\"https://morrisondigitalmedia.com.au/squarespace-website-design/\">Morrison Digital Media</a> in Brisbane includes up to 6 pages from $2890, then charges $125 to $199 per extra page, all before GST."
+    },
+    {
+     "h3": "Who writes the words"
+    },
+    {
+     "p": "Either you write them in the evenings, or the designer does and it goes in the quote. Rough notes help: your services, your prices, what customers ask on the phone."
+    },
+    {
+     "h3": "Photos"
+    },
+    {
+     "p": "Pictures of your own jobs or products cost nothing if they are already on your phone. If you have none, ask who supplies them and whether the licence has an ongoing cost."
+    },
+    {
+     "h3": "A catalogue, bookings or an online shop"
+    },
+    {
+     "p": "Listing products is one job and taking payment for them is another. My client Noosa Food & Coffee Co sells coffee online with card payment and has a separate wholesale page for cafes. For bookings, <a href=\"https://squareup.com/au/en/appointments/pricing\">Square Appointments</a> is $0 a month for a single location on its free plan, plus card fees."
+    },
+    {
+     "h3": "Replacing an old site on the same domain"
+    },
+    {
+     "p": "Someone has to go through the old pages, decide what stays, and point the domain at the new site. Mention the old site when you ask for a price."
+    }
+   ]
+  },
+  {
+   "id": "forgotten-costs",
+   "h2": "The costs people forget",
+   "body": [
+    {
+     "p": "Domain, hosting, email and card fees can be separate from the build. Each price is from the provider's own page, read on 23 December 2026."
+    },
+    {
+     "table": {
+      "caption": "Running costs, with published examples",
+      "head": [
+       "Cost",
+       "Example",
+       "How it is charged"
+      ],
+      "rows": [
+       [
+        ".com.au domain",
+        "<a href=\"https://www.cheaperdomains.com.au/\">Cheaper Domains</a>: $16.00 to register, $16.00 to renew",
+        "Per year"
+       ],
+       [
+        ".com.au domain",
+        "<a href=\"https://www.godaddy.com/en-au/tlds/com-au-domain\">GoDaddy</a>: $0.05 for the first year, then $21.95 for each additional year",
+        "Per year, 3-year purchase required"
+       ],
+       [
+        "Hosting",
+        "<a href=\"https://www.crazydomains.com.au/web-hosting/\">Crazy Domains Economy</a>: $11.55 a month",
+        "On a 1-year term"
+       ],
+       [
+        "Hosting",
+        "<a href=\"https://www.crucial.com.au/web-hosting/\">Crucial</a>: $29.35 a month or $295.79 a year",
+        "Monthly or yearly"
+       ],
+       [
+        "Business email",
+        "<a href=\"https://workspace.google.com/pricing?hl=en_au&region=AU\">Google Workspace Starter</a>: $9.90 AUD a month at the regular price, before tax",
+        "Per user, one-year commitment"
+       ],
+       [
+        "Online card payments",
+        "<a href=\"https://stripe.com/au/payments/pricing\">Stripe</a>: 1.65% + A$0.30 for domestic cards, GST included",
+        "Per sale"
+       ],
+       [
+        "Online card payments",
+        "<a href=\"https://squareup.com/au/en/payments/our-fees\">Square</a>: 2.2%",
+        "Per online sale"
+       ]
+      ],
+      "note": "The domain, hosting and Square pages do not say whether these prices include GST."
+     }
+    },
+    {
+     "p": "Google charges per user, so three staff accounts are three times the price. You pay card fees only if you take payments online. On a $100 order, Stripe's domestic rate comes to $1.95 by my sum."
+    },
+    {
+     "p": "Check what a domain costs after the first year. The rules are in my guide to <a href=\"/guides/register-com-au-domain\">registering a .com.au domain</a>."
+    }
+   ]
+  },
+  {
+   "id": "my-offer",
+   "h2": "What $500 AUD gets you with me",
+   "toc": "How my offer works",
+   "body": [
+    {
+     "p": "You get a custom small business website for <strong>$500 AUD in general</strong>, and you deal with me and nobody else. From first chat to live site usually takes less than 48 hours."
+    },
+    {
+     "ol": [
+      "Tell me on WhatsApp or by phone what you do, who your customers are and what the site should do.",
+      "I build a finished preview with your photos, services and colours, and send you the link. You have paid nothing.",
+      "Look at it on your phone and tell me what to change, even one line or one photo.",
+      "If you love it, I put it live on your own domain and you make the one payment. If you do not, you owe nothing."
+     ]
+    },
+    {
+     "p": "The price covers:"
     },
     {
      "ul": [
-      "How many pages the site needs",
-      "How much copy has to be written",
-      "Whether you already have photos of the work, the studio or the team",
-      "Extra features, such as a catalogue, bookings or a longer service-area section",
-      "Whether the site must replace an old domain and keep the same address"
+      "A design drawn for your business, for phones first, with no ready-made template",
+      "The Google basics: page titles, descriptions, speed and structure",
+      "Your Google Business Profile, created or completed, then linked to the site",
+      "Launch, hosting and the secure connection",
+      "Small changes after launch, such as a new photo or price. What is included is agreed on the call"
+     ]
+    },
+    {
+     "p": "You own the domain and the code as well as the site. I can use the domain you have, or help you pick a new one in your name. Ask me in the first chat what it will cost."
+    },
+    {
+     "p": "I say \"in general\" because the scope can change, so tell me early about a large catalogue. I promise no Google rankings."
+    },
+    {
+     "p": "Each part is explained on the <a href=\"/website-design\">website design page</a>. You can also open <a href=\"/#work\">20 live client sites</a>."
+    }
+   ]
+  },
+  {
+   "id": "which-option",
+   "h2": "Which option suits you",
+   "body": [
+    {
+     "ul": [
+      "<strong>Build it yourself</strong> if you have the evenings and want to edit pages whenever you please. My guide to <a href=\"/guides/wix-vs-custom-website\">Wix or a custom website</a> adds up three years of Wix.",
+      "<strong>Hire someone local</strong> if you want to sit at a table with the person, or have one company run the site and the marketing for years.",
+      "<strong>Message me</strong> if you want it built for you, and you are happy to work by phone and WhatsApp."
      ]
     }
    ]
   },
   {
-   "id": "options",
-   "h2": "Comparing the usual options",
+   "id": "compare-quotes",
+   "h2": "How to compare quotes fairly",
+   "toc": "Comparing quotes",
    "body": [
     {
-     "table": {
-      "caption": "Typical website options for Australian small businesses",
-      "head": [
-       "Option",
-       "What you see first",
-       "How you pay"
-      ],
-      "rows": [
-       [
-        "DIY builder",
-        "A template you fill in yourself",
-        "Usually a monthly platform fee, plus your own time"
-       ],
-       [
-        "Typical agency",
-        "A proposal and a deposit",
-        "Deposit upfront, then often monthly fees"
-       ],
-       [
-        "Next Digital Level",
-        "Your finished preview, built first",
-        "$500 AUD in general. One payment, only if you love it. No monthly fees"
-       ]
-      ]
-     }
+     "p": "Give every designer the same written brief. Four pages from one and ten from another is not a comparison. The WA Government's small business agency suggests using a clear brief to get <a href=\"https://www.smallbusiness.wa.gov.au/templates-tools-guides/guides/choosing-a-website-professional\">three to five quotes</a>."
     },
     {
-     "p": "Read the <a href=\"/website-design\">website design service</a> for what is included, or look at <a href=\"/#work\">live client sites</a>."
+     "ol": [
+      "<strong>Put every quote on the same three years.</strong> Add the build, then 36 months of whatever recurs. WebCraft Studio's $1,499 build plus 36 months of hosting at $30 comes to $2,579 by my sum. Its page puts the domain at about $20 a year on top.",
+      "<strong>Treat GST the same way in each.</strong> Some of the prices above include it, some add it, and some do not say.",
+      "<strong>Count the same things.</strong> Pages, writing, photos, email setup, changes after launch.",
+      "<strong>Ask who owns the site and the domain.</strong> Get the answer in writing."
+     ]
+    },
+    {
+     "p": "Try not to pay the full amount upfront, <a href=\"https://www.smallbusiness.wa.gov.au/digital/business-websites\">the same agency</a> says. Look for a deposit, with staged payments tied to milestones. It also says to be cautious with a contract that leaves the supplier owning your website or domain. I take no deposit: you see the finished site before the one payment."
+    },
+    {
+     "p": "Take my list of <a href=\"/guides/questions-to-ask-a-web-designer\">questions to ask a web designer</a> into each call. Use it on me as well."
     }
    ]
   }
  ],
- "faq_heading": "Cost questions, answered simply.",
+ "faq_heading": "Website cost questions from owners.",
  "faqs": [
   {
    "q": "How much does a small business website cost in Australia?",
-   "a": "A custom small-business website from Next Digital Level is $500 AUD in general. The site is built before you pay. You see your preview live, then pay once only if you love it. There are no monthly or yearly website fees."
+   "a": "In my table, builders start at A$6 a month billed yearly, a studio package at $1,499 and freelance projects at $3,000. I charge $500 AUD in general, once."
   },
   {
-   "q": "Do I pay a deposit before I see the site?",
-   "a": "No. The preview is built first. If you do not love the site, you pay nothing and owe nothing."
+   "q": "Can I get a website for free?",
+   "a": "Yes, with limits. Wix has a free plan, but its help page says <a href=\"https://support.wix.com/en/article/building-a-website-for-free\">connecting your own domain</a> takes a paid one."
   },
   {
-   "q": "Are there monthly fees?",
-   "a": "No. You pay once. There are no monthly or yearly website fees. Hosting and security are included."
+   "q": "Do I have to pay a deposit?",
+   "a": "Not with me. Others set their own terms: in the table above, the freelancers ask for 50% or 60% upfront and one studio asks for nothing until you approve."
   },
   {
-   "q": "What changes the cost of a website?",
-   "a": "Scope can vary with the number of pages, whether copy needs to be written, extra features such as booking or a catalogue, and how much of the photography and content you already have."
+   "q": "How much does it cost to keep a website running each year?",
+   "a": "Two prices from the table above: a .com.au name is $16.00 a year at Cheaper Domains, and hosting is $295.79 a year at Crucial. I charge no monthly or yearly fees, and my price covers the hosting."
   },
   {
-   "q": "Is a cheap template website a better deal?",
-   "a": "A template can look fine on day one, then cost more in monthly platform fees, plugins and a site that does not match the business. A custom site built before you pay lets you judge the real thing first."
+   "q": "How much does an online shop cost?",
+   "a": "If you build it yourself, <a href=\"https://www.shopify.com/au/pricing\">Shopify Australia</a> lists its Basic plan at $56 AUD a month, or $42 AUD a month paid yearly, plus card fees. If someone builds it for you, the price depends on the products, payments and delivery to set up."
+  },
+  {
+   "q": "Do website prices include GST?",
+   "a": "Not always. Wix's plan prices include it, Quikclicks adds it, and several pages do not say. Ask for the total you will pay, in writing."
+  },
+  {
+   "q": "Do I pay for changes after launch?",
+   "a": "With me, small changes are part of the price, and what is included is agreed on the call. With anyone else, ask for the hourly rate."
+  },
+  {
+   "q": "Is a cheaper website a worse website?",
+   "a": "You cannot tell from the price alone. On your phone, open three sites the designer has built and try to call the business from each one."
   }
  ],
- "sources": [],
  "cta": {
-  "title": "See the site first.<br><em>Then decide.</em>",
-  "lead": "Tell me what your business does and where. I build the site, send you the link, and the price only matters if you want to keep it."
- }
+  "title": "See your site first.<br><em>Then judge the price.</em>",
+  "lead": "Tell me your trade, your suburb and what you sell. I will build the site, and you can put it next to your other quotes."
+ },
+ "sources": [
+  {
+   "name": "WordPress.com: pricing in Australian dollars",
+   "url": "https://wordpress.com/pricing/?currency=AUD",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Wix: pricing page, Australia",
+   "url": "https://www.wix.com/plans?country=AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Thoughtful Web: FAQs",
+   "url": "https://thoughtfulweb.com.au/faqs",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Aaron Knight: web design prices",
+   "url": "https://aaronknight.com.au/",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Quikclicks: website design packages",
+   "url": "https://www.quikclicks.com.au/website-design-packages/",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "WebCraft Studio: website packages",
+   "url": "https://webcraftstudio.com.au/small-business-website-packages",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "WebDevise: website plans and pricing",
+   "url": "https://webdevise.com.au/pricing",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Localsearch: small business web design",
+   "url": "https://business.localsearch.com.au/websites",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Morrison Digital Media: Squarespace website design",
+   "url": "https://morrisondigitalmedia.com.au/squarespace-website-design/",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Shopify Australia: pricing",
+   "url": "https://www.shopify.com/au/pricing",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Square Appointments Australia: pricing",
+   "url": "https://squareup.com/au/en/appointments/pricing",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Cheaper Domains: domain pricing",
+   "url": "https://www.cheaperdomains.com.au/",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "GoDaddy Australia: .com.au domains",
+   "url": "https://www.godaddy.com/en-au/tlds/com-au-domain",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Crazy Domains Australia: web hosting",
+   "url": "https://www.crazydomains.com.au/web-hosting/",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Crucial: web hosting",
+   "url": "https://www.crucial.com.au/web-hosting/",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Workspace: pricing, Australia",
+   "url": "https://workspace.google.com/pricing?hl=en_au&region=AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Stripe Australia: payments pricing",
+   "url": "https://stripe.com/au/payments/pricing",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Square Australia: processing fees",
+   "url": "https://squareup.com/au/en/payments/our-fees",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "WA Small Business Development Corporation: Business websites",
+   "url": "https://www.smallbusiness.wa.gov.au/digital/business-websites",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "WA Small Business Development Corporation: Choosing a website professional",
+   "url": "https://www.smallbusiness.wa.gov.au/templates-tools-guides/guides/choosing-a-website-professional",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Wix Help Center: Building a Website for Free",
+   "url": "https://support.wix.com/en/article/building-a-website-for-free",
+   "checked": "2026-12-23"
+  }
+ ]
 }

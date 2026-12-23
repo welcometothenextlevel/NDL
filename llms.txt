@@ -25,20 +25,39 @@ Next Digital Level (https://nextdigitalevel.com/) builds custom websites for Aus
 - [About](https://nextdigitalevel.com/about)
 - [Google reviews](https://nextdigitalevel.com/reviews)
 - [Privacy policy](https://nextdigitalevel.com/privacy)
+- [Guides](https://nextdigitalevel.com/guides/)
+- [Industries](https://nextdigitalevel.com/industries)
 
 ## Industries
 
 - [Beauty salon websites](https://nextdigitalevel.com/beauty-salon-websites)
 - [Cafe and hospitality websites](https://nextdigitalevel.com/cafe-hospitality-websites)
 - [Cleaning business websites](https://nextdigitalevel.com/cleaning-business-websites)
+- [Landscaping and lawn care websites](https://nextdigitalevel.com/landscaping-lawn-care-websites)
+- [Massage therapist websites](https://nextdigitalevel.com/massage-therapist-websites)
+- [Migration agent websites](https://nextdigitalevel.com/migration-agent-websites)
 - [NDIS provider websites](https://nextdigitalevel.com/ndis-provider-websites)
+- [Online shop websites](https://nextdigitalevel.com/online-shop-websites)
+- [Pool service websites](https://nextdigitalevel.com/pool-service-websites)
 - [Tradie websites](https://nextdigitalevel.com/tradie-websites)
+- [Wedding and event websites](https://nextdigitalevel.com/wedding-event-websites)
 
 ## Locations
 
 - [Gold Coast](https://nextdigitalevel.com/web-design-gold-coast)
 - [Web design Melbourne](https://nextdigitalevel.com/web-design-melbourne)
 - [Sydney](https://nextdigitalevel.com/web-design-sydney)
+
+## Guides
+
+- [Do tradies need a website?](https://nextdigitalevel.com/guides/do-tradies-need-a-website)
+- [Get on Google Maps](https://nextdigitalevel.com/guides/get-your-business-on-google-maps)
+- [Google Shopping free listings](https://nextdigitalevel.com/guides/google-shopping-free-listings-australia)
+- [How long to appear on Google](https://nextdigitalevel.com/guides/how-long-to-appear-on-google)
+- [NDIS provider website checklist](https://nextdigitalevel.com/guides/ndis-provider-website-checklist)
+- [Questions to ask a web designer](https://nextdigitalevel.com/guides/questions-to-ask-a-web-designer)
+- [Register a .com.au domain](https://nextdigitalevel.com/guides/register-com-au-domain)
+- [Wix or a custom website?](https://nextdigitalevel.com/guides/wix-vs-custom-website)
 
 ## Work
 

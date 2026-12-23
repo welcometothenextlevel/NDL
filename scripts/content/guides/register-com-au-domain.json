@@ -1,0 +1,328 @@
+{
+  "type": "guide",
+  "path": "/guides/register-com-au-domain",
+  "title": "How to register a .com.au domain in Australia",
+  "description": "What you need to register a .com.au domain: an ABN, a name that fits auDA's rules, real registrar prices, and why it must be in your own name.",
+  "crumb": "Register a .com.au domain",
+  "h1": "How to register a .com.au domain, and what you need",
+  "answer": "You need an Australian commercial entity, usually shown by an active ABN or ACN, and a name connected to your business. You register through a registrar accredited by auDA, which administers .au names, or one of its resellers. Put your own business down as the holder.",
+  "published": "2026-12-23",
+  "card": "What to have ready, which names auDA allows, what three registrars charge, and how to check the domain is in your name.",
+  "sections": [
+    {
+      "id": "what-you-need",
+      "h2": "What you need before you start",
+      "body": [
+        {
+          "p": "For most owners, an ABN. <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">auDA's .com.au page</a> lists an active ABN or ACN as the most common way to qualify. An Australian trade mark can also work."
+        },
+        {
+          "p": "You do not need a company. <a href=\"https://www.auda.org.au/au-domain-names/au-rules-and-policies/au-domain-administration-rules-licensing-2/\">auDA's licensing rules</a> include any person issued with an ABN, so a sole trader is covered."
+        },
+        {
+          "p": "If you have none yet, start there. <a href=\"https://business.gov.au/registrations/register-for-an-australian-business-number-abn\">business.gov.au</a> says it is free to register for one through the Australian Business Register. The Register says <a href=\"https://www.abr.gov.au/business-super-funds-charities/applying-abn\">a successful applicant gets the number immediately</a>. If your details need checking, it aims to review the application within 20 business days. <a href=\"https://www.abr.gov.au/business-super-funds-charities/applying-abn/abn-entitlement\">Not everyone is entitled to an ABN</a>. Carrying on or starting an enterprise in Australia is one way to qualify."
+        }
+      ]
+    },
+    {
+      "id": "which-name",
+      "h2": "Which name you are allowed to choose",
+      "body": [
+        {
+          "p": "Under <a href=\"https://www.auda.org.au/au-domain-names/au-rules-and-policies/au-domain-administration-rules-licensing-2/\">auDA's licensing rules</a>, the name has to be one of these:"
+        },
+        {
+          "ul": [
+            "Your company, business, statutory or personal name, or an acronym of it.",
+            "A match of your Australian trade mark.",
+            "The name of a related Australian company, or of a partnership or trust where you are a partner or trustee, or an acronym of it.",
+            "The name of a service you provide or goods you sell, or a synonym. Events, activities and premises you run can count too. You must be providing it when you apply."
+          ]
+        },
+        {
+          "p": "For a name match, the <a href=\"https://www.auda.org.au/au-domain-names/au-rules-and-policies/au-domain-administration-rules-licensing-2/\">same rules</a> let you use one, some or all of the words in your name. Keep them in the same order and add nothing. auDA's example is a business called Forexample Publishing. It could register forexample, forexamplepublishing, forexample-publishing or publishing."
+        },
+        {
+          "p": "Greenedge Fencing & Landscaping, one of the <a href=\"/tradie-websites\">tradie websites</a> I have built, uses greenedgefencing.com.au. That is the first two words of the name, in order."
+        },
+        {
+          "p": "To match a trading name, check that it is registered. <a href=\"https://www.auda.org.au/au-domain-names/au-rules-and-policies/au-domain-administration-rules-licensing-2/\">The rules</a> only count a business name if it is on the Business Names Register. <a href=\"https://www.asic.gov.au/for-business-and-companies/business-names/register-a-business-name/how-to-register-a-business-name-with-asic\">ASIC's current fee to register a business name</a> is $47 for 1 year or $108 for 3 years."
+        },
+        {
+          "p": "More than one business can be eligible for the same name. <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">auDA says</a> the first eligible one to register gets it."
+        }
+      ]
+    },
+    {
+      "id": "com-au-or-au",
+      "h2": "The difference between .com.au and .au direct",
+      "body": [
+        {
+          "p": "A .com.au name is for commercial entities. A .au direct name, like yourbusiness.au, is open to anyone with a validated connection to Australia. <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/au-direct-domain-names/\">auDA calls that the key difference</a>, along with how the name must connect to whoever registers it."
+        },
+        {
+          "table": {
+            "caption": ".com.au and .au direct, according to auDA",
+            "head": [
+              "What differs",
+              ".com.au",
+              ".au direct"
+            ],
+            "rows": [
+              [
+                "Who can hold it",
+                "A commercial entity with a connection to Australia",
+                "Anyone with a validated connection to Australia, including citizens and permanent residents"
+              ],
+              [
+                "ABN",
+                "An active ABN or ACN is the most common way to qualify",
+                "Not required. A driver's licence can show the connection"
+              ],
+              [
+                "Choice of name",
+                "Must have a connection to your business",
+                "Any available name you have permission to use, if you are eligible"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "<a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/au-direct-domain-names/\">You do not need to register both</a>, according to auDA, and there is <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">no intention to phase out .com.au</a>."
+        }
+      ]
+    },
+    {
+      "id": "your-name",
+      "h2": "Why the domain must be in your name, not your web designer's",
+      "toc": "Whose name it goes in",
+      "body": [
+        {
+          "note": "<a href=\"https://www.auda.org.au/au-domain-names/learn-about-au-domain-names/glossary-of-domain-name-terms/\">The registrant</a> is the person or organisation that holds the licence. That should be you, with your legal name, ABN and email address on the record."
+        },
+        {
+          "p": "A web designer can do the typing. <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">auDA lets a developer register a .com.au name for you</a>, as long as you have given explicit permission in writing. They should enter your name, contact details and ABN. Those details decide who holds the licence."
+        },
+        {
+          "p": "auDA's <a href=\"https://www.auda.org.au/news-insights/blog/changes-third-party-use-au-domain-names/\">post on third-party registrations</a> says the registrant must be you or your organisation, \"not the developer\". That helps you keep control, it says."
+        },
+        {
+          "p": "If a client of mine has no domain, helping to choose one is part of my <a href=\"/website-design\">website design service</a>. It goes in the client's name. If you hire someone else, ask about this first. It is question one in my guide on <a href=\"/guides/questions-to-ask-a-web-designer\">what to ask a web designer</a>."
+        },
+        {
+          "h3": "How to check a domain you already have"
+        },
+        {
+          "p": "Search for it in auDA's <a href=\"https://www.auda.org.au/au-domain-names/learn-about-au-domain-names/how-to-use-the-au-whois-tool/\">.au WHOIS tool</a> and read the Registrant field. If your company name is missing, auDA does not currently have you down as the licence holder. <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">Having the passwords does not change that</a>."
+        },
+        {
+          "p": "If it was wrongly registered to your web developer, <a href=\"https://www.auda.org.au/news-insights/blog/changes-third-party-use-au-domain-names/\">you can ask for a correction</a>, auDA says. A licence can also be <a href=\"https://www.auda.org.au/au-domain-names/manage-your-au-domain-name/transfer-your-au-domain-name/\">transferred to another eligible person</a>. Some providers may charge for that. The new holder also pays the licence fee."
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "h2": "What a .com.au domain costs",
+      "body": [
+        {
+          "p": "Without a promotion, the prices below run from $16.00 to $31.95. Each provider sets its own. What they pay is <a href=\"https://www.auda.org.au/registrar-resources/wholesale-au-domain-pricing/\">auDA's wholesale price</a>, AUD$9.50 a year before GST as of 1 October 2026. All three registrars are on <a href=\"https://www.auda.org.au/registrar-resources/list-of-au-accredited-registrars/\">auDA's accredited list</a>."
+        },
+        {
+          "table": {
+            "caption": ".com.au prices on the registrars' own pages, 23 December 2026",
+            "head": [
+              "Registrar",
+              "First-year promotion",
+              "Price without the promotion"
+            ],
+            "rows": [
+              [
+                "<a href=\"https://www.godaddy.com/en-au/tlds/com-au-domain\">GoDaddy Australia</a>",
+                "$0.05 for the first year, with a 3-year purchase",
+                "$21.95 for each additional year"
+              ],
+              [
+                "<a href=\"https://webcentral.au/domains\">Webcentral</a>",
+                "$15.95 for the first year, on new 1-year registrations",
+                "$31.95 a year, shown as the \"was\" price. The promotion does not apply to renewals"
+              ],
+              [
+                "<a href=\"https://www.cheaperdomains.com.au/\">Cheaper Domains</a>",
+                "None shown",
+                "$16.00 to register, $16.00 to renew"
+              ]
+            ],
+            "note": "None of these pages says whether GST is included. Only Cheaper Domains labels a price as renewal. Its list prints no currency, but the business is Australian. The pages were read from outside Australia, so you may see different promotions."
+          }
+        },
+        {
+          "p": "Go by the last column. Both promotions cover the first year only. Check the price again before you pay."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "How to register it, step by step",
+      "body": [
+        {
+          "ol": [
+            "Look yourself up on <a href=\"https://abr.business.gov.au/\">ABN Lookup</a>. It is free and shows whether your ABN is active.",
+            "Search two or three names that fit the rules in the <a href=\"https://www.auda.org.au/au-domain-names/learn-about-au-domain-names/how-to-use-the-au-whois-tool/\">.au WHOIS tool</a>. It shows whether each is available.",
+            "Choose a provider from auDA's <a href=\"https://www.auda.org.au/registrar-resources/list-of-au-accredited-registrars/\">list of accredited registrars</a>. auDA notes that not all of them sell directly to the public.",
+            "Choose how many years to pay for, and note the renewal price.",
+            "Enter your own details as the registrant: legal name, ABN, and an email address you control.",
+            "Once it is registered, search WHOIS again. The registrant should be you.",
+            "Keep the login, and put the expiry date in your calendar. auDA says <a href=\"https://www.auda.org.au/au-domain-names/manage-your-au-domain-name/additional-au-domain-name-services/\">the public WHOIS does not show it</a>."
+          ]
+        },
+        {
+          "p": "You need the domain password to move to another registrar. If you lose it, auDA's recovery tool sends it <a href=\"https://www.auda.org.au/au-domain-names/manage-your-au-domain-name/additional-au-domain-name-services/\">to the registrant's contact email</a>. If that is your designer's inbox, they get the password."
+        }
+      ]
+    },
+    {
+      "id": "how-long",
+      "h2": "How long the licence runs, and what happens when it ends",
+      "toc": "How long it lasts",
+      "body": [
+        {
+          "p": "You can hold a .com.au name for <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">between one and five years at a time</a>, though not every provider offers five. You never own it. <a href=\"https://www.auda.org.au/au-domain-names/learn-about-au-domain-names/glossary-of-domain-name-terms/\">auDA's glossary</a> describes a licence to use the name for a set period."
+        },
+        {
+          "p": "<a href=\"https://www.auda.org.au/au-domain-names/manage-your-au-domain-name/renew-your-au-domain-name/\">Renewal opens</a> up to 90 days before the expiry date. Miss that date and you have 30 calendar days to renew. Your website and email will not work in the meantime. Some providers charge a fee to restore the name. After that, anyone eligible can register the name."
+        },
+        {
+          "p": "If you close the business and its ABN or ACN is cancelled, auDA says <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">you are no longer eligible</a> to hold the name."
+        },
+        {
+          "note": "These rules may change. <a href=\"https://www.auda.org.au/consultations/proposed-changes-to-the-au-licensing-rules-and-implementation-plan-au-licensing-rules-review/\">auDA's public consultation</a> is open until 15 January 2027. One issue the review examined is which .com.au names you can choose."
+        }
+      ]
+    }
+  ],
+  "faq_heading": "Other questions about .com.au domains",
+  "faqs": [
+    {
+      "q": "Can I register a .com.au domain without an ABN?",
+      "a": "Sometimes. <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">auDA says</a> an ACN, an ARBN (for foreign companies trading here) or an Australian trade mark can also make you eligible. <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/au-direct-domain-names/\">A .au direct name needs no ABN</a>, but you still have to show a connection to Australia."
+    },
+    {
+      "q": "Do I need an Australian address?",
+      "a": "No. <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">auDA does not consider</a> the physical address of your business. You still have to qualify, for example with an ABN."
+    },
+    {
+      "q": "Do I need a website before I register the domain?",
+      "a": "No, with one exception. <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">auDA says</a> you need one only if you rely on a service provided through a website to show your connection to the name."
+    },
+    {
+      "q": "What if I register the wrong name?",
+      "a": "Act quickly. <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">You have a three-day cooling-off period</a> to ask for the name to be deleted. Whether you get your money back depends on the provider's policies."
+    }
+  ],
+  "sources": [
+    {
+      "name": "auDA: com.au domain names",
+      "url": "https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: .au Domain Administration Rules: Licensing",
+      "url": "https://www.auda.org.au/au-domain-names/au-rules-and-policies/au-domain-administration-rules-licensing-2/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "business.gov.au: Register for an Australian Business Number (ABN)",
+      "url": "https://business.gov.au/registrations/register-for-an-australian-business-number-abn",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Australian Business Register: Applying for an ABN",
+      "url": "https://www.abr.gov.au/business-super-funds-charities/applying-abn",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Australian Business Register: ABN entitlement",
+      "url": "https://www.abr.gov.au/business-super-funds-charities/applying-abn/abn-entitlement",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "ASIC: How to register a business name with ASIC",
+      "url": "https://www.asic.gov.au/for-business-and-companies/business-names/register-a-business-name/how-to-register-a-business-name-with-asic",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: .au direct domain names",
+      "url": "https://www.auda.org.au/au-domain-names/the-different-au-domain-names/au-direct-domain-names/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: Changes to third-party use of .au domain names (26 March 2021)",
+      "url": "https://www.auda.org.au/news-insights/blog/changes-third-party-use-au-domain-names/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: How to use the .au WHOIS tool",
+      "url": "https://www.auda.org.au/au-domain-names/learn-about-au-domain-names/how-to-use-the-au-whois-tool/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: Transfer your .au domain name",
+      "url": "https://www.auda.org.au/au-domain-names/manage-your-au-domain-name/transfer-your-au-domain-name/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: Wholesale .au domain pricing",
+      "url": "https://www.auda.org.au/registrar-resources/wholesale-au-domain-pricing/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: List of .au accredited registrars",
+      "url": "https://www.auda.org.au/registrar-resources/list-of-au-accredited-registrars/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "GoDaddy Australia: .com.au domain names",
+      "url": "https://www.godaddy.com/en-au/tlds/com-au-domain",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Webcentral: domain names",
+      "url": "https://webcentral.au/domains",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Cheaper Domains: Domain Pricing",
+      "url": "https://www.cheaperdomains.com.au/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "ABN Lookup",
+      "url": "https://abr.business.gov.au/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: Additional .au domain name services",
+      "url": "https://www.auda.org.au/au-domain-names/manage-your-au-domain-name/additional-au-domain-name-services/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: Glossary of domain name terms",
+      "url": "https://www.auda.org.au/au-domain-names/learn-about-au-domain-names/glossary-of-domain-name-terms/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: Renew your .au domain name",
+      "url": "https://www.auda.org.au/au-domain-names/manage-your-au-domain-name/renew-your-au-domain-name/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: Proposed changes to the .au Licensing Rules",
+      "url": "https://www.auda.org.au/consultations/proposed-changes-to-the-au-licensing-rules-and-implementation-plan-au-licensing-rules-review/",
+      "checked": "2026-12-23"
+    }
+  ],
+  "cta": {
+    "title": "The domain in your name.<br><em>The website built first.</em>",
+    "lead": "Tell me your business name. If you have no domain, I will help you choose one. Then I build your site, and you see it before you pay."
+  }
+}

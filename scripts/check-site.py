@@ -50,7 +50,7 @@ for name in INDEXABLE:
             errors.append(f"{name}: missing index, follow")
     if name == "privacy.html" and "index, follow" not in s:
         errors.append(f"{name}: missing index, follow")
-    if "noindex" in s:
+    if re.search(r'<meta name="robots" content="[^"]*noindex', s):
         errors.append(f"{name}: stray noindex")
     visible = re.sub(r'<script(?! type="application/ld).*?</script>|<style.*?</style>', "", s, flags=re.S)
     visible = re.sub(r"<blockquote.*?</blockquote>", "", visible, flags=re.S)

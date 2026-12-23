@@ -1,0 +1,92 @@
+{
+ "type": "hub",
+ "path": "/guides/",
+ "title": "Website guides for Australian small businesses",
+ "description": "Eight guides and a cost guide for Australian owners: Wix or custom, .com.au domains, Google Maps, NDIS sites. Sources and dates shown.",
+ "eyebrow": "/ Guides",
+ "crumb": "Guides",
+ "h1": "Website guides<br><em>for small business owners.</em>",
+ "lead": "What a website costs, if you need one at all, and how to get it on Google. I'm Amin Hamdi. I build websites for small businesses and I write these guides myself. Each one lists its sources and the date I checked them.",
+ "groups": [
+  {
+   "eyebrow": "/ Nine questions",
+   "h2": "Before you buy a website, and once it is live",
+   "items": [
+    {
+     "href": "/guides/do-tradies-need-a-website",
+     "label": "Do tradies need a website?",
+     "line": "Four signs that a website can wait. If you are unsure, note what callers ask you for four weeks and decide from that list.",
+     "go": "Read the guide"
+    },
+    {
+     "href": "/website-cost-australia",
+     "label": "What a website costs in Australia",
+     "line": "Published prices from website builders, freelancers, agencies and studios beside my $500 AUD. The domain, hosting, email and card fees can come on top, so they are in there too.",
+     "meta": "Cost guide",
+     "go": "Read the cost guide"
+    },
+    {
+     "href": "/guides/wix-vs-custom-website",
+     "label": "Wix or a custom website for a small business?",
+     "line": "I added up Wix Light, Core and Business over three years. Wix suits some owners better than a site I build, and I say who.",
+     "go": "Read the guide"
+    },
+    {
+     "href": "/guides/questions-to-ask-a-web-designer",
+     "label": "What to ask a web designer before you pay",
+     "line": "Who owns the site, what you pay each year, how later changes work. Also what the ACCC says you can ask for if the work is not done properly.",
+     "go": "Read the guide"
+    },
+    {
+     "href": "/guides/register-com-au-domain",
+     "label": "How to register a .com.au domain, and what you need",
+     "line": "auDA has rules on which names you can register. See what three registrars charge once the promotion ends, and how to check who holds a domain.",
+     "go": "Read the guide"
+    },
+    {
+     "href": "/guides/get-your-business-on-google-maps",
+     "label": "How to get your business on Google Maps in Australia",
+     "line": "Add your Business Profile, then verify it. If you go to your customers and they never come to you, Google wants your address taken off.",
+     "go": "Read the guide"
+    },
+    {
+     "href": "/guides/how-long-to-appear-on-google",
+     "label": "How long does a new website take to appear on Google?",
+     "line": "Google's own figures for a new page, and how to check if yours is in. Your business name and your services are separate searches.",
+     "go": "Read the guide"
+    },
+    {
+     "href": "/guides/google-shopping-free-listings-australia",
+     "label": "How a small Australian shop can show products on Google Shopping for free",
+     "line": "Your products can show without paid ads. Google has rules for your shop first, including a returns policy and a fixed price.",
+     "go": "Read the guide"
+    },
+    {
+     "href": "/guides/ndis-provider-website-checklist",
+     "label": "What an NDIS provider website should include",
+     "line": "Registered and unregistered providers cannot say the same things on a website. \"NDIS approved\" is wording to avoid.",
+     "go": "Read the guide"
+    }
+   ]
+  }
+ ],
+ "faq_heading": "About these guides",
+ "faqs": [
+  {
+   "q": "Who writes these guides?",
+   "a": "I do. I'm Amin Hamdi, founder of Next Digital Level. I have built websites for small businesses in Australia and Switzerland for 5 years. There is more <a href=\"/about\">about me and the studio</a>."
+  },
+  {
+   "q": "How are the facts checked?",
+   "a": "I read the official source, such as Google's help pages, auDA or the NDIS Commission. For a price, I go to the provider's own page. Prices and rules change, so look at the date beside each source and open it yourself."
+  },
+  {
+   "q": "Can I ask for a guide on something else?",
+   "a": "Yes. Send me the question on WhatsApp at +61 488 894 068, or email contact@nextdigitalevel.com. I cannot promise a guide on every topic."
+  }
+ ],
+ "cta": {
+  "title": "Skip the reading if you like.<br><em>See your site before you pay.</em>",
+  "lead": "Send me your business name and what you do on WhatsApp. I build a preview, and you open it on your phone."
+ }
+}

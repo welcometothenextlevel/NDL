@@ -1,0 +1,133 @@
+{
+  "type": "hub",
+  "path": "/industries",
+  "title": "Small business websites by industry, with real examples",
+  "description": "Websites for tradies, salons, NDIS providers, cafes, cleaners and more. Each industry page shows the client sites I built. $500 AUD in general.",
+  "eyebrow": "/ Industries",
+  "crumb": "Industries",
+  "h1": "Small business websites<br><em>by industry.</em>",
+  "lead": "Pick your industry from the eleven below. Each page shows client sites I built for that kind of business, and what is on them.",
+  "groups": [
+    {
+      "eyebrow": "/ On the job",
+      "h2": "Trades, pools, yards and cleaning",
+      "items": [
+        {
+          "href": "/tradie-websites",
+          "label": "Tradie websites",
+          "meta": "Greenedge, Immaculate, Trident Cross, Just Quality",
+          "line": "Fences, pool heaters, boats and lawns. Trident Cross details boats on the Gold Coast, and its one-page site has videos of antifouling removal."
+        },
+        {
+          "href": "/pool-service-websites",
+          "label": "Pool service websites",
+          "meta": "Immaculate Pool Services",
+          "line": "Kyle at Immaculate installs pool heat pumps. His site has pages for three heater brands and nine areas, plus 19 job photos you can filter."
+        },
+        {
+          "href": "/landscaping-lawn-care-websites",
+          "label": "Landscaping and lawn care websites",
+          "meta": "Greenedge, Just Quality Lawn Care",
+          "line": "Greenedge has separate pages for synthetic grass and retaining walls. Just Quality fits mowing, turf and hedges on a single page."
+        },
+        {
+          "href": "/cleaning-business-websites",
+          "label": "Cleaning business websites",
+          "meta": "E&J Carpet Cleaning",
+          "line": "One home page and eight suburb pages, including Liverpool, Cabramatta and Casula. The quote form opens WhatsApp."
+        }
+      ]
+    },
+    {
+      "eyebrow": "/ Working with people",
+      "h2": "NDIS, beauty and massage",
+      "items": [
+        {
+          "href": "/ndis-provider-websites",
+          "label": "NDIS provider websites",
+          "meta": "Care United Group, Talofa Support Services",
+          "line": "Care United's contact form asks how the NDIS plan is managed. Talofa has one page for NDIS supports and another for aged care."
+        },
+        {
+          "href": "/beauty-salon-websites",
+          "label": "Beauty salon websites",
+          "meta": "Char's Beauty Room, Jolly Nail Printing, Mama Africa Beauty",
+          "line": "Char's lists treatment prices and takes bookings through Square. Jolly has a nail printing machine to explain. Mama Africa is a Swiss afro hair salon, so its site is in French."
+        },
+        {
+          "href": "/massage-therapist-websites",
+          "label": "Massage therapist websites",
+          "meta": "My Massage Guy",
+          "line": "Troy works alone in Albury. His site has a page for each of his four treatments, and the form asks if you want the clinic or a mobile visit."
+        }
+      ]
+    },
+    {
+      "eyebrow": "/ Selling and advising",
+      "h2": "Food, shops, events and visa advice",
+      "items": [
+        {
+          "href": "/cafe-hospitality-websites",
+          "label": "Cafe and hospitality websites",
+          "meta": "Noosa Food & Coffee Co",
+          "line": "This one is a Noosa coffee roaster, not a cafe. The site lists its IGA stockists, and cafes can ask for wholesale prices."
+        },
+        {
+          "href": "/online-shop-websites",
+          "label": "Online shop websites",
+          "meta": "Noosa Food & Coffee Co, Christus Jewelry",
+          "line": "The Noosa shop has a cart and card payment. Christus Jewelry has no cart: it shows nine pieces on one page, and each one links to another shop."
+        },
+        {
+          "href": "/wedding-event-websites",
+          "label": "Wedding and event websites",
+          "meta": "Ortensia Wedding, All In 1 Party World",
+          "line": "Ortensia is a marriage celebrant with a one-page site. All In 1 Party World is a sample home page I made, with links to the shop's own store."
+        },
+        {
+          "href": "/migration-agent-websites",
+          "label": "Migration agent websites",
+          "meta": "The Visa Centre",
+          "line": "Four pages, with seven services, student visas and citizenship among them. The site is still a draft: the business details have to be confirmed."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ Not on the list",
+      "h2": "What if your industry is not here?",
+      "body": [
+        {
+          "p": "Message me anyway. I still build the site first, and you still pay only if you love it."
+        },
+        {
+          "p": "Two of my Australian clients have no industry page either. <a href=\"/work/everest-badminton/\">Everest Badminton</a> has twelve courts in Campbellfield, and its site covers coaching, juniors and memberships. <a href=\"/work/citiport/\">Citiport</a> runs shuttles in Sydney, so I gave it a page of fares by route."
+        },
+        {
+          "p": "In the first chat I ask about your work, your customers and the job the site has to do. Tell me what people ask you on the phone as well. If you have photos, send a few."
+        }
+      ]
+    }
+  ],
+  "faq_heading": "Before you pick a page",
+  "faqs": [
+    {
+      "q": "Does the price depend on my industry?",
+      "a": "No. A custom small business website is $500 AUD in general, for a fencer or a salon. What can change it is the number of pages, the writing and extras such as a catalogue. I go through each one in the <a href=\"/website-cost-australia\">website cost guide</a>."
+    },
+    {
+      "q": "My business fits two of these. Which page do I read?",
+      "a": "Either one. You still get one website. Greenedge does fences and landscaping, so it is on the tradie page and the landscaping page."
+    },
+    {
+      "q": "Can I open the client websites myself?",
+      "a": "Yes. Every client has a case study with a link to the site. Open a few on your phone before you message me."
+    }
+  ],
+  "cta": {
+    "title": "Not sure which page is yours?<br><em>Tell me what you do.</em>",
+    "lead": "Send your business name and your trade on WhatsApp. You will see your site before I ask for any money."
+  }
+}

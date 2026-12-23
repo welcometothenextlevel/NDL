@@ -1,0 +1,343 @@
+{
+  "type": "guide",
+  "path": "/guides/wix-vs-custom-website",
+  "title": "Wix vs custom website for an Australian small business",
+  "description": "When Wix is the right choice, what its plans cost in Australian dollars over three years, and what a custom site costs, who changes it and who owns it.",
+  "crumb": "Wix or a custom website?",
+  "h1": "Wix or a custom website for a small business?",
+  "answer": "Choose Wix if you want to edit the site yourself every week, or if you are testing an idea and a template will do. Choose custom if you would rather hand the design, the building and the later changes to someone else.",
+  "published": "2026-12-23",
+  "card": "What Wix costs over three years, what a custom site costs, and which one suits the way you work.",
+  "sections": [
+    {
+      "id": "when-wix-fits",
+      "h2": "When Wix is the right choice",
+      "body": [
+        {
+          "p": "I would send you to Wix in three cases, even though I build custom websites for a living."
+        },
+        {
+          "ul": [
+            "<strong>You want to edit the site yourself, often.</strong> Say your class times change every Friday. On Wix you log in and change them. With me, you send a message.",
+            "<strong>You are testing an idea.</strong> Wix's pricing page lists a Free plan at AU$0 with no credit card. You can show people the idea before you spend anything.",
+            "<strong>You are happy with a template.</strong> Choose it carefully. <a href=\"https://support.wix.com/en/article/building-a-website-for-free\">Wix's help article on free sites</a> says you cannot change the template once the site is created, though you can start over with a new one."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wix-prices",
+      "h2": "What Wix costs in Australia",
+      "body": [
+        {
+          "p": "At standard prices, Wix's paid plans run from AU$21 to AU$199 a month, GST included. I took these from its pricing page, set to Australia, on 23 December 2026."
+        },
+        {
+          "table": {
+            "caption": "Wix plans for Australia, price per month on a yearly subscription",
+            "head": [
+              "Plan",
+              "Standard price",
+              "Offer price on 23 December 2026",
+              "Payments on your site"
+            ],
+            "rows": [
+              [
+                "Light",
+                "AU$21",
+                "No offer shown",
+                "No"
+              ],
+              [
+                "Core",
+                "AU$42",
+                "AU$21",
+                "Yes"
+              ],
+              [
+                "Business",
+                "AU$55",
+                "AU$27.50",
+                "Yes"
+              ],
+              [
+                "Business Elite",
+                "AU$199",
+                "AU$99.50",
+                "Yes"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "name": "Wix: pricing page, Australia",
+            "url": "https://www.wix.com/plans?country=AU",
+            "checked": "2026-12-23"
+          }
+        },
+        {
+          "p": "The page shows a price per month, but its small print says plans are yearly subscriptions, paid in full when you buy. Core at AU$42 a month is one charge of AU$504 for the year. The page shows no price for paying month by month."
+        },
+        {
+          "note": "Compare on the standard price. Wix's small print says the offer is valid until 1 January 2027, and only for the first term of a yearly or multi-year subscription."
+        },
+        {
+          "p": "<a href=\"https://support.wix.com/en/article/wix-premium-plan-pricing\">Wix's plan pricing article</a> says prices may differ by location, so open the pricing page yourself before you decide."
+        }
+      ]
+    },
+    {
+      "id": "three-years",
+      "h2": "What Wix adds up to over three years",
+      "body": [
+        {
+          "p": "Light comes to AU$756 over three years and Core to AU$1,512, if Wix's standard prices stay as they are today. The sums are mine, not Wix's."
+        },
+        {
+          "table": {
+            "caption": "Wix over three years, worked out from the prices above",
+            "head": [
+              "Plan",
+              "One year",
+              "Three years",
+              "Three years, first year on the offer"
+            ],
+            "rows": [
+              [
+                "Light",
+                "AU$252",
+                "AU$756",
+                "No offer shown"
+              ],
+              [
+                "Core",
+                "AU$504",
+                "AU$1,512",
+                "AU$1,260"
+              ],
+              [
+                "Business",
+                "AU$660",
+                "AU$1,980",
+                "AU$1,650"
+              ]
+            ],
+            "note": "One year is the monthly price x 12 (Core: AU$42 x 12 = AU$504). Three years is that x 3. The last column is one year on the offer plus two at the standard price (Core: AU$252 + AU$504 + AU$504. Business: AU$330 + AU$660 + AU$660)."
+          }
+        },
+        {
+          "p": "The domain name is not in those sums. Wix's pricing page says most yearly plans include a voucher for a new domain, the first time you buy a plan. It covers the first year and cannot be used for a renewal. I could not confirm the renewal price in Australian dollars."
+        },
+        {
+          "p": "With me you pay once, $500 AUD in general. If you only need a site for a year, Wix Light costs less. At two years Light has cost AU$504, and every year after that adds AU$252."
+        }
+      ]
+    },
+    {
+      "id": "free-plan",
+      "h2": "What the free Wix plan leaves out",
+      "body": [
+        {
+          "p": "The Free plan is a fair way to try the editor. A trading business will miss having its own address and a page without Wix ads."
+        },
+        {
+          "ul": [
+            "<strong>The address.</strong> You cannot connect a domain. The site sits at an address like siteprefix.wixsite.com/siteaddress.",
+            "<strong>The ads.</strong> A free site has <a href=\"https://support.wix.com/en/article/removing-the-wix-banner-ad-and-favicon\">a Wix banner ad at the top</a> and the Wix icon in the browser tab. Removing them takes a paid plan."
+          ]
+        },
+        {
+          "source": {
+            "name": "Wix Help Center: Building a Website for Free",
+            "url": "https://support.wix.com/en/article/building-a-website-for-free",
+            "checked": "2026-12-23"
+          }
+        }
+      ]
+    },
+    {
+      "id": "custom-cost",
+      "h2": "What a custom site costs and who looks after it",
+      "body": [
+        {
+          "p": "A custom small business website from me is $500 AUD in general, with no monthly or yearly fees. I build it before you pay and send you the link. Love it and you pay once. Otherwise you owe nothing. My <a href=\"/website-cost-australia\">guide to website costs in Australia</a> covers what can change the scope."
+        },
+        {
+          "p": "Other designers set their own prices. <a href=\"https://www.airtasker.com/au/costs/web-design/website-design-cost/\">Airtasker's cost guide</a> puts small business website design at $2,500 to $5,000. That is its own figure, last updated on 15 December 2023."
+        },
+        {
+          "p": "Business Queensland lists the downsides of hiring a developer. It can be expensive, edits after launch are often charged, you have less control over changes, and you pay for ongoing maintenance."
+        },
+        {
+          "source": {
+            "name": "Business Queensland: Build and manage your website",
+            "url": "https://www.business.qld.gov.au/running-business/marketing-sales/marketing/websites-social-media/building-managing-website",
+            "checked": "2026-12-23"
+          }
+        },
+        {
+          "p": "The point about control is fair. A Wix owner can fix a typo at 10 pm, while you wait for me. You message me the change you want. What is included after launch is agreed on the call. You do not have to arrange hosting or the secure connection. My <a href=\"/website-design\">website design page</a> has the full list of what you get."
+        },
+        {
+          "h3": "Two examples from my work"
+        },
+        {
+          "p": "Noosa Food & Coffee Co sells coffee and honey from its site, with a cart and card payment. Cafes ask for prices on a separate wholesale page. On Wix, a shop like that needs Core or higher, because Light cannot take payments. If you sell products, start with my page on <a href=\"/online-shop-websites\">online shop websites</a>."
+        },
+        {
+          "p": "Char's Beauty Room in Altona Meadows is one of the <a href=\"/beauty-salon-websites\">beauty salon websites</a> I have built. It has seven service pages. The \"Book now\" buttons open a Square booking page, so the site explains the treatments and Square takes the appointments."
+        }
+      ]
+    },
+    {
+      "id": "moving-away",
+      "h2": "What happens if you want to move the site later",
+      "body": [
+        {
+          "p": "You cannot move a Wix site to another host, because it relies on Wix's own technology. Wix's help article on exporting says that for the site to work properly, \"it needs to be hosted and operated on Wix's servers\". The content you build belongs to you, it says."
+        },
+        {
+          "source": {
+            "name": "Wix Help Center: Exporting or Embedding Your Wix Site Elsewhere",
+            "url": "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere",
+            "checked": "2026-12-23"
+          }
+        },
+        {
+          "p": "The way I read it, your words and photos can go with you, but the site has to be built again somewhere else. If you cancel the plan and do nothing, the site is not deleted. <a href=\"https://support.wix.com/en/article/canceling-a-wix-premium-or-studio-plan\">Wix's cancellation article</a> says it goes back to the free Wix address when the paid period ends, and Wix ads appear on it."
+        },
+        {
+          "p": "A site I build belongs to you, along with the domain and the code. You can hand that code to another developer, though you will need someone who can work with it."
+        },
+        {
+          "note": "Check ownership with any designer, me included. The <a href=\"https://www.smallbusiness.wa.gov.au/digital/business-websites\">WA Government's small business agency</a> says to watch for contracts that leave the supplier owning the website or domain. It says switching could become difficult and costly. Here are more <a href=\"/guides/questions-to-ask-a-web-designer\">questions to ask a web designer</a>."
+        }
+      ]
+    },
+    {
+      "id": "side-by-side",
+      "h2": "Wix and a custom site side by side",
+      "body": [
+        {
+          "table": {
+            "caption": "Wix compared with a custom website from Next Digital Level",
+            "head": [
+              "What to compare",
+              "Wix",
+              "Custom site from me"
+            ],
+            "rows": [
+              [
+                "What you pay",
+                "AU$21 to AU$199 a month at standard prices, or AU$0 with Wix ads",
+                "$500 AUD in general"
+              ],
+              [
+                "How often",
+                "Every year, in full, on the yearly plans shown",
+                "Once, after you have seen the site"
+              ],
+              [
+                "Who builds it",
+                "You, with its editor and templates",
+                "I do, from your photos, services and colours"
+              ],
+              [
+                "Who changes it",
+                "You, whenever you like",
+                "I do, when you message me"
+              ],
+              [
+                "What you own",
+                "Your content. You can keep the domain with another provider",
+                "The site, its code and the domain"
+              ],
+              [
+                "Moving away",
+                "Rebuild the site on another platform",
+                "Take the code to another developer"
+              ]
+            ],
+            "note": "Wix column: its pricing page and help articles, read on 23 December 2026. Other column: my own terms. Another designer's will differ."
+          }
+        }
+      ]
+    }
+  ],
+  "faq_heading": "Other questions about Wix and custom sites",
+  "faqs": [
+    {
+      "q": "Can I take card payments on a Wix site in Australia?",
+      "a": "Yes, on Core, Business or Business Elite. <a href=\"https://support.wix.com/en/article/available-payment-providers-in-your-country\">Wix's list of payment providers</a> for Australia includes PayPal, Stripe, Square and Afterpay. Check the provider's own fees, which are separate from your Wix plan."
+    },
+    {
+      "q": "Can I start on Wix and get a custom site later?",
+      "a": "Yes, but the new site has to be built from scratch. Keep your own copies of the text and photos. <a href=\"https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere\">Wix's exporting article</a> says you can buy and manage your domain with another provider. That keeps the address separate from the site."
+    },
+    {
+      "q": "Does cancelling Wix cancel my domain too?",
+      "a": "No. Wix's cancellation article says domains, business email and apps are separate subscriptions, and you have to cancel each one yourself."
+    },
+    {
+      "q": "Is a custom website better for Google than Wix?",
+      "a": "I will not say it is, because nothing I checked for this guide compares the two. On both, someone has to write clear titles and a proper page for each service."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Wix: pricing page, Australia",
+      "url": "https://www.wix.com/plans?country=AU",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Wix Help Center: Wix Premium Plan Pricing",
+      "url": "https://support.wix.com/en/article/wix-premium-plan-pricing",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Wix Help Center: Building a Website for Free",
+      "url": "https://support.wix.com/en/article/building-a-website-for-free",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Wix Help Center: Removing the Wix Banner Ad and Favicon",
+      "url": "https://support.wix.com/en/article/removing-the-wix-banner-ad-and-favicon",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Wix Help Center: Exporting or Embedding Your Wix Site Elsewhere",
+      "url": "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Wix Help Center: Canceling a Wix Premium or Studio Plan",
+      "url": "https://support.wix.com/en/article/canceling-a-wix-premium-or-studio-plan",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Wix Help Center: Available Payment Providers in Your Country",
+      "url": "https://support.wix.com/en/article/available-payment-providers-in-your-country",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Airtasker: How Much Does Website Design Cost?",
+      "url": "https://www.airtasker.com/au/costs/web-design/website-design-cost/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Business Queensland: Build and manage your website",
+      "url": "https://www.business.qld.gov.au/running-business/marketing-sales/marketing/websites-social-media/building-managing-website",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Small Business Development Corporation (WA Government): Business websites",
+      "url": "https://www.smallbusiness.wa.gov.au/digital/business-websites",
+      "checked": "2026-12-23"
+    }
+  ],
+  "cta": {
+    "title": "Compare your own site with Wix.<br><em>You pay nothing to look.</em>",
+    "lead": "Tell me what your business does. I build the site and send you the link before you pay, so you can weigh it against your Wix total."
+  }
+}

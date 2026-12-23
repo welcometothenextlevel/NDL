@@ -1,0 +1,74 @@
+{
+  "type": "industry",
+  "path": "/massage-therapist-websites",
+  "title": "Massage therapist websites, built before you pay",
+  "description": "Websites for remedial massage therapists: your treatments, your room and how to book. My Massage Guy in Albury is the example.",
+  "eyebrow": "/ Massage therapist websites",
+  "crumb": "Massage therapist websites",
+  "h1": "Massage therapist websites.<br><em>Who you are, what you treat, how to book.</em>",
+  "lead": "I build massage therapist websites for people who work alone, in a clinic room or with a table in the car. I build yours before you pay, and you owe nothing if you do not love it.",
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ Before the first visit",
+      "h2": "What a new client checks before booking a massage",
+      "body": [
+        {"p": "A new client will be alone in a room with you, so they want to see who you are. I put your name, your photo and your qualification near the top of the site."},
+        {"p": "They also have to pick a treatment. Someone with a stiff neck from desk work may not know remedial massage from relaxation massage. Explain it on a remedial massage website the way you would explain it at the table."},
+        {"p": "Then come the session length, the price, the address and where to park. If you travel, list the towns you go to and say how much floor space the table takes."}
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ On the pages",
+      "h2": "Your treatments, your room and your phone number",
+      "cards": [
+        {"h": "A page for each treatment", "p": "Remedial, relaxation, taping, dry needling. Each gets a page that says what it is, who it suits and how long a session runs. If you need to know about a pregnancy or blood thinners before someone books, the page asks."},
+        {"h": "Your face and your treatment room", "p": "A portrait, a few lines about you and photos of the room. Tapping the address opens Google Maps."},
+        {"h": "Call, text or fill in a form", "p": "WhatsApp works too. If you already use an online booking page, the button can open that instead."}
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ My Massage Guy",
+      "h2": "Troy's site: one therapist, a clinic and mobile visits",
+      "items": [
+        {
+          "slug": "my-massage-guy",
+          "body": [
+            {"p": "Troy works on his own, from a clinic at Glenroy, a few minutes from central Albury. The home page has his portrait, three photos of the room and his massage prices. Remedial massage, relaxation massage, sports taping and dry needling each have a page, and each page answers four questions."},
+            {"p": "The form asks which service you want, and whether you will come to the clinic or want Troy to come to you. It then opens your email app with the details filled in, ready to send. You can also call, text or use WhatsApp. For a mobile visit he needs a quiet space of about two metres by three, and the site says so."},
+            {"p": "Service pages for Albury were added after launch, and so was dry needling. The practice is on Bing Places as well, and the pages have been submitted to Bing."}
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ Step by step",
+      "h2": "How your massage website gets built",
+      "steps": [
+        {"h": "Send me your treatment list", "p": "Include session lengths and prices. WhatsApp is fine, or tell me on a call. I also need your qualification, worded as it is on the certificate. Add a photo of you and a few of the room."},
+        {"h": "I write the pages", "p": "The treatment pages come from what you told me, and the design uses your colours. I send you a preview link. You have not paid anything at this point."},
+        {"h": "You check how I describe your work", "p": "Open the preview on your phone. Does the remedial page sound like you? Are the hours and towns right? Tell me what is off and I change it until you love it."},
+        {"h": "One payment, then it goes online", "p": "I publish the site on your domain and connect it to your Google Business Profile. Both the site and the domain belong to you."}
+      ],
+      "after": [
+        {"p": "A custom small business website is $500 AUD in general. You pay it once, and there are no monthly fees. If you do not love the site, you owe nothing. It usually takes less than 48 hours from the first chat to a live site. Extra pages or a booking feature can change the scope."}
+      ]
+    }
+  ],
+  "faq_heading": "Booking, mobile work and adding treatments",
+  "faqs": [
+    {"q": "Do I need online booking on my website?", "a": "No. Troy's site has no booking system. People call, text, message or fill in the form. If you want online booking, say so in your first message. It can change the scope."},
+    {"q": "I only do mobile massage. Can I still have a website?", "a": "Yes. The site can list the towns you visit, what you bring and the space you need. For your Google Business Profile, read <a href=\"/guides/get-your-business-on-google-maps\">how to get your business on Google Maps</a>."},
+    {"q": "Can I add a new treatment later?", "a": "Yes. Dry needling went onto Troy's site after launch. On the call, ask me which changes after launch are included."},
+    {"q": "Can I make my own massage website on Wix?", "a": "Yes, if you have the time to build it and look after it. I compare the costs in my guide to <a href=\"/guides/wix-vs-custom-website\">Wix and custom websites</a>."},
+    {"q": "I offer facials or waxing as well. Is this the right page?", "a": "Partly. The steps and the way you pay are the same. For examples with waxing and skin treatments, see <a href=\"/beauty-salon-websites\">beauty salon websites</a>."},
+    {"q": "Do you only work with therapists in Albury?", "a": "No. I work remotely, so you can be anywhere in Australia. If you are on the border, I have a page about <a href=\"/web-design-albury\">web design in Albury and Wodonga</a>."}
+  ],
+  "cta": {
+    "title": "Tell me what you treat.<br><em>I will build the site.</em>",
+    "lead": "You can message me between two clients. Send your name, your treatments and where you see people."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "type": "industry",
+  "path": "/wedding-event-websites",
+  "title": "Wedding and event websites, seen before you pay",
+  "description": "Websites for wedding planners, celebrants and party hire shops. See what I built for Ortensia and for a party shop in Truganina. $500 AUD in general.",
+  "eyebrow": "/ Wedding and event websites",
+  "crumb": "Wedding and event websites",
+  "h1": "Wedding and event websites.<br><em>For celebrants, planners and party hire.</em>",
+  "lead": "I build wedding and event websites that show your past events, say what you offer and let people ask about their date. The site is finished before any money changes hands, and you only pay if you love it.",
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ Before they enquire",
+      "h2": "What couples and party hosts look for",
+      "body": [
+        {"p": "A couple choosing a planner wants to see weddings you have done. A parent hiring for a birthday wants to see the item, how big it is and what it costs. Both already have a date in mind."},
+        {"p": "Put the photos near the top, with what can be booked or hired close by. Then say where you travel or deliver, and how to ask about a day."},
+        {"p": "If most of your work is bridal hair and makeup, my page on <a href=\"/beauty-salon-websites\">websites for beauty salons</a> is closer to what you do."}
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ What I build",
+      "h2": "What goes into an event website",
+      "cards": [
+        {"h": "Photos sorted by event", "p": "Weddings, birthdays and baby showers each get their own group, so a bride is not scrolling past balloon arches for a first birthday."},
+        {"h": "Packages or hire items", "p": "A planner gets packages with what each one covers. A hire shop gets a photo and the measurements of each item. Prices go next to them if you want them shown."},
+        {"h": "An enquiry that asks for the date", "p": "It also asks for the venue suburb and the type of event, so you can check your calendar before you reply. A call button sits next to it."}
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ Two examples",
+      "h2": "A marriage celebrant and a party shop",
+      "items": [
+        {
+          "slug": "ortensia-wedding",
+          "body": [
+            {"p": "Ortensia marries people. She is a civil celebrant, not a planner, so her site explains ceremonies instead of packages. It is a single page. One card covers wedding ceremonies and another covers elopements and micro-weddings. The third is for commitment ceremonies, which come \"without the paperwork\"."},
+            {"p": "A four-step timeline runs from the first phone or video chat to the script, the rehearsal and the wedding day. The page says she is registered and works with couples across Australia. Her phone number is in three places, and tapping any of them starts a call."}
+          ]
+        },
+        {
+          "slug": "all-in-1-party-world",
+          "body": [
+            {"p": "This Truganina shop has its own online store. What I designed is a sample home page that links into it. Visitors can start from seven categories, including the Hire Shop, or from an occasion such as a baby shower or a wedding."},
+            {"p": "Twelve products show their prices, with filters for decorations, balloons and gifts. The buying happens on the store, so each product links there. The gift hamper button starts an email and fills in the subject. For people who would rather visit, there is a map and the opening hours."}
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ From photos to live site",
+      "h2": "What I need from you, and when you pay",
+      "steps": [
+        {"h": "Pick your best events", "p": "WhatsApp me the photos, your packages or hire list, and the suburbs you travel to. Say which event you want people to see first."},
+        {"h": "I lay out the site", "p": "I sort the photos, write up what you offer and use your colours. Then you get a link to the preview, at no charge."},
+        {"h": "Look at it as the bride or the parent", "p": "Use your phone. Is the right photo first? Are the packages and hire prices correct? Does the enquiry ask what you need to know? Send me your changes and I make them."},
+        {"h": "Pay once, then it is published", "p": "This step only happens if you love the site. I put it on your own domain and link it to your Google Business Profile."}
+      ],
+      "after": [
+        {"p": "A custom small business website is $500 AUD in general. You pay once and there is nothing monthly. If the preview is not for you, you owe nothing. A long hire catalogue or online bookings can change the scope. Mention them on the first call."},
+        {"p": "If you are comparing designers, I wrote a list of <a href=\"/guides/questions-to-ask-a-web-designer\">questions to ask a web designer</a>. Use it on me too."}
+      ]
+    }
+  ],
+  "faq_heading": "Questions from event businesses",
+  "faqs": [
+    {"q": "How much does a website for a wedding planner cost?", "a": "$500 AUD in general, as one payment. More pages, more writing or a hire catalogue can change the scope."},
+    {"q": "Can customers book a date on the website?", "a": "They can ask for a date in the enquiry, and you confirm it yourself. Online booking is an extra feature, so tell me before I build."},
+    {"q": "Can I use photos taken by a wedding photographer?", "a": "Yes, if the photographer agrees. Ask them first, and ask how they want to be credited. Then send me the ones they said yes to."},
+    {"q": "I already have an online store. Do I need to replace it?", "a": "No. The party shop's sample page above sends people to the store it already has. If you are still choosing how to build yours, I compared <a href=\"/guides/wix-vs-custom-website\">Wix and a custom website</a>."},
+    {"q": "Can I add new events and hire items later?", "a": "Yes. Message me the new photos, or the item and its price. Ask me on the call which changes are included."},
+    {"q": "Do you work with event businesses outside Melbourne?", "a": "Yes. I work remotely across Australia, so a call or WhatsApp is enough. For Melbourne's west, I have a page on <a href=\"/web-design-tarneit\">web design in Tarneit and Truganina</a>."}
+  ],
+  "cta": {
+    "title": "Send me your favourite event.<br><em>It can open your website.</em>",
+    "lead": "Add your packages or hire list and tell me where you travel. I can start your preview from that."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "type": "industry",
+  "path": "/landscaping-lawn-care-websites",
+  "title": "Landscaping websites and lawn care websites in Australia",
+  "description": "Landscaping and lawn care websites with your yard photos, services and suburbs. $500 AUD in general. See Greenedge in Tarneit and Epping.",
+  "eyebrow": "/ Landscaping and lawn care",
+  "crumb": "Landscaping and lawn care websites",
+  "h1": "Landscaping websites<br><em>and lawn care websites.</em>",
+  "lead": "I build websites for landscapers, lawn mowing rounds and gardeners. Yours shows the yards you have finished, the jobs you take and the suburbs you drive to. You see it before you pay.",
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ What it needs",
+      "h2": "Show the yard, name the job, say where you work",
+      "body": [
+        {"p": "Someone choosing synthetic grass wants to see it laid in a backyard. For a mow, the first questions are whether you go to that suburb, and on which days."},
+        {"p": "If your site only says \"landscaping\", a person with an overgrown hedge cannot tell that you do hedges. Write hedge trimming. Write turf laying and green waste too, if you do them."}
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ What I build",
+      "h2": "One page or many, depending on your work",
+      "cards": [
+        {"h": "One page for regular lawn work", "p": "Mowing, hedges and green waste fit on one page. Add your area, your hours and a call button."},
+        {"h": "Separate pages for bigger jobs", "p": "A driveway customer and a retaining wall customer ask different things. Give each job its own page, with photos, the build steps and answers."},
+        {"h": "Suburb pages with local detail", "p": "Greenedge's suburb pages talk about clay, wind and slope. Add one when you have something to say about the ground there."}
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ Two examples to open",
+      "h2": "A 19-page site and a one-page site",
+      "intro": "Greenedge builds fences, driveways and gardens in Melbourne. Just Quality Lawn Care mows and gardens from Delahey, in the city's west.",
+      "items": [
+        {
+          "slug": "greenedge-fencing",
+          "body": [
+            {"p": "Synthetic grass, concrete driveways, retaining walls and landscaping have a page each. So do the three kinds of fence. Another six pages are for suburbs: Tarneit, Epping, Point Cook, Werribee, Truganina and Craigieburn. In the gallery, you can pick a type of work and tap a photo to enlarge it. The quote form opens WhatsApp with the visitor's details filled in."},
+            {"p": "The site also has a guide to dividing fences in Victoria, for anyone sharing a boundary with a neighbour. A second guide helps people choose between Colorbond and timber."}
+          ]
+        },
+        {
+          "slug": "just-quality-lawn-care",
+          "body": [
+            {"p": "All seven services are on one page, each with a photo: landscaping, lawn mowing, turf laying, tree cutting, garden maintenance, rubbish removal and hedges. Mowing is offered as regular or one-off. The hours are Monday to Saturday, 7am to 5pm."},
+            {"p": "The hedge card names schools, hotels, apartment complexes and strata-managed sites. On a phone, a call bar stays at the bottom of the screen."}
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ Building yours",
+      "h2": "How your yard photos become a website",
+      "steps": [
+        {"h": "Pick your photos", "p": "Go through your phone for finished yards. Send them on WhatsApp with the jobs you do and the suburbs you cover."},
+        {"h": "I put each photo with its job", "p": "The turf photo goes with turf laying, the hedge with hedges. I write the pages, use your colours and send you a link to the free preview."},
+        {"h": "You correct what I got wrong", "p": "I might take synthetic grass for turf in a photo. You will spot it. Tell me what to fix, and I adjust it until you love it."},
+        {"h": "Your site goes live", "p": "I publish it on your own domain and link it to your Google Business Profile. That is usually less than 48 hours after the first chat."}
+      ],
+      "after": [
+        {"p": "A custom small business website is $500 AUD in general. You pay once, after you have seen it, and only if you love it. If you do not, you owe nothing. There are no monthly fees. A 19-page site is a bigger job than a single page, and the number of pages can change the scope. Tell me early if you want one for each service or suburb."},
+        {"p": "Pools, boats and other trades are under <a href=\"/tradie-websites\">websites for tradies</a>. If you work in Melbourne, I have pages on <a href=\"/web-design-tarneit\">web design in Tarneit and Truganina</a> and <a href=\"/web-design-melbourne\">web design across Melbourne</a>."}
+      ]
+    }
+  ],
+  "faq_heading": "Mowing prices, phone photos and suburb pages",
+  "faqs": [
+    {"q": "I get my lawn work by word of mouth. Do I need a website?", "a": "Not always. If your mowing round is full and you like the jobs you get, it can wait. I go through when it is worth it in <a href=\"/guides/do-tradies-need-a-website\">do tradies need a website</a>."},
+    {"q": "Are phone photos good enough?", "a": "Usually, yes. Stand back far enough to get the whole yard in, and move the mower and the green waste first."},
+    {"q": "Should I put my mowing prices on the site?", "a": "Only if you want to. Greenedge and Just Quality Lawn Care both leave prices off and ask people to get a quote. If you charge a set price for a mow, I can put it on."},
+    {"q": "Can one site cover landscaping and lawn mowing?", "a": "Yes. Just Quality Lawn Care has both on one page, next to turf, trees and hedges."},
+    {"q": "Can I add new yard photos after the site is live?", "a": "Yes. Send me the photo on WhatsApp or by email and say which job it shows. What is included gets settled on the call."},
+    {"q": "Will a suburb page bring me up first on Google?", "a": "I cannot promise that, for any suburb. What the page does is tell someone in Point Cook that you work there and what the job involves. I set up its title, description and structure."}
+  ],
+  "cta": {
+    "title": "Pick your best yard.<br><em>Send me the photo.</em>",
+    "lead": "Tell me what you did there, what else you do and which suburbs you cover. I will make a site for you to look at."
+  }
+}

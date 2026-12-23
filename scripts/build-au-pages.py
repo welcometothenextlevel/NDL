@@ -788,7 +788,7 @@ RELATED = {
     "/online-shop-websites": ["/cafe-hospitality-websites", "/web-design-noosa", "/guides/google-shopping-free-listings-australia", "/guides/wix-vs-custom-website", "/website-cost-australia"],
     "/migration-agent-websites": ["/ndis-provider-websites", "/website-design", "/guides/questions-to-ask-a-web-designer", "/guides/register-com-au-domain", "/website-cost-australia"],
     "/wedding-event-websites": ["/web-design-tarneit", "/beauty-salon-websites", "/cafe-hospitality-websites", "/guides/questions-to-ask-a-web-designer", "/guides/wix-vs-custom-website"],
-    "/web-design-melbourne": ["/web-design-werribee", "/web-design-tarneit", "/web-design-altona", "/beauty-salon-websites", "/ndis-provider-websites", "/landscaping-lawn-care-websites", "/guides/get-your-business-on-google-maps"],
+    "/web-design-melbourne": ["/guides/ndis-provider-website-checklist", "/web-design-werribee", "/web-design-tarneit", "/web-design-altona", "/beauty-salon-websites", "/ndis-provider-websites", "/landscaping-lawn-care-websites", "/guides/get-your-business-on-google-maps"],
     "/web-design-sydney": ["/web-design-western-sydney", "/web-design-macarthur", "/cleaning-business-websites", "/ndis-provider-websites", "/pool-service-websites", "/guides/how-long-to-appear-on-google"],
     "/web-design-gold-coast": ["/web-design-noosa", "/tradie-websites", "/cafe-hospitality-websites", "/guides/do-tradies-need-a-website", "/guides/get-your-business-on-google-maps"],
     "/web-design-werribee": ["/web-design-tarneit", "/web-design-altona", "/web-design-melbourne", "/beauty-salon-websites", "/guides/get-your-business-on-google-maps", "/guides/how-long-to-appear-on-google"],

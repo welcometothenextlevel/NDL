@@ -179,7 +179,8 @@ def main_text(page_html):
 
 
 def word_count(page_html):
-    return len(main_text(page_html).split())
+    """Words of the page itself; the related-page buttons are navigation and do not count."""
+    return len(main_text(re.sub(r'<nav class="related".*?</nav>', " ", page_html, flags=re.S)).split())
 
 
 def render(spec):

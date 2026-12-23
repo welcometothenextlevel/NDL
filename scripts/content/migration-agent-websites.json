@@ -1,0 +1,75 @@
+{
+  "type": "industry",
+  "path": "/migration-agent-websites",
+  "title": "Migration agent websites you see before you pay",
+  "description": "Websites for migration agents, $500 AUD in general. See the four-page draft I built for The Visa Centre, with seven visa services and two enquiry forms.",
+  "eyebrow": "/ Migration agent websites",
+  "crumb": "Migration agent websites",
+  "h1": "Migration agent websites.<br><em>With the agent's name on them.</em>",
+  "lead": "I build migration agent websites that say who gives the advice, which visas you handle and how a first consultation works. You read the finished preview before you pay.",
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ Before the first call",
+      "h2": "What a migration agency website has to answer",
+      "body": [
+        {"p": "Someone about to tell you about their partner, their job or a visa refusal will want to know who is listening. Put the agent's name, photo and background where they are easy to find."},
+        {"p": "A student and an employer sponsoring a worker should each find their own heading. Some people will not know which visa is theirs, so the enquiry form needs an option for them too."},
+        {"p": "Say if the first consultation is by phone, by video or in your office. Say what happens after it. If you charge for it, put the fee where people see it before they book."}
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ Pages and forms",
+      "h2": "What I would put on a migration agent's site",
+      "cards": [
+        {"h": "A page about the agent", "p": "Your name, the languages you speak, how you work and your registration details, worded as you send them."},
+        {"h": "Services sorted by visa type", "p": "Partner, student, skilled, employer sponsored: each one you handle gets its own heading and a plain description. Visas you do not handle stay off the site."},
+        {"h": "The same consultation button on every page", "p": "It leads to a short form or to your phone number. On a mobile, one tap starts the call."}
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ The Visa Centre",
+      "h2": "A migration consultancy site, still in draft",
+      "intro": "You can open it and read all four pages, but the business details are not final.",
+      "items": [
+        {
+          "slug": "the-visa-centre",
+          "body": [
+            {"p": "The draft has a home page, a services page, an about page and a contact page. Seven services are numbered, from skilled visas to refusals, reviews and appeals. Each has a paragraph and a line listing what it covers. Four of them also have a card on the home page that jumps to the full text."},
+            {"p": "Every \"Book a Consultation\" button leads to the enquiry form on the contact page. It asks for nationality, current visa and which service the person wants. \"Not sure yet\" is one of the choices. Sending the form opens the visitor's email app with the enquiry written out."},
+            {"p": "The consultant's name, registration number, consultation fee and testimonials are still marked as placeholders. The services list and the contact details have to be confirmed too."}
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ How it goes",
+      "h2": "From your visa list to a live site",
+      "steps": [
+        {"h": "Send me your visa list", "p": "WhatsApp or a phone call is fine. Tell me which visas you handle and how your first consultation works, fee included. I also need your registration details, your logo and a photo of you if you have one."},
+        {"h": "I write and design the pages", "p": "Each visa type gets its heading and description, in your colours. Then I send you a link to the preview."},
+        {"h": "Check every visa description", "p": "Read them the way you would read a client's application. Go through the registration number digit by digit. Tell me what is wrong and I correct it."},
+        {"h": "The site goes live", "p": "Once you approve it, I publish it on your domain and link it to your Google Business Profile. The whole job usually takes less than 48 hours from the first chat."}
+      ],
+      "after": [
+        {"p": "A custom small business website is $500 AUD in general. You see the site built before you pay. Then it is one payment, and no monthly fees. You only pay if you love it. If you don't, you owe nothing. A separate page for every visa can change the scope. The <a href=\"/website-cost-australia\">website cost guide</a> covers what else can."}
+      ]
+    }
+  ],
+  "faq_heading": "Questions from migration agents",
+  "faqs": [
+    {"q": "Will you check my site against the rules for migration agents?", "a": "No, that part stays with you. Tell me what has to appear and how it must be worded, and I put it on the site. You check it on the preview before anything goes live."},
+    {"q": "Can clients book a consultation on the website?", "a": "They can ask for one. On The Visa Centre's draft, the button opens an enquiry form. If you want people to pick a time online, tell me at the start, because that can change the scope."},
+    {"q": "Should each visa have its own page?", "a": "Not always. The Visa Centre's draft keeps seven services on one page. Separate pages give you more room to explain each visa, but there is more to write."},
+    {"q": "Can I change a fee or a visa description later?", "a": "Yes. Send me the new fee or wording by WhatsApp or email. Ask me on the first call which changes are included."},
+    {"q": "Which domain should a migration agency use?", "a": "The one you already have, if you have one. Otherwise I help you pick a domain and it is registered in your name. I explain the steps in <a href=\"/guides/register-com-au-domain\">how to register a .com.au domain</a>."},
+    {"q": "Do you have other sites I can look at?", "a": "Yes. I have built sites for two NDIS providers, and both are on my page about <a href=\"/ndis-provider-websites\">NDIS provider websites</a>. If you are comparing designers, here is <a href=\"/guides/questions-to-ask-a-web-designer\">what to ask a web designer</a> before you choose."}
+  ],
+  "cta": {
+    "title": "Which visas do you handle?<br><em>See them set out on a site.</em>",
+    "lead": "Send me the list with your agency name. I build the preview, and you check every line before you decide."
+  }
+}

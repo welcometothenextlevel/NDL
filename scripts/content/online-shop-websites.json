@@ -1,0 +1,165 @@
+{
+  "type": "industry",
+  "path": "/online-shop-websites",
+  "title": "Online shop websites for small Australian businesses",
+  "description": "I build online shop websites with product pages, a cart and card payment. You see yours before you pay. One client sells coffee and honey from Noosa.",
+  "eyebrow": "/ Online shop websites",
+  "crumb": "Online shop websites",
+  "h1": "Online shop websites.<br><em>Product pages, a cart and a checkout.</em>",
+  "lead": "I build online shop websites for small Australian businesses. Your customer picks a size, adds it to the cart and pays by card. I show you the finished shop before you pay me.",
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ Before they buy",
+      "h2": "Put the size, the price and the postage on the page",
+      "body": [
+        {
+          "p": "Nobody can pick up the jar or try on the necklace. So write down the weight or the size, what it is made of and the price."
+        },
+        {
+          "p": "Put the postage cost beside the product too, so it is no surprise at the checkout."
+        },
+        {
+          "p": "Returns need a page of their own. Say what happens if a parcel arrives broken, or if somebody changes their mind."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ What I build",
+      "h2": "The parts of a small online shop",
+      "cards": [
+        {
+          "h": "Product pages",
+          "p": "Each product gets its own address, with a photo, a price and a description. The Noosa shop below has one for each bag size of its Sunrise Blend."
+        },
+        {
+          "h": "Cart and card payment",
+          "p": "Customers see the subtotal, the postage and the total before they go to the checkout. Then they pay by card."
+        },
+        {
+          "h": "Shipping and returns",
+          "p": "Your postage price, how soon you send orders and how to return something. The Noosa shop says it posts within 2 business days."
+        }
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ Client examples",
+      "h2": "One shop with a cart, one page without",
+      "intro": "Noosa Food & Coffee Co takes payment on its own site. Christus Jewelry shows the pieces and links out to another shop.",
+      "items": [
+        {
+          "slug": "noosa-food-and-coffee",
+          "body": [
+            {
+              "p": "Four coffees, raw honey and honeycomb: six products, in nine size options. Each coffee has a tasting note and a short video on its product page. A counter in the cart shows how far the order is from free postage. Payment goes through Stripe."
+            },
+            {
+              "p": "Unopened items can be returned within 14 days of delivery. Cafes have a wholesale page with a form to ask for prices. The coffee products were approved and shown in Google Shopping free listings in December 2026."
+            }
+          ]
+        },
+        {
+          "slug": "christus-jewelry",
+          "body": [
+            {
+              "p": "Celestial Ringdom's Christus Collection has one page here, with nine necklaces, medallions and tie bars. They are inspired by Bertel Thorvaldsen's 1838 sculpture of Christ. The page explains the statue, then shows the jewellery."
+            },
+            {
+              "p": "Tapping a piece opens Celestial Ringdom's own website. There is no cart here, and no prices are shown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "eyebrow": "/ Google Shopping",
+      "h2": "What Google Shopping asks of your shop",
+      "body": [
+        {
+          "p": "Google Merchant Center is the tool for listing products on Google. Its help pages say it is free of charge."
+        },
+        {
+          "source": {
+            "name": "Google Merchant Center Help: Get started with Merchant Center",
+            "url": "https://support.google.com/merchants/answer/12159157?hl=en-AU",
+            "checked": "2026-12-23"
+          }
+        },
+        {
+          "p": "The same help pages set requirements for your website. Prices must be fixed and on display. The checkout must be secure and take a common payment method, such as credit card. Your return and refund policies must be stated, and people must be able to buy without being sent to another site."
+        },
+        {
+          "source": {
+            "name": "Google Merchant Center Help: Online shop URL domain requirements",
+            "url": "https://support.google.com/merchants/answer/12160471?hl=en-AU",
+            "checked": "2026-12-23"
+          }
+        },
+        {
+          "p": "I can't promise that Google will show your products. To try it, follow my guide to <a href=\"/guides/google-shopping-free-listings-australia\">free Google Shopping listings in Australia</a>."
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ How it works",
+      "h2": "Setting up your shop, step by step",
+      "steps": [
+        {
+          "h": "List what you sell",
+          "p": "I need a photo, the sizes and the price of each product. Add your postage cost, where you send to and your returns rules."
+        },
+        {
+          "h": "I set up the pages and the cart",
+          "p": "Your products go in, along with the shipping page, all in your colours. You get the preview link, with nothing to pay yet."
+        },
+        {
+          "h": "Go shopping on the preview",
+          "p": "Use your phone and put something in the cart. Is every price right? Every weight? The postage? I correct whatever you find, until you love it."
+        },
+        {
+          "h": "The shop opens",
+          "p": "I publish it on your own domain and link your Google Business Profile. You only pay if you love it. If you do not, you owe nothing."
+        }
+      ],
+      "after": [
+        {
+          "p": "A custom small business website is $500 AUD in general. One payment, no monthly fees. A big catalogue can change the scope. Tell me early how many products you have."
+        },
+        {
+          "p": "I work remotely, on <a href=\"/web-design-noosa\">websites in Noosa and on the Sunshine Coast</a> and anywhere else in Australia."
+        }
+      ]
+    }
+  ],
+  "faq_heading": "Questions from people who sell products",
+  "faqs": [
+    {
+      "q": "Can I sell some products online and take enquiries for the rest?",
+      "a": "Yes. The Noosa shop sells 500g and 1kg honey through the cart. The 3kg and 30kg sizes are by enquiry only."
+    },
+    {
+      "q": "I already sell on another website. Do I need a second cart?",
+      "a": "No. I can build a page that shows your range and sends people to the shop you already have. Christus Jewelry is set up that way."
+    },
+    {
+      "q": "Should I use Wix or get you to build my shop?",
+      "a": "It depends on who will change the products. On Wix, that is you. If you would rather message me, have it built. I go through both in <a href=\"/guides/wix-vs-custom-website\">Wix or a custom website</a>."
+    },
+    {
+      "q": "Can I add a product or change a price later?",
+      "a": "Yes. Message me the photo, the size and the price on WhatsApp, or email them. On the call I tell you what is included."
+    },
+    {
+      "q": "I run a cafe. Can the shop sit on the same website?",
+      "a": "Yes. Your menu, your opening hours and your bags of coffee can share one site. See <a href=\"/cafe-hospitality-websites\">cafe and hospitality websites</a>."
+    }
+  ],
+  "cta": {
+    "title": "Start with three products.<br><em>The rest can follow.</em>",
+    "lead": "Send me a photo, a size and a price for each. I can start your shop from those."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "type": "industry",
+  "path": "/pool-service-websites",
+  "title": "Pool service websites, built before you pay",
+  "description": "Websites for pool businesses: heaters, pump repairs, service areas and quote requests. $500 AUD in general. See the one I built for a Cobbitty business.",
+  "eyebrow": "/ Pool service websites",
+  "crumb": "Pool service websites",
+  "h1": "Pool service websites.<br><em>Heaters on one page, repairs on another.</em>",
+  "lead": "I build websites for people who install pool heaters, fix pumps and look after pool equipment. I make yours first and send you the link. You look at it before you decide to pay.",
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ Your customers",
+      "h2": "A new heater and a dead pump are different jobs",
+      "body": [
+        {"p": "Picture two pool owners. One is comparing quotes for a heat pump. The other has a pump that is leaking, or has stopped."},
+        {"p": "The heater buyer will read. They want to know which brands you install, how a heat pump works and what your pipework looks like. The one with the broken pump wants to know that you repair them and drive to their suburb. Then they want your number."},
+        {"p": "I give heating and repairs their own pages, so nobody with a dead pump has to scroll past heater brands. If you do other trade work as well, read about <a href=\"/tradie-websites\">tradie websites</a>."}
+      ]
+    },
+    {
+      "kind": "cards",
+      "eyebrow": "/ What I build",
+      "h2": "Equipment, installs, areas and a quote form",
+      "cards": [
+        {"h": "What each piece of equipment does", "p": "Your customer may not know a chlorinator from a filter. Each one gets a line or two, in words a pool owner would use."},
+        {"h": "Your installs, with captions", "p": "A photo of a heater on its slab says little by itself. The caption names the brand and says what you did."},
+        {"h": "The areas you drive to", "p": "Your base goes first, then the regions you travel to. If you travel further for a heater install than for a repair, the site can say so."},
+        {"h": "A short quote request", "p": "It asks for a name, a phone number, the suburb and the job. When you call back, you already know if it is a new heater or a faulty pump."}
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ Live site",
+      "h2": "The site I built for Kyle in Cobbitty",
+      "items": [
+        {
+          "slug": "immaculate-pool-services",
+          "body": [
+            {"p": "Kyle installs three heat pump brands: Madimack, Pure Blue and Henden. Each one has a page, and there is a guide that compares them. The heaters page shows how a heat pump works, with a five-step diagram of the water flow. Equipment repair is on one page and replacement on another."},
+            {"p": "There are 19 job photos, and you can filter them by brand. If a pump is noisy, a guide goes through repair or replacement. The quote form has a field for the suburb and a list of services. Press the button and WhatsApp opens with the message written, ready to send to Kyle."},
+            {"p": "The site appeared first on Google for its own business name within two days of going live in December 2026. The extra pages for pool heating in nearby areas came after launch."}
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ Build and payment",
+      "h2": "What you send me, and what I do with it",
+      "steps": [
+        {"h": "You send the equipment list", "p": "Type it into WhatsApp or tell me on a call: what you install, what you repair and which brands you use. Say how far you drive, too. Add photos from your phone, like a heater on its slab or some finished pipework."},
+        {"h": "I put the pages together", "p": "I write the text, caption your photos and build the site in your colours. You open the preview from a link. Looking at it costs nothing."},
+        {"h": "You check the technical parts", "p": "You know this equipment better than I do. Check that each caption is right and each brand is spelled properly. Read the list of areas and send a test quote request. I keep fixing things until you love it."},
+        {"h": "You pay once and it goes live", "p": "The site goes on your own domain and is linked to your Google Business Profile. I take care of the hosting."}
+      ],
+      "after": [
+        {"p": "A custom small business website is $500 AUD in general. One payment, no monthly fees. You only pay if you love it. If you do not, you owe nothing. A page for every brand and every region is a bigger job than a short site. Tell me early if you want that, because it can change the scope."}
+      ]
+    }
+  ],
+  "faq_heading": "Questions from pool businesses",
+  "faqs": [
+    {"q": "Do I have to publish my heat pump prices?", "a": "No. Kyle's site has no fixed installed price on it. A guide explains what affects the cost, and the quote is free."},
+    {"q": "I only do servicing and repairs. Is a website still worth it?", "a": "That depends on how customers find you now. If you want one, a small site with your services, suburbs and number may be enough. I wrote a guide to help you decide: <a href=\"/guides/do-tradies-need-a-website\">do tradies need a website</a>."},
+    {"q": "How soon will my pool business show up on Google?", "a": "I cannot give you a date. Typing your business name and typing \"pool heating\" with a suburb are also two different searches. I go through both in <a href=\"/guides/how-long-to-appear-on-google\">how long it takes to appear on Google</a>."},
+    {"q": "Can I add a new heater brand later?", "a": "Yes. Message me the brand name and a few install photos. Ask me on the call which changes are included."},
+    {"q": "How long does the website take?", "a": "Usually less than 48 hours between the first chat and the site being live."},
+    {"q": "Do you only work with pool businesses near Sydney?", "a": "No. I do the whole job remotely. You can reach me by phone, WhatsApp or video call. If you are near Kyle's base in Cobbitty, there is more on <a href=\"/web-design-macarthur\">web design in Camden, Cobbitty and Campbelltown</a>."}
+  ],
+  "cta": {
+    "title": "Start with your equipment list.<br><em>I will write the pages from it.</em>",
+    "lead": "Tell me your business name and if you do heaters, pumps or both. A few photos of your last install will help too."
+  }
+}

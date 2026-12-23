@@ -1,0 +1,292 @@
+{
+  "type": "guide",
+  "path": "/guides/how-long-to-appear-on-google",
+  "title": "How long does a new website take to show on Google?",
+  "description": "Google says a new page can take from a day or two to a few weeks to be indexed. Showing up for your services is a separate wait. How to ask and check.",
+  "crumb": "How long to appear on Google",
+  "h1": "How long does a new website take to appear on Google?",
+  "answer": "A new page typically gets into Google in \"anywhere from a day or two to a few weeks\", <a href=\"https://support.google.com/webmasters/answer/7474347?hl=en\">says Google's help page</a>. Google does not promise it. Coming up for a search like \"pool heating Camden\" is a second wait, and I found no Google figure for that one.",
+  "published": "2026-12-23",
+  "card": "What Google says about the wait, how four real client sites have gone so far, and how to check yours.",
+  "sections": [
+    {
+      "id": "two-meanings",
+      "toc": "Two meanings",
+      "h2": "What appearing on Google means",
+      "body": [
+        {
+          "p": "Google having your page is one thing. Google showing it to people is another. A page is <strong>indexed</strong> when Google has visited it and added it to the pages it can show. It is <strong>shown</strong> when it comes up for a search somebody types."
+        },
+        {
+          "p": "Google has a tool that labels a page \"URL is on Google\". Even then, <a href=\"https://support.google.com/webmasters/answer/9012289?hl=en\">its help page</a> warns, the label \"doesn't actually guarantee that your page will appear in Search results\"."
+        },
+        {
+          "p": "So a pool installer's site can be in Google on Thursday and still not come up for \"pool heating Camden\" on Friday. That does not mean the site is broken."
+        }
+      ]
+    },
+    {
+      "id": "how-long",
+      "toc": "Google's timings",
+      "h2": "How long Google says it takes",
+      "body": [
+        {
+          "p": "A day or two to a few weeks for a new page. Other Google help pages give other figures, because they are talking about other waits."
+        },
+        {
+          "table": {
+            "caption": "What Google says about each wait",
+            "head": [
+              "What you are waiting for",
+              "Google's words",
+              "Where"
+            ],
+            "rows": [
+              [
+                "A new page to be crawled and indexed",
+                "\"anywhere from a day or two to a few weeks, typically\"",
+                "<a href=\"https://support.google.com/webmasters/answer/7474347?hl=en\">Missing pages help</a>"
+              ],
+              [
+                "A page you asked Google to index",
+                "\"Indexing can take up to a week or two\", and also \"typically takes only a day or so, but can take much longer in some cases\"",
+                "<a href=\"https://support.google.com/webmasters/answer/9012289?hl=en\">URL Inspection help</a>"
+              ],
+              [
+                "Rankings for a new business, on the Business Profile help page",
+                "\"Rankings for new businesses can take up to a month to appear in search results.\"",
+                "<a href=\"https://support.google.com/business/answer/145585?hl=en-AU\">Business Profile Help</a>"
+              ],
+              [
+                "A change to your site to have an effect",
+                "\"Some changes might take effect in a few hours, others could take several months.\"",
+                "<a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\">SEO Starter Guide</a>"
+              ],
+              [
+                "Your website's place for \"pool heating Camden\"",
+                "No figure. I found none on the Google pages I read.",
+                "Not stated"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "None of these is a deadline. <a href=\"https://developers.google.com/search/help/crawling-index-faq\">Google's crawling and indexing FAQ</a> says: \"In general, we cannot make predictions or guarantees about when or if your URLs will be crawled or indexed.\""
+        }
+      ]
+    },
+    {
+      "id": "name-or-service",
+      "toc": "Name or service",
+      "h2": "Your business name and your services are different searches",
+      "body": [
+        {
+          "p": "Somebody who types your exact business name is already looking for you. If nobody else uses that name, there may be few other pages that fit."
+        },
+        {
+          "p": "With \"pool heating Camden\", the person has not chosen anyone yet. Every pool business that covers Camden can have a page about it, and yours is the new one."
+        },
+        {
+          "p": "Check what your page says first. <a href=\"https://developers.google.com/search/docs/fundamentals/how-search-works\">Google's guide to how Search works</a> gives reasons an indexed page is not seen in results. One is \"The content on the page is irrelevant to users' queries\". If your site never mentions heating or Camden, start there."
+        },
+        {
+          "p": "Immaculate Pool Services, based in Cobbitty, has a page titled \"Pool Heaters Macarthur | Camden & Campbelltown NSW\". The title names the job and the towns. It still promises no position. I go into more detail under <a href=\"/pool-service-websites\">pool service websites</a> and <a href=\"/web-design-macarthur\">web design in Macarthur</a>."
+        }
+      ]
+    },
+    {
+      "id": "client-examples",
+      "toc": "Four real sites",
+      "h2": "What happened with four sites I built",
+      "body": [
+        {
+          "p": "Only one of the four gives me a number of days, and that was for its own business name. This is where they all stand on 23 December 2026."
+        },
+        {
+          "ul": [
+            "<strong>Immaculate Pool Services, Cobbitty NSW.</strong> It went live in December 2026 and appeared first on Google for its own business name within two days. Extra pages for pool heating in nearby areas were added after launch. I have no result to report for those.",
+            "<strong>Jolly Nail Printing.</strong> It appears first on Google for its own business name. I have no day count for it.",
+            "<strong>E&J Carpet Cleaning, Liverpool and Fairfield NSW.</strong> Eight suburb pages were added and submitted to Google on 23 December 2026: Liverpool, Fairfield, Cabramatta, Green Valley, Bonnyrigg, Moorebank, Prestons and Casula. I am writing this the same day, so I do not know the outcome yet.",
+            "<strong>My Massage Guy, Albury NSW.</strong> The business was listed on Bing Places, and its pages were submitted to Bing. I can only tell you what was sent, not where it comes up."
+          ]
+        },
+        {
+          "note": "None of this is a promise. Two days for one pool business does not mean two days for you."
+        },
+        {
+          "p": "If you work around Liverpool or Fairfield, I have a page on <a href=\"/web-design-western-sydney\">web design in Western Sydney</a>."
+        }
+      ]
+    },
+    {
+      "id": "get-indexed",
+      "toc": "Help Google find you",
+      "h2": "How to help Google find a new site",
+      "body": [
+        {
+          "p": "<a href=\"https://developers.google.com/search/docs/fundamentals/get-on-google\">Google says</a> \"you usually don't even need to do anything except post your site on the web\". It also admits that \"sometimes sites get missed\", so here is how to ask."
+        },
+        {
+          "ol": [
+            "<strong>Open Google Search Console and add your site.</strong> It is <a href=\"https://support.google.com/webmasters/answer/9128668?hl=en\">free</a>, and you have to <a href=\"https://support.google.com/webmasters/answer/9008080?hl=en\">prove you own the site</a>.",
+            "<strong>Request indexing of your home page.</strong> Paste its address in the inspection bar at the top, then click \"Request indexing\". For a new website, Google calls this <a href=\"https://support.google.com/webmasters/answer/7440203?hl=en\">the best first step</a>. It also says a request <a href=\"https://support.google.com/webmasters/answer/9012289?hl=en\">\"does not guarantee that the page will appear in the Google Index\"</a>.",
+            "<strong>Submit your sitemap.</strong> This is a file that lists your pages, and its address goes into the Sitemaps report. With about 500 pages or fewer, all reachable by links from the home page, <a href=\"https://support.google.com/webmasters/answer/7451001?hl=en\">Google says</a> \"you probably don't need a sitemap or this report\".",
+            "<strong>Link your pages together.</strong> <a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\">Google's SEO Starter Guide</a> says it \"primarily finds pages through links from other pages it already crawled\". In many cases, it adds, those are other websites.",
+            "<strong>Wait a week before you worry.</strong> <a href=\"https://support.google.com/webmasters/answer/7474347?hl=en\">Google's advice</a> is to \"allow at least a week after submitting a sitemap or a submit to index request before assuming a problem\"."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "toc": "Check your site",
+      "h2": "How to check if your site is in Google",
+      "body": [
+        {
+          "p": "Type site:yourbusiness.com.au into Google, with your own address after the colon. <a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\">The SEO Starter Guide</a> says: \"If you see results pointing to your site, you're in the index.\""
+        },
+        {
+          "p": "Do not panic if a page is missing from that list. <a href=\"https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site\">Google's page on the site: search</a> says it \"doesn't necessarily return all the URLs that are indexed\". The order of the list is not your ranking either."
+        },
+        {
+          "p": "To check one page properly, use <a href=\"https://support.google.com/webmasters/answer/9012289?hl=en\">URL Inspection in Search Console</a>. It tells you whether that address is on Google. If it is not, you can request indexing from there."
+        }
+      ]
+    },
+    {
+      "id": "still-missing",
+      "toc": "Still missing",
+      "h2": "What to check if it is still missing after a few weeks",
+      "body": [
+        {
+          "p": "Look for a noindex tag, a copied page or a lack of links. Before that, it may only be age. <a href=\"https://developers.google.com/search/help/crawling-index-faq\">Google's FAQ</a> says that, in general, the most common reason a site is not indexed is that \"it's just too new\"."
+        },
+        {
+          "ul": [
+            "<strong>A noindex tag.</strong> This is a line in the code that tells search engines to leave a page out. <a href=\"https://support.google.com/webmasters/answer/7440203?hl=en\">Google does not index</a> a page that has one. Ask whoever built the site if one was left in.",
+            "<strong>A copied page.</strong> <a href=\"https://support.google.com/webmasters/answer/9012289?hl=en\">Google says</a> a page \"cannot be a duplicate of another indexed page\", unless it is the one picked as the main version of a similar set. Think of that before you copy a suburb page and only swap the name.",
+            "<strong>No links from anywhere.</strong> Google lists this among <a href=\"https://developers.google.com/search/docs/fundamentals/get-on-google\">the reasons it misses a site</a>. It also asks you not to pay for links."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "profile-and-bing",
+      "toc": "Profile and Bing",
+      "h2": "Your Business Profile and Bing have their own waits",
+      "body": [
+        {
+          "p": "For a new business, Google's Business Profile help page says rankings can take \"up to a month\", as in the table above. The profile is separate from your website. I cover the setup in my guide to <a href=\"/guides/get-your-business-on-google-maps\">getting your business on Google Maps</a>."
+        },
+        {
+          "p": "Bing gives no number of days for a new site. <a href=\"https://www.bing.com/webmasters/help/why-is-my-site-not-in-the-index-2141dfab\">Its help page</a> says it \"may take time to find the links and crawl through your site\". If your site is verified in Search Console, you can <a href=\"https://www.bing.com/webmasters/help/add-and-verify-site-12184f8b\">import it into Bing Webmaster Tools</a> and it is verified automatically."
+        }
+      ]
+    }
+  ],
+  "faq_heading": "More questions about the wait",
+  "faqs": [
+    {
+      "q": "Can I pay Google to add my website faster?",
+      "a": "No. <a href=\"https://developers.google.com/search/docs/fundamentals/how-search-works\">Google says</a> it \"doesn't accept payment to crawl a site more frequently, or rank it higher\"."
+    },
+    {
+      "q": "Can a web designer promise me first place on Google?",
+      "a": "No. <a href=\"https://developers.google.com/search/docs/fundamentals/do-i-need-seo\">Google's page on hiring an SEO</a> says: \"No one can guarantee a #1 ranking on Google.\""
+    },
+    {
+      "q": "Does asking Google again speed things up?",
+      "a": "No. Google says that requesting a recrawl several times for the same address <a href=\"https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl\">won't get it crawled any faster</a>."
+    },
+    {
+      "q": "Why does my customer see my site in a different position?",
+      "a": "Results are not the same for everyone. <a href=\"https://support.google.com/webmasters/answer/7440203?hl=en\">Google's help page</a> says they vary with each person's search history, location and other factors. Do not go by what your own phone shows."
+    }
+  ],
+  "cta": {
+    "title": "Google needs a site to find.<br><em>I build it before you pay.</em>",
+    "lead": "Send me your trade and the suburbs you cover. I will build your site and show it to you before you pay anything."
+  },
+  "sources": [
+    {
+      "name": "Google Search Console Help: Why is my page missing from Google Search?",
+      "url": "https://support.google.com/webmasters/answer/7474347?hl=en",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Google Search Console Help: URL Inspection tool",
+      "url": "https://support.google.com/webmasters/answer/9012289?hl=en",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Google Business Profile Help: Find your business on Google",
+      "url": "https://support.google.com/business/answer/145585?hl=en-AU",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Google Search Central: SEO Starter Guide",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Google Search Central: Crawling and indexing FAQ",
+      "url": "https://developers.google.com/search/help/crawling-index-faq",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Google Search Central: How Google Search works",
+      "url": "https://developers.google.com/search/docs/fundamentals/how-search-works",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Google Search Central: Get your website on Google",
+      "url": "https://developers.google.com/search/docs/fundamentals/get-on-google",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Google Search Console Help: About Search Console",
+      "url": "https://support.google.com/webmasters/answer/9128668?hl=en",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Google Search Console Help: Verify your site ownership",
+      "url": "https://support.google.com/webmasters/answer/9008080?hl=en",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Google Search Console Help: Page indexing report, under \"Non-experts usage guide\"",
+      "url": "https://support.google.com/webmasters/answer/7440203?hl=en",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Google Search Console Help: Sitemaps report",
+      "url": "https://support.google.com/webmasters/answer/7451001?hl=en",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Google Search Central: site: search operator",
+      "url": "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Bing Webmaster Tools Help: Add and Verify site",
+      "url": "https://www.bing.com/webmasters/help/add-and-verify-site-12184f8b",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Bing Webmaster Tools Help: Why is my site not in the index?",
+      "url": "https://www.bing.com/webmasters/help/why-is-my-site-not-in-the-index-2141dfab",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Google Search Central: Do you need an SEO?",
+      "url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Google Search Central: Ask Google to recrawl your URLs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+ "type": "guide",
+ "path": "/guides/google-shopping-free-listings-australia",
+ "title": "How to get free Google Shopping listings in Australia",
+ "description": "What Google asks for before your products can show in free listings: the account, the product details, the website rules and the review time.",
+ "crumb": "Google Shopping free listings",
+ "h1": "How a small Australian shop can show products on Google Shopping for free",
+ "answer": "Create a free Google Merchant Center account, verify your website, then give Google your product details and delivery costs. Google then reviews each product, which typically takes up to three to five working days. It does not guarantee that a product will be shown.",
+ "published": "2026-12-23",
+ "card": "Setting up Merchant Center, sending Google your products, and what your website needs before they can show for free.",
+ "sections": [
+  {
+   "id": "what-they-are",
+   "h2": "What free listings are and where they appear",
+   "toc": "What free listings are",
+   "body": [
+    {
+     "p": "A free listing is one of your products, shown on Google at no cost to you. <a href=\"https://support.google.com/merchants/answer/13889434?hl=en-AU\">Google’s page on free listings</a> says it can turn up in Search, Maps, Images and the Shopping tab, among other places."
+    },
+    {
+     "p": "On the Shopping tab, Google sends the shopper to your website to buy. Each listing is for a product page, not your homepage."
+    },
+    {
+     "p": "Australia is included, in Australian dollars. <a href=\"https://support.google.com/merchants/answer/160637?hl=en-AU\">Google’s country list</a> has it under Shopping ads and free listings, and says users here can open the Shopping tab."
+    },
+    {
+     "note": "Switching free listings on only gives Google permission to show your products. <a href=\"https://support.google.com/merchants/answer/13889434?hl=en-AU\">Google says</a> it \"doesn't guarantee that your products will be shown to customers\"."
+    }
+   ]
+  },
+  {
+   "id": "set-up",
+   "h2": "How to set up your Merchant Center account",
+   "toc": "Setting up the account",
+   "body": [
+    {
+     "p": "Merchant Center is free of charge, says <a href=\"https://support.google.com/merchants/answer/12159157?hl=en-AU\">Google’s getting started page</a>. The steps:"
+    },
+    {
+     "ol": [
+      "<strong>Create the account.</strong> You need a Google Account. <a href=\"https://support.google.com/merchants/answer/12159157?hl=en-AU\">Google allows</a> one Merchant Center account per email address.",
+      "<strong>Choose your country.</strong> Google does not let you change it later.",
+      "<strong>Add your business details.</strong> <a href=\"https://support.google.com/merchants/answer/14286818?hl=en-AU\">Google asks for</a> your registered business address and your customer service contacts. Shoppers can see what you submit, so think about this if you work from home.",
+      "<strong>Verify and claim your website.</strong> This shows you own it and ties the address to your account. <a href=\"https://support.google.com/merchants/answer/11586344?hl=en-AU\">Google’s options</a> are your e-commerce platform, an email, an HTML tag or file, Google Tag Manager or Google Analytics.",
+      "<strong>Enter your delivery costs.</strong> <a href=\"https://support.google.com/merchants/answer/13889434?hl=en-AU\">Google requires them for Australia</a>. Put them in the account settings or on each product.",
+      "<strong>Add your products.</strong> <a href=\"https://support.google.com/merchants/answer/13889434?hl=en-AU\">Google says</a> a new account is opted in to free listings by default."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "product-details",
+   "h2": "What Google needs to know about each product",
+   "toc": "Product details",
+   "body": [
+    {
+     "p": "Every product needs seven details, according to <a href=\"https://support.google.com/merchants/answer/13889434?hl=en-AU\">Google’s free listings page</a>. The limits below come from its <a href=\"https://support.google.com/merchants/answer/7052112?hl=en-AU\">product data specification</a>."
+    },
+    {
+     "ul": [
+      "<strong>ID:</strong> a unique code for each product, up to 50 characters.",
+      "<strong>Title:</strong> up to 150 characters.",
+      "<strong>Description:</strong> up to 5,000 characters.",
+      "<strong>Link:</strong> the address of the product page, on the domain you verified.",
+      "<strong>Image:</strong> no promotional text, watermark or border.",
+      "<strong>Price:</strong> the same as on your product page and at checkout.",
+      "<strong>Availability:</strong> in stock, out of stock, pre-order or backorder."
+     ]
+    },
+    {
+     "p": "Include GST in the price if you sell in Australia, says the specification. Leave delivery out of it: <a href=\"https://support.google.com/merchants/answer/6324371?hl=en-AU\">Google’s page on prices</a> wants that kept separate."
+    },
+    {
+     "p": "Some products need more. A new product needs its brand, if it has one, unless it is a film, book or music recording. For clothing and accessories, <a href=\"https://support.google.com/merchants/answer/13889434?hl=en-AU\">Google also asks for</a> colour, size, age group and gender. If the manufacturer gave the product a global product number (GTIN), include it. Never guess one: <a href=\"https://support.google.com/merchants/answer/7052112?hl=en-AU\">a wrong GTIN</a> gets the product disapproved. If there is no GTIN, Google asks for the manufacturer’s own product number (MPN)."
+    },
+    {
+     "note": "Check your photo sizes. <a href=\"https://support.google.com/merchants/answer/7052112?hl=en-AU\">Google says</a> every product image must be at least 500 x 500 pixels from 31 January 2027."
+    }
+   ]
+  },
+  {
+   "id": "send-data",
+   "h2": "How your product details get to Google",
+   "toc": "Sending your products",
+   "body": [
+    {
+     "p": "Google can read them from your website, or you can send them. The table has four of the methods on <a href=\"https://support.google.com/merchants/answer/11586438?hl=en-AU\">Google’s upload page</a>. If Google reads your site, <a href=\"https://support.google.com/merchants/answer/12158480?hl=en-AU\">it checks again</a> at least once every 24 hours. If you upload a file yourself, <a href=\"https://support.google.com/merchants/answer/12158380?hl=en-AU\">you have to send it again</a> every time you change it."
+    },
+    {
+     "table": {
+      "caption": "Four ways to get your products into Merchant Center",
+      "head": [
+       "Method",
+       "What you do",
+       "How it stays current"
+      ],
+      "rows": [
+       [
+        "Read from your website",
+        "Put structured data on every product page and let Google collect it.",
+        "Google re-checks your site."
+       ],
+       [
+        "Google Sheets",
+        "Fill in Google’s template.",
+        "The sheet syncs every 24 hours."
+       ],
+       [
+        "Product file (a feed)",
+        "Upload it, or host it at a web address.",
+        "A hosted file is fetched every 24 hours. An uploaded one does not update by itself."
+       ],
+       [
+        "E-commerce platform",
+        "Connect a shop that runs on a platform such as Shopify.",
+        "It updates by itself. Changes may take 24 to 48 hours."
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Structured data is a copy of your product details in the page’s code, <a href=\"https://support.google.com/merchants/answer/6069143?hl=en-AU\">written for machines to read</a>. Ask whoever built your site if every product page has it in the HTML the server sends. Adding it with JavaScript after the page loads does not count, says <a href=\"https://support.google.com/merchants/answer/7331077?hl=en-AU\">Google’s setup page</a>."
+    },
+    {
+     "p": "With no structured data and no platform to connect, I would start with the sheet. Nobody has to touch the website’s code."
+    }
+   ]
+  },
+  {
+   "id": "website-rules",
+   "h2": "What your website must have first",
+   "toc": "What your website needs",
+   "body": [
+    {
+     "p": "Google has rules for your website too. These are from its <a href=\"https://support.google.com/merchants/answer/12160471?hl=en-AU\">website requirements</a>, <a href=\"https://support.google.com/merchants/answer/12756116?hl=en-AU\">guidelines</a> and <a href=\"https://support.google.com/merchants/answer/9158778?hl=en-AU\">checkout rules</a>:"
+    },
+    {
+     "ul": [
+      "<strong>Contact details</strong>, such as a form, email address or phone number.",
+      "<strong>A returns and refunds policy</strong>, even if you do not offer returns.",
+      "<strong>A secure checkout</strong> with a valid SSL certificate (https).",
+      "<strong>A usual way to pay,</strong> such as a credit or debit card.",
+      "<strong>A fixed price on display</strong> that does not go up at checkout.",
+      "<strong>Buying on your own site,</strong> with no redirect to another website."
+     ]
+    },
+    {
+     "p": "Each product needs its own page. <a href=\"https://support.google.com/merchants/answer/4752265?hl=en-AU\">Google’s landing page rules</a> ask for a buy button, plus the same price and availability you sent. The title, description and image must match the product."
+    },
+    {
+     "p": "<a href=\"/work/christus-jewelry/\">Christus Jewelry</a>, a site I built, shows nine pieces and links each one to a separate shop with its own cart. For free listings, the products must be sold on the website you claim. See <a href=\"/online-shop-websites\">online shop websites</a> for what a selling site involves."
+    }
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "What a Noosa coffee seller’s product pages contain",
+   "toc": "A real example from Noosa",
+   "body": [
+    {
+     "p": "I built the site where <a href=\"/work/noosa-food-and-coffee/\">Noosa Food & Coffee Co</a> sells its coffee online, with card payment. The coffee products were approved and shown in Google Shopping free listings in December 2026. That is no promise for yours."
+    },
+    {
+     "p": "The site has six coffee product pages. Each Sunrise Blend bag size has its own. All six have:"
+    },
+    {
+     "ul": [
+      "A photo of the product and its price.",
+      "A tasting note. The Colombian has \"milk chocolate, brown sugar and citrus notes\".",
+      "A quantity and an Add to cart button.",
+      "A line on postage.",
+      "A short video of that coffee."
+     ]
+    },
+    {
+     "p": "The footer of every page has the location, email and phone number. A shipping and returns page gives 14 days from delivery to return unopened items."
+    },
+    {
+     "p": "The 3kg and 30kg honey is sold by enquiry only, and <a href=\"https://support.google.com/merchants/answer/12160471?hl=en-AU\">Google asks for</a> a displayed, fixed price. Anything you quote for does not fit a free listing."
+    },
+    {
+     "p": "See also <a href=\"/cafe-hospitality-websites\">cafe and hospitality websites</a> and <a href=\"/web-design-noosa\">web design in Noosa</a>."
+    }
+   ]
+  },
+  {
+   "id": "review-time",
+   "h2": "How long Google takes to review your products",
+   "toc": "How long review takes",
+   "body": [
+    {
+     "p": "Reviews \"typically take up to three to five working days\" for Shopping ads and free listings, says <a href=\"https://support.google.com/merchants/answer/12488713?hl=en-AU\">Google’s page on product status</a>."
+    },
+    {
+     "p": "If a product is still under review after that, Google says to check your website, contact information and product data against its policies. You can also request a review."
+    },
+    {
+     "p": "Keep the details fresh. Google marks a product \"Needs update\" 30 days after its last update. Leave it, and the product can become less visible or be removed."
+    }
+   ]
+  },
+  {
+   "id": "paid-ads",
+   "h2": "How free listings differ from paid Shopping ads",
+   "toc": "Free listings or paid ads",
+   "body": [
+    {
+     "p": "You pay for Shopping ads, and you have to set up a campaign. Free listings need no further action once they are selected and reviewed, says <a href=\"https://support.google.com/merchants/answer/15130232?hl=en-AU\">Google’s page on marketing methods</a>."
+    },
+    {
+     "p": "Both can appear on the Shopping tab, where <a href=\"https://support.google.com/merchants/answer/13889434?hl=en-AU\">the ads have their own slots</a>. <a href=\"https://business.google.com/aunz/merchant-center/\">Google’s page for Australia and New Zealand</a> says paid product ads show up more prominently."
+    }
+   ]
+  }
+ ],
+ "faq_heading": "Other questions about free listings",
+ "faqs": [
+  {
+   "q": "Do I need an ads account for free listings?",
+   "a": "Google does not say either way on any page I found. It does say that free listings <a href=\"https://support.google.com/merchants/answer/15130232?hl=en-AU\">start showing without further action</a> once they are selected and the product review is complete."
+  },
+  {
+   "q": "Can my products appear on Google without Merchant Center?",
+   "a": "Yes, in ordinary search results. <a href=\"https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google\">Google’s guide for online shops</a> says you do need Merchant Center for the Shopping tab."
+  },
+  {
+   "q": "Can I list products I make myself?",
+   "a": "Yes, if you sell them on your own website and they follow Google’s policies. <a href=\"https://support.google.com/merchants/answer/160161?hl=en-AU\">Google’s page on product identifiers</a> covers makers with no official brand. Use your shop name as the brand, and a unique number of your choice as the MPN."
+  },
+  {
+   "q": "Can I connect a Wix or Shopify shop?",
+   "a": "Yes. <a href=\"https://business.google.com/aunz/merchant-center/\">Google’s page for Australia and New Zealand</a> names Shopify, Wix and WooCommerce. If you have not picked a platform yet, I compare <a href=\"/guides/wix-vs-custom-website\">Wix and a custom website</a>."
+  }
+ ],
+ "cta": {
+  "title": "Product pages with a price and a cart.<br><em>Built before you pay.</em>",
+  "lead": "Send me a list of what you sell. I build the online shop first. Open the product pages on your phone, then decide."
+ },
+ "sources": [
+  {
+   "name": "Google Help: Free listings for products",
+   "url": "https://support.google.com/merchants/answer/13889434?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: Supported languages and currencies",
+   "url": "https://support.google.com/merchants/answer/160637?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: Get started",
+   "url": "https://support.google.com/merchants/answer/12159157?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: Add your business information",
+   "url": "https://support.google.com/merchants/answer/14286818?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: Verify and claim your online shop",
+   "url": "https://support.google.com/merchants/answer/11586344?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: Product data specification",
+   "url": "https://support.google.com/merchants/answer/7052112?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: How to upload your products",
+   "url": "https://support.google.com/merchants/answer/11586438?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: Add products automatically",
+   "url": "https://support.google.com/merchants/answer/12158480?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: Set up structured data",
+   "url": "https://support.google.com/merchants/answer/7331077?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: Online shop URL domain requirements",
+   "url": "https://support.google.com/merchants/answer/12160471?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: Merchant Center guidelines",
+   "url": "https://support.google.com/merchants/answer/12756116?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: Checkout requirements and best practices",
+   "url": "https://support.google.com/merchants/answer/9158778?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: About landing page requirements",
+   "url": "https://support.google.com/merchants/answer/4752265?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: Product visibility and status",
+   "url": "https://support.google.com/merchants/answer/12488713?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google for Retail: Merchant Center, AU and NZ",
+   "url": "https://business.google.com/aunz/merchant-center/",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: What are marketing methods?",
+   "url": "https://support.google.com/merchants/answer/15130232?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Search Central: Share your product data with Google",
+   "url": "https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: About unique product identifiers",
+   "url": "https://support.google.com/merchants/answer/160161?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: Price",
+   "url": "https://support.google.com/merchants/answer/6324371?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: Add products from a file",
+   "url": "https://support.google.com/merchants/answer/12158380?hl=en-AU",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Help: About structured data markup",
+   "url": "https://support.google.com/merchants/answer/6069143?hl=en-AU",
+   "checked": "2026-12-23"
+  }
+ ]
+}

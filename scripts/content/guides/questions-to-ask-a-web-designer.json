@@ -1,0 +1,307 @@
+{
+  "type": "guide",
+  "path": "/guides/questions-to-ask-a-web-designer",
+  "title": "Questions to ask a web designer before you pay",
+  "description": "Who owns the domain and the site, what recurs, what happens if you stop paying, and your rights. Questions for any web designer, me included.",
+  "crumb": "Questions to ask a web designer",
+  "h1": "What to ask a web designer before you pay",
+  "answer": "Ask whose name the domain goes in, who owns the finished site, and what you pay and when. Then ask what happens if you stop paying and what is included after launch. Get the answers in writing, open real sites the designer has built and contact the owners.",
+  "published": "2026-12-23",
+  "card": "What to ask any web designer, what a good answer sounds like, and what to have in writing before you pay.",
+  "sections": [
+    {
+      "id": "domain",
+      "h2": "Whose name will the domain be in?",
+      "toc": "The domain",
+      "body": [
+        {
+          "p": "It should be in yours, with your legal name, your ABN and an email address you control. <a href=\"https://www.auda.org.au/au-domain-names/learn-about-au-domain-names/glossary-of-domain-name-terms/\">auDA, which administers .au names</a>, says registrants do not own a domain name. They hold a licence to use it. If the designer is the registrant, the designer holds that licence."
+        },
+        {
+          "p": "Your designer can still fill in the form. auDA lets them register a com.au name for you <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">with your explicit written permission</a>. But <a href=\"https://www.auda.org.au/news-insights/blog/changes-third-party-use-au-domain-names/\">it also says</a> \"you or your organisation must be listed as the registrant of the domain name, not the developer\"."
+        },
+        {
+          "p": "You can look up any .au name with the <a href=\"https://www.auda.org.au/au-domain-names/learn-about-au-domain-names/how-to-use-the-au-whois-tool/\">.au WHOIS tool</a>. If your company name is not there, <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">auDA says</a> you are not recorded as the licence holder, even if you have the passwords."
+        },
+        {
+          "p": "<strong>My answer:</strong> if you have a domain, the new site goes live on it. If not, I help you choose one and it is registered in your name. See <a href=\"/guides/register-com-au-domain\">how to register a .com.au domain</a>."
+        }
+      ]
+    },
+    {
+      "id": "ownership",
+      "h2": "Who owns the website when the job is finished?",
+      "toc": "The website",
+      "body": [
+        {
+          "p": "Paying for a website does not automatically make it yours. <a href=\"https://www.ipaustralia.gov.au/understanding-ip/who-owns-ip\">IP Australia</a> names websites among the things contractors create. Its rule: \"In Australia, IP created by a contractor is the property of the contractor unless otherwise stated in the contract.\""
+        },
+        {
+          "p": "A spoken yes does not transfer the copyright. Under <a href=\"https://www.legislation.gov.au/C1968A00063/latest/text\">section 196 of the Copyright Act</a>, an assignment of copyright has no effect unless it is in writing. It also has to be signed by, or on behalf of, the person handing it over."
+        },
+        {
+          "p": "Have the design, the code and the text each named. For photos, fonts and graphics that come from elsewhere, the WA Small Business Development Corporation suggests asking about <a href=\"https://www.smallbusiness.wa.gov.au/templates-tools-guides/guides/choosing-a-website-professional\">ongoing copyright costs</a>."
+        },
+        {
+          "p": "<strong>My answer:</strong> the site is yours, and so is the code. Ask me to put that in writing too."
+        }
+      ]
+    },
+    {
+      "id": "payment",
+      "h2": "What do I pay, when, and what comes back every year?",
+      "toc": "The payments",
+      "body": [
+        {
+          "p": "Ask for one total, the date of each payment, and a list of everything that recurs: hosting, domain, maintenance, email."
+        },
+        {
+          "p": "The WA Small Business Development Corporation's <a href=\"https://www.smallbusiness.wa.gov.au/digital/business-websites\">page on business websites</a> says to try to avoid paying in full upfront. It suggests a deposit, then staged payments. If a business goes bust, <a href=\"https://www.accc.gov.au/consumers/stay-protected/when-a-business-goes-bust\">the ACCC says</a> consumers who are owed money may get only some of it back, or nothing at all."
+        },
+        {
+          "p": "<strong>My answer:</strong> $500 AUD in general, paid once, after you have seen the finished site. If you do not love it, you owe nothing. I charge no monthly or yearly fees. My <a href=\"/website-cost-australia\">website cost guide</a> explains what can change the scope."
+        },
+        {
+          "p": "auDA says a com.au licence runs for <a href=\"https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/\">one to five years at a time</a>. You can renew it while you still meet the requirements. Ask me on the call who handles the renewal and who pays for it."
+        }
+      ]
+    },
+    {
+      "id": "stop-paying",
+      "h2": "What happens to my site if I stop paying?",
+      "toc": "If you stop paying",
+      "body": [
+        {
+          "p": "It depends on the contract, so ask before you take a monthly plan. How long are you tied in? When does the site go offline, and can you take it with you? Here is what two providers publish:"
+        },
+        {
+          "table": {
+            "caption": "Monthly website plans on the providers' own pages, 23 December 2026",
+            "head": [
+              "Provider",
+              "Price",
+              "Minimum term"
+            ],
+            "rows": [
+              [
+                "<a href=\"https://business.localsearch.com.au/websites\">Localsearch</a>",
+                "From $249 a month ex GST for 5 pages, plus $799 setup",
+                "24 months"
+              ],
+              [
+                "<a href=\"https://webdevise.com.au/pricing\">WebDevise</a>",
+                "From $99 a month plus GST for 3 pages",
+                "None, 30 days written notice"
+              ]
+            ],
+            "note": "The plans include different things. Localsearch's page does not say whether the setup fee includes GST."
+          }
+        },
+        {
+          "p": "If you cancel, WebDevise says your site stays live until the end of the current billing period. If you want the files afterwards, its terms and conditions apply. Read that clause before you sign with anyone."
+        },
+        {
+          "p": "The WA Small Business Development Corporation also warns about contracts where the supplier <a href=\"https://www.smallbusiness.wa.gov.au/digital/business-websites\">keeps ownership of your website or domain</a> after launch."
+        },
+        {
+          "p": "<strong>My answer:</strong> there is no monthly payment to stop. The site, the code and the domain are yours."
+        }
+      ]
+    },
+    {
+      "id": "after-launch",
+      "h2": "What is included after the site goes live?",
+      "toc": "After launch",
+      "body": [
+        {
+          "p": "<a href=\"https://www.business.qld.gov.au/running-business/marketing-sales/marketing/websites-social-media/building-managing-website\">Business Queensland says</a> there is often a charge for edits once a website is live. Ask which are free, what the others cost and who installs security updates."
+        },
+        {
+          "p": "<strong>My answer:</strong> you message me on WhatsApp or by email with the new photo, price or sentence. Hosting and the secure connection are taken care of. How many changes are included is agreed on the call."
+        },
+        {
+          "p": "New pages are a separate question. The <a href=\"/work/immaculate-pool-services/\">Immaculate Pool Services site</a> went live first, and its extra pages on pool heating for nearby areas came later."
+        }
+      ]
+    },
+    {
+      "id": "who-and-proof",
+      "h2": "Who will I deal with, and can I see their real work?",
+      "toc": "The person and their work",
+      "body": [
+        {
+          "p": "Ask who builds the site, and who answers when something breaks. It may not be the person selling it."
+        },
+        {
+          "p": "Ask for live addresses, not screenshots. Open three on your phone and tap the call button. Ask two of the owners if the final price matched the quote, and how long a small change takes."
+        },
+        {
+          "p": "<strong>My answer:</strong> you deal with me, Amin, from the first message to launch day. My studio is Swiss and I work remotely, by phone, WhatsApp or video call. Read more <a href=\"/about\">about me</a>. My home page shows 20 live client sites, including <a href=\"/work/greenedge-fencing/\">Greenedge Fencing & Landscaping</a>, and you can contact those businesses yourself."
+        }
+      ]
+    },
+    {
+      "id": "your-rights",
+      "h2": "What are my rights if the work is not done properly?",
+      "toc": "Your rights",
+      "body": [
+        {
+          "p": "<a href=\"https://www.accc.gov.au/consumers/buying-products-and-services/consumer-rights-and-guarantees\">The ACCC says</a> a service bought for business use is covered by consumer guarantees when it costs less than $100,000 including GST. Providers \"must carry out all services using an acceptable level of care and skill\". Nothing a business says or does can take the basic rights away. This is not legal advice."
+        },
+        {
+          "p": "The ACCC says <a href=\"https://www.accc.gov.au/consumers/problem-with-a-product-or-service-you-bought/repair-replace-refund-cancel\">what you can ask for</a> depends on the problem:"
+        },
+        {
+          "ul": [
+            "<strong>Minor problem:</strong> the business must fix it for free. It does not have to refund you, unless it cannot or will not fix the problem in a reasonable time.",
+            "<strong>Major problem:</strong> you can cancel and get a refund, less a reasonable amount for work already done as expected. Or you can keep the contract and pay a lower price."
+          ]
+        },
+        {
+          "p": "The ACCC also says it is against the law to use <a href=\"https://www.accc.gov.au/business/small-business/small-business-toolkit/working-and-trading-with-other-businesses/behaving-fairly-when-trading-with-other-businesses\">an unfair term in a standard form contract</a> with a small business. <a href=\"https://www.accc.gov.au/business/selling-products-and-services/contracts\">That is</a> a pre-written contract you can only take or leave. You are covered if you have fewer than 100 employees, or make less than $10 million in annual turnover. A term may be unfair if it lets only one side end the contract, or renew it automatically without the other's express consent. Only a court or tribunal can decide that a term is unfair."
+        },
+        {
+          "note": "The ACCC does not resolve individual disputes about these guarantees. <a href=\"https://www.accc.gov.au/consumers/buying-products-and-services/consumer-rights-and-guarantees\">It says</a> to contact the business first."
+        },
+        {
+          "p": "<strong>My answer:</strong> you judge the finished site before any money moves. My studio is Swiss, and this guide does not cover how these rules apply to a supplier overseas. Put that question to me, and to any other designer outside Australia."
+        }
+      ]
+    },
+    {
+      "id": "in-writing",
+      "h2": "What should I have in writing before I pay?",
+      "toc": "What to get in writing",
+      "body": [
+        {
+          "p": "<a href=\"https://business.gov.au/people/contractors/prepare-a-contract\">business.gov.au says</a> a simple contract should cover the work, the payments, what counts as finished and how disputes are handled. For a website, I would add the questions below. Send every designer the same list:"
+        },
+        {
+          "ol": [
+            "Which pages and features are included?",
+            "What is the total, with or without GST, and when is each part due?",
+            "What will I pay each month or year after launch?",
+            "Will I be the registrant of the domain?",
+            "Will you sign over the design, text and code?",
+            "If I leave, what do I take with me?",
+            "Which changes are included after launch?",
+            "Who fixes faults, and for how long?"
+          ]
+        },
+        {
+          "p": "My offer is on the <a href=\"/website-design\">website design page</a>. When a point is agreed on the call, ask me to confirm it by message."
+        }
+      ]
+    }
+  ],
+  "faq_heading": "Other questions before you hire",
+  "faqs": [
+    {
+      "q": "How many quotes should I get for a website?",
+      "a": "WA's Small Business Development Corporation suggests <a href=\"https://www.smallbusiness.wa.gov.au/templates-tools-guides/guides/choosing-a-website-professional\">three to five, from a clear written brief</a>."
+    },
+    {
+      "q": "Is it normal to pay a web designer a deposit?",
+      "a": "<a href=\"https://business.gov.au/people/contractors/prepare-a-contract\">business.gov.au lists</a> part payment up front among the ways to pay a fixed fee. I do not ask for a deposit, because I build the site first."
+    },
+    {
+      "q": "My old web designer registered my domain in their name. Can I fix it?",
+      "a": "Possibly. auDA says <a href=\"https://www.auda.org.au/news-insights/blog/changes-third-party-use-au-domain-names/\">you can request a correction</a> if a name was incorrectly registered to your web developer."
+    },
+    {
+      "q": "What if the designer will not change a term I think is unfair?",
+      "a": "If you have not signed yet, the ACCC says <a href=\"https://www.accc.gov.au/business/small-business/small-business-toolkit/working-and-trading-with-other-businesses/behaving-fairly-when-trading-with-other-businesses\">do not hesitate to walk away</a> from a bad deal."
+    }
+  ],
+  "sources": [
+    {
+      "name": "auDA: com.au domain names",
+      "url": "https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: Changes to third-party use of .au domain names (26 March 2021)",
+      "url": "https://www.auda.org.au/news-insights/blog/changes-third-party-use-au-domain-names/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: Glossary of domain name terms",
+      "url": "https://www.auda.org.au/au-domain-names/learn-about-au-domain-names/glossary-of-domain-name-terms/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "auDA: How to use the .au WHOIS tool",
+      "url": "https://www.auda.org.au/au-domain-names/learn-about-au-domain-names/how-to-use-the-au-whois-tool/",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "IP Australia: Who owns intellectual property",
+      "url": "https://www.ipaustralia.gov.au/understanding-ip/who-owns-ip",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Copyright Act 1968 (Cth), section 196",
+      "url": "https://www.legislation.gov.au/C1968A00063/latest/text",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "WA Small Business Development Corporation: Business websites",
+      "url": "https://www.smallbusiness.wa.gov.au/digital/business-websites",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "WA Small Business Development Corporation: Choosing a website professional",
+      "url": "https://www.smallbusiness.wa.gov.au/templates-tools-guides/guides/choosing-a-website-professional",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "business.gov.au: Prepare a contract",
+      "url": "https://business.gov.au/people/contractors/prepare-a-contract",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "ACCC: When a business goes bust",
+      "url": "https://www.accc.gov.au/consumers/stay-protected/when-a-business-goes-bust",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Localsearch: small business web design",
+      "url": "https://business.localsearch.com.au/websites",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "WebDevise: website plans and pricing",
+      "url": "https://webdevise.com.au/pricing",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Business Queensland: Build and manage your website",
+      "url": "https://www.business.qld.gov.au/running-business/marketing-sales/marketing/websites-social-media/building-managing-website",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "ACCC: Consumer rights and guarantees",
+      "url": "https://www.accc.gov.au/consumers/buying-products-and-services/consumer-rights-and-guarantees",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "ACCC: Repair, replace, refund, cancel",
+      "url": "https://www.accc.gov.au/consumers/problem-with-a-product-or-service-you-bought/repair-replace-refund-cancel",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "ACCC: Contracts",
+      "url": "https://www.accc.gov.au/business/selling-products-and-services/contracts",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "ACCC: Behaving fairly when trading with other businesses",
+      "url": "https://www.accc.gov.au/business/small-business/small-business-toolkit/working-and-trading-with-other-businesses/behaving-fairly-when-trading-with-other-businesses",
+      "checked": "2026-12-23"
+    }
+  ],
+  "cta": {
+    "title": "Put these questions to me.<br><em>The site comes before the bill.</em>",
+    "lead": "Send me the list on WhatsApp or by email. I will answer each question before I build anything."
+  }
+}
