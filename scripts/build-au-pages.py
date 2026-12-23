@@ -1264,7 +1264,7 @@ def build_hub(spec):
         "name": plain(spec["h1"]),
         "description": plain(spec["lead"]),
         "url": SITE + path,
-        "isPartOf": {"@id": f"{SITE}/#business"},
+        "publisher": {"@id": f"{SITE}/#business"},
         "mainEntity": {
             "@type": "ItemList",
             "itemListElement": [
