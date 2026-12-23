@@ -327,3 +327,57 @@
   document.addEventListener('visibilitychange', function () { play(visible && !document.hidden); });
   play(true);
 })();
+
+/* Sites we built: each tab shows a long capture of a client site that scrolls
+   inside the browser window and the phone, then the next tab takes over. */
+(function () {
+  var root = document.querySelector('[data-tour]');
+  if (!root || !root.animate) return;
+  var q = function (s) { return Array.prototype.slice.call(root.querySelectorAll(s)); };
+  var tabs = q('.tour__tab'), panes = q('.tour__pane'), caps = q('.tour__cap'), phones = q('.tour__mshot');
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cur = 0, anims = [], timer = null, visible = false, token = 0, DUR = 17000;
+  function shots(i) { return [panes[i].querySelector('img'), phones[i]]; }
+  function load(i) { shots(i).forEach(function (im) { if (im && im.getAttribute('data-src')) { im.src = im.getAttribute('data-src'); im.removeAttribute('data-src'); } }); }
+  function ready(im) { return new Promise(function (done) { if (im.complete && im.naturalWidth) done(); else { im.addEventListener('load', done, { once: true }); im.addEventListener('error', done, { once: true }); } }); }
+  function stop() { token++; clearTimeout(timer); anims.forEach(function (a) { a.cancel(); }); anims = []; }
+  function run() {
+    if (reduced || !visible) return;
+    stop();
+    var mine = token, pair = shots(cur);
+    setTimeout(function () { if (mine === token) load((cur + 1) % tabs.length); }, 2500);
+    Promise.all(pair.map(ready)).then(function () {
+      if (mine !== token) return;
+      pair.forEach(function (im) {
+        var dist = im.offsetHeight - im.parentNode.clientHeight;
+        if (dist > 20) anims.push(im.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(' + -dist + 'px)' }], { duration: DUR, delay: 800, easing: 'cubic-bezier(0.35, 0, 0.65, 1)', fill: 'forwards' }));
+      });
+      var next = function () { if (mine === token) show((cur + 1) % tabs.length); };
+      if (anims[0]) anims[0].onfinish = function () { timer = setTimeout(next, 1000); }; else timer = setTimeout(next, 6000);
+    });
+  }
+  function show(i) {
+    stop(); cur = i; load(i);
+    tabs.forEach(function (t, k) { t.setAttribute('aria-selected', k === i ? 'true' : 'false'); t.tabIndex = k === i ? 0 : -1; });
+    [panes, caps, phones].forEach(function (set) { set.forEach(function (el, k) { el.classList.toggle('is-on', k === i); }); });
+    var bar = tabs[i].parentNode; bar.scrollTo({ left: Math.max(0, tabs[i].offsetLeft - 48), behavior: reduced ? 'auto' : 'smooth' });
+    run();
+  }
+  tabs.forEach(function (t, k) {
+    t.addEventListener('click', function () { show(k); });
+    t.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); var n = (k + d + tabs.length) % tabs.length; show(n); tabs[n].focus(); }
+    });
+  });
+  function play(on) {
+    visible = on;
+    if (!on) anims.forEach(function (a) { a.pause(); });
+    else if (anims.length) anims.forEach(function (a) { if (a.playState === 'paused') a.play(); });
+    else run();
+  }
+  var inView = false;
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { inView = e[0].isIntersecting; play(inView && !document.hidden); }, { rootMargin: '0px 0px -10% 0px' }).observe(root);
+  else { inView = true; play(true); }
+  document.addEventListener('visibilitychange', function () { play(inView && !document.hidden); });
+})();
