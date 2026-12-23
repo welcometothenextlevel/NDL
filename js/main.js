@@ -393,6 +393,13 @@
   var now = new Date();
   Array.prototype.forEach.call(document.querySelectorAll('time[data-ago]'), function (t) {
     var p = t.getAttribute('data-ago').split('-'), m = (now.getFullYear() - +p[0]) * 12 + (now.getMonth() + 1 - +p[1]);
+    if (p[2]) { /* a full date: count days and weeks first, as Google does for recent reviews */
+      var d = Math.floor((now - Date.UTC(+p[0], +p[1] - 1, +p[2])) / 864e5);
+      if (d < 1) { t.textContent = 'today'; return; }
+      if (d < 7) { t.textContent = d === 1 ? 'a day ago' : d + ' days ago'; return; }
+      if (d < 31) { var w = Math.floor(d / 7); t.textContent = w === 1 ? 'a week ago' : w + ' weeks ago'; return; }
+      if (m < 1) m = 1;
+    }
     if (m < 1) return;
     var y = Math.floor(m / 12);
     t.textContent = y >= 1 ? (y === 1 ? 'a year ago' : y + ' years ago') : (m === 1 ? 'a month ago' : m + ' months ago');
