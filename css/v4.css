@@ -85,6 +85,7 @@
 .hero2__ic--cal::before { content: attr(data-day); font-size: 0.1em; font-weight: 500; color: #ff3b30; }
 .hero2__ic--cal::after { content: attr(data-date); font-size: 0.36em; font-weight: 300; letter-spacing: -0.02em; color: #111; }
 .hero2__lead { margin: 0; max-width: 58ch; font-size: clamp(1.02rem, 0.96rem + 0.35vw, 1.2rem); line-height: 1.6; color: var(--body-mid); }
+.hero2__nbr { display: none; }
 .hero2__lead strong { color: var(--ink); font-weight: 600; }
 .hero2__actions { margin-top: 4px; }
 .hero2 .hero__note { margin: 0; }
@@ -96,7 +97,14 @@
 @keyframes hero2In { from { opacity: 0; transform: translateY(14px); } }
 @media (max-width: 640px) {
   .hero2 { padding: 124px 0 56px; }
-  .hero2__title { font-size: clamp(2.3rem, 10.6vw, 4.4rem); letter-spacing: -0.045em; line-height: 1.02; }
+  /* phones: three lines (We get you / more / icon + word) so the type can be much larger */
+  .hero2__title { font-size: min(16.4vw, 6.4rem); letter-spacing: -0.05em; line-height: 0.98; }
+  .hero2__l2 { flex-direction: column; gap: 0; }
+  .hero2__more { display: block; }
+  .hero2__wide { display: none; }
+  .hero2__nbr { display: inline; }
+  .hero2__lead { max-width: none; font-size: 1.06rem; }
+  .hero2__in { gap: 20px; }
   .hero2__actions { max-width: 360px; }
 }
 @media (prefers-reduced-motion: reduce) {
