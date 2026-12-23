@@ -297,3 +297,33 @@
   });
   form?.addEventListener('input', () => { $('[data-message-ready]').hidden = true; });
 })();
+
+/* Hero: the word after "We get you more" changes every few seconds. The strip
+   animates its width so the line stays centred as short and long words swap. */
+(function () {
+  var rot = document.querySelector('[data-rotate]');
+  if (!rot) return;
+  var words = Array.prototype.slice.call(rot.children), i = 0, timer = null;
+  var cal = rot.querySelector('[data-cal]');
+  if (cal) { var now = new Date(); cal.setAttribute('data-day', now.toLocaleDateString('en-AU', { weekday: 'long' })); cal.setAttribute('data-date', now.getDate()); }
+  if (words.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  function next() {
+    var from = words[i], to = words[i = (i + 1) % words.length];
+    var w0 = rot.getBoundingClientRect().width;
+    from.classList.remove('is-on'); from.classList.add('is-out');
+    to.classList.add('is-on');
+    var w1 = to.getBoundingClientRect().width;
+    rot.style.width = w0 + 'px';
+    rot.getBoundingClientRect();
+    rot.style.width = w1 + 'px';
+    setTimeout(function () { from.classList.remove('is-out'); rot.style.width = ''; }, 650);
+  }
+  function play(on) {
+    if (on && !timer) timer = setInterval(next, 2300);
+    else if (!on && timer) { clearInterval(timer); timer = null; }
+  }
+  var visible = true;
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; play(visible && !document.hidden); }).observe(rot);
+  document.addEventListener('visibilitychange', function () { play(visible && !document.hidden); });
+  play(true);
+})();
