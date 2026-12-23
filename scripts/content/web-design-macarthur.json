@@ -1,0 +1,142 @@
+{
+ "type": "location",
+ "path": "/web-design-macarthur",
+ "title": "Web design in Camden, Campbelltown and Macarthur",
+ "description": "Web design in Camden, Cobbitty and Campbelltown, $500 AUD in general. See the site I built for a Cobbitty pool business. Yours is built before you pay.",
+ "eyebrow": "/ Camden, Cobbitty, Campbelltown",
+ "crumb": "Web design in Macarthur",
+ "h1": "Web design in Camden,<br><em>Campbelltown and Macarthur.</em>",
+ "lead": "I do web design for small businesses in Macarthur, from Cobbitty and Camden across to Campbelltown. My client here is a pool heating business. I build your site and show it to you before you pay.",
+ "areas": [
+  "Camden",
+  "Cobbitty",
+  "Campbelltown"
+ ],
+ "sections": [
+  {
+   "kind": "text",
+   "eyebrow": "/ The area",
+   "h2": "Macarthur is three council areas",
+   "body": [
+    {
+     "p": "Macarthur means the Camden, Campbelltown and Wollondilly council areas, in Sydney's south-west. It is a region, not a suburb. Your site should name the places you work in as well."
+    },
+    {
+     "p": "Cobbitty sits across the Nepean River from Camden. Oran Park is next door too, over The Northern Road. Harrington Park is to the south-east. Camden also borders Elderslie and Kirkham. Campbelltown is further east, and touches Leumeah, Bradbury and Mount Annan."
+    },
+    {
+     "p": "Camden is a town and also a whole council area. Campbelltown is a suburb and a city of 34 suburbs, and there is another one in South Australia. I write \"Campbelltown NSW\" where it could be misread."
+    }
+   ]
+  },
+  {
+   "kind": "clients",
+   "eyebrow": "/ A Cobbitty business",
+   "h2": "A pool business that drives well past Cobbitty",
+   "items": [
+    {
+     "slug": "immaculate-pool-services",
+     "body": [
+      {
+       "p": "Kyle runs it from Cobbitty. The top bar on every page says so, then lists where he works: Sydney, Wollongong, the Central Coast, Canberra and surrounding areas. Nine area pages cover pool heater installation. The site calls Macarthur \"home ground\", and the Macarthur page lists 16 suburbs, including Cobbitty, Camden, Minto and Ingleburn."
+      },
+      {
+       "p": "Other pages cover equipment, plumbing and repairs. On an area page, a pool owner can call Kyle or tap \"WhatsApp Kyle\". One of the four guides explains heat pump sizes for Sydney and Macarthur pools."
+      },
+      {
+       "p": "Kyle's site went live in December 2026. Two days later at the latest, a Google search for his business name showed it first. I have since added more pages for pool heating in nearby areas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "eyebrow": "/ Google and Maps",
+   "h2": "Distance counts when someone in Camden searches",
+   "body": [
+    {
+     "p": "A pool owner might type \"pool heater Camden\", \"pool pump repair Campbelltown\" or \"pool heating near me\". I made those up as examples. Your pages should name the job and the place too."
+    },
+    {
+     "p": "Google says three things mainly decide local results. It calls them relevance, distance and prominence. Does your profile match the search, how far away are you, and how well known is the business? You cannot pay Google for a better local position. It also says a verified business is more likely to show up."
+    },
+    {
+     "source": {
+      "name": "Google Business Profile Help: Tips to improve your local ranking on Google",
+      "url": "https://support.google.com/business/answer/7091?hl=en-AU",
+      "checked": "2026-12-23"
+     }
+    },
+    {
+     "p": "Do you work from home and drive to every job? Google says to take your address off the profile. You list service areas instead: 20 at most, set by city, postcode or another type of area. One profile covers all of them. Check the postcodes first. Camden, Cobbitty and Oran Park share 2570, but Narellan and Harrington Park are 2567 and Campbelltown is 2560."
+    },
+    {
+     "source": {
+      "name": "Google Business Profile Help: Manage your service areas",
+      "url": "https://support.google.com/business/answer/9157481?hl=en-AU",
+      "checked": "2026-12-23"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "eyebrow": "/ How it works",
+   "h2": "How your Macarthur website gets made",
+   "steps": [
+    {
+     "h": "Tell me where you drive",
+     "p": "Call or send a WhatsApp message. I need your services, your base, the suburbs you go to and some job photos."
+    },
+    {
+     "h": "I make the preview",
+     "p": "I write your pages, put them in your colours and send you the link. Opening it costs nothing."
+    },
+    {
+     "h": "You read it as a local",
+     "p": "You will spot a wrong suburb faster than I will. Check the phone number too. I keep changing things until you love it."
+    },
+    {
+     "h": "You pay, and it goes on your domain",
+     "p": "I publish the site, link your Google Business Profile and look after the hosting. All four steps usually take less than 48 hours."
+    }
+   ],
+   "after": [
+    {
+     "p": "A custom small business website is $500 AUD in general. You make one payment, and only if you love the site. There are no monthly fees. If you don't love it, you owe nothing. Tell me early if you want area pages like Kyle's nine, because the number of pages can change the scope."
+    },
+    {
+     "p": "If you work on pools as well, read about <a href=\"/pool-service-websites\">pool service websites</a>. If your work takes you north, see <a href=\"/web-design-western-sydney\">web design in Liverpool, Fairfield and Auburn</a> and <a href=\"/web-design-sydney\">web design across Sydney</a>."
+    }
+   ]
+  }
+ ],
+ "faq_heading": "Questions from Camden and Campbelltown",
+ "faqs": [
+  {
+   "q": "Are you a local web designer in Camden?",
+   "a": "No, I work from Switzerland. You can call or WhatsApp me on an Australian number, seven days a week, or ask for a video call."
+  },
+  {
+   "q": "Should my website say Macarthur or the suburb name?",
+   "a": "Both. Someone in Narellan may not be sure that \"Macarthur\" includes them, so write Narellan as well if you go there."
+  },
+  {
+   "q": "I'm in Cobbitty but most of my work is in Campbelltown. Which goes first?",
+   "a": "Say you are based in Cobbitty, then name Campbelltown as a place you work. Give Campbelltown its own page if you have jobs there to write about."
+  },
+  {
+   "q": "Can I have one Google profile for Camden and another for Campbelltown?",
+   "a": "Not if you travel to both from one base. Google gives a business that travels to its customers one profile for the whole area it serves. Put both places in your service areas."
+  },
+  {
+   "q": "How soon will my site show up on Google?",
+   "a": "I can't give you a date. Kyle's site took two days or less, but that was for his own business name. \"Pool heater Camden\" is a different search. There is more in my guide to <a href=\"/guides/how-long-to-appear-on-google\">how long it takes to appear on Google</a>."
+  }
+ ],
+ "cta": {
+  "title": "Tell me your suburb.<br><em>Then the furthest one you drive to.</em>",
+  "lead": "Add your business name and what you do, and I will build a site for you to look at."
+ }
+}

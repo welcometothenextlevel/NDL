@@ -1,0 +1,84 @@
+{
+  "type": "location",
+  "path": "/web-design-western-sydney",
+  "title": "Web design Western Sydney: Liverpool, Fairfield, Auburn",
+  "description": "Web design in Western Sydney, built before you pay. See the sites I made for E&J Carpet Cleaning in Liverpool and Fairfield and Care United in Auburn.",
+  "eyebrow": "/ Liverpool, Fairfield and Auburn",
+  "crumb": "Western Sydney",
+  "h1": "Web design in Western Sydney.<br><em>Liverpool, Fairfield and Auburn.</em>",
+  "lead": "I have two web design clients in Western Sydney. One is a carpet cleaner covering Liverpool and Fairfield. The other is an NDIS provider in Auburn. You see your site finished before you pay.",
+  "areas": ["Liverpool", "Fairfield", "Auburn"],
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ The area",
+      "h2": "\"Liverpool\" on its own is too vague",
+      "body": [
+        {"p": "If your website only says \"Liverpool\", a customer in Green Valley can't tell if you go there. Liverpool is one suburb, but it is also a council area of 42, including Casula, Moorebank, Prestons and Green Valley. Fairfield has the same problem: the council area has 27 suburbs, Cabramatta and Bonnyrigg among them."},
+        {"p": "Auburn is in a third council area, Cumberland, about 16 km west of the Sydney CBD. It borders Lidcombe, Berala, Regents Park and Granville. It does not touch Liverpool or Fairfield."},
+        {"p": "Work further south? Read about <a href=\"/web-design-macarthur\">web design around Camden and Campbelltown</a>. If you cover the whole city, start with <a href=\"/web-design-sydney\">web design in Sydney</a>."}
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ Two local clients",
+      "h2": "Eight suburb pages for one client, none for the other",
+      "intro": "The first site is split up by suburb. The second is split up by type of support.",
+      "items": [
+        {
+          "slug": "ej-carpet-cleaning",
+          "body": [
+            {"p": "Eight suburbs have their own page. Five are in the Liverpool council area: Liverpool, Casula, Moorebank, Prestons and Green Valley. Three are in Fairfield's: Fairfield, Cabramatta and Bonnyrigg. I added those pages and submitted them to Google on 23 December 2026."},
+            {"p": "Someone in Bonnyrigg can read about carpets, couches, tiles and windows on the Bonnyrigg page. They can call, open WhatsApp or ask for a quote from there. One of the questions on the page is about drying time."}
+          ]
+        },
+        {
+          "slug": "care-united-group",
+          "body": [
+            {"p": "The site gives Auburn as the base and Sydney as the service area. The services page has a section each for health assistance, home care, daily personal activities, community participation and transport."},
+            {"p": "The home page speaks to participants, families and support coordinators. They can call, send a WhatsApp or text message, or ask for a quote. The form lets them choose how they want to be contacted."}
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "eyebrow": "/ Google and Maps",
+      "h2": "Searching Google from Cabramatta or Auburn",
+      "body": [
+        {"p": "A tenant might type \"carpet cleaning Cabramatta\" or \"couch cleaning near me\". Someone looking for support for their father might type \"NDIS provider Auburn\". I made those up, but the pattern is a service and a place. Both should be on your site."},
+        {"p": "Distance counts in local results. Google looks at how far you are from the person searching, how well your Business Profile matches the search, and how well known you are. Google says a verified business is more likely to show up. It also says you can't pay for a better local ranking."},
+        {"source": {"name": "Google Business Profile Help: Tips to improve your local ranking on Google", "url": "https://support.google.com/business/answer/7091?hl=en-AU", "checked": "2026-12-23"}},
+        {"p": "If you travel to customers and have no shopfront, you get one profile for the whole area, not one per suburb. You list the places you serve, up to 20, by city, postcode or other area. Postcode 2170 takes in Liverpool, Casula, Moorebank and Prestons, but Green Valley is 2168."},
+        {"source": {"name": "Google Business Profile Help: Manage your service areas", "url": "https://support.google.com/business/answer/9157481?hl=en-AU", "checked": "2026-12-23"}},
+        {"p": "I set that profile up, or fill in the gaps, and link it to your site."}
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ Build and payment",
+      "h2": "You send the suburbs, I build the site",
+      "steps": [
+        {"h": "Tell me where you go, or what you offer", "p": "A cleaner sends me suburbs. An NDIS provider sends me supports. Add your logo, your hours and any photos."},
+        {"h": "I make the site", "p": "I write the pages and use your colours and photos. Then you get a link. You have not paid anything."},
+        {"h": "You check the local details", "p": "Is Moorebank on there if you want work in Moorebank? Are the Saturday hours right? Send me whatever needs changing."},
+        {"h": "It goes live", "p": "You pay once and I publish the site on your own domain. From the first chat, that usually takes less than 48 hours."}
+      ],
+      "after": [
+        {"p": "The price is $500 AUD in general for a custom small business website, with no monthly fees. You only pay if you love it. If you don't, you owe nothing. More suburb pages can change the scope."}
+      ]
+    }
+  ],
+  "faq_heading": "Questions from Liverpool, Fairfield and Auburn",
+  "faqs": [
+    {"q": "I clean all over Liverpool and Fairfield. Does every suburb need a page?", "a": "No. E&J names 65 areas on its home page and has pages for eight. For how to choose them, see <a href=\"/cleaning-business-websites\">websites for cleaning businesses</a>."},
+    {"q": "I'm in Auburn but work across Sydney. What should my website say?", "a": "Both. Care United Group's site gives Auburn as the base and Sydney as the area covered."},
+    {"q": "Can you build a website for an NDIS provider in Western Sydney?", "a": "Yes, Care United Group in Auburn is one. See what goes on these sites under <a href=\"/ndis-provider-websites\">NDIS provider websites</a>. Before yours goes live, go through the <a href=\"/guides/ndis-provider-website-checklist\">NDIS website checklist</a>."},
+    {"q": "Can I meet you in Liverpool or Fairfield?", "a": "No, I'm in Switzerland. You can ring me, WhatsApp me or ask for a video call, seven days a week."},
+    {"q": "If someone in Fairfield searches, will they find me?", "a": "I can't promise that, or tell you when. What I can do is put Fairfield, and the work you do there, in the page title and description."}
+  ],
+  "cta": {
+    "title": "Casula, Cabramatta or Auburn?<br><em>Tell me where you work.</em>",
+    "lead": "Message me your business name and what you do there. I'll build the site, and you can look through it before you decide."
+  }
+}

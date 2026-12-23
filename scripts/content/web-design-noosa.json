@@ -1,0 +1,164 @@
+{
+ "type": "location",
+ "path": "/web-design-noosa",
+ "title": "Web design Noosa and Sunshine Coast, built before you pay",
+ "description": "Web design in Noosa and on the Sunshine Coast, $500 AUD in general. See the online shop and wholesale page I built for a Noosa Heads coffee roaster.",
+ "eyebrow": "/ Noosa and the Sunshine Coast",
+ "crumb": "Noosa",
+ "h1": "Web design in Noosa<br><em>and on the Sunshine Coast.</em>",
+ "lead": "I do web design for small businesses in Noosa and on the Sunshine Coast. My client in Noosa Heads roasts coffee and sells it online. I build your site first, and you see it before you pay.",
+ "areas": [
+  "Noosa",
+  "Sunshine Coast"
+ ],
+ "sections": [
+  {
+   "kind": "text",
+   "eyebrow": "/ The area",
+   "h2": "No suburb is called plain Noosa",
+   "body": [
+    {
+     "p": "There are Noosa Heads, Noosaville and Tewantin. Noosaville is the one in the middle, along the river. Noosa Heads also borders Sunshine Beach, Sunrise Beach and Castaways Beach. The suburb in your address goes on your site."
+    },
+    {
+     "p": "\"Sunshine Coast\" is wider. It takes in Noosa in the north, then Maroochydore, Mooloolaba, Caloundra and Nambour further south. If you deliver from Tewantin to Caloundra, write both names down."
+    }
+   ]
+  },
+  {
+   "kind": "cards",
+   "eyebrow": "/ Who is reading",
+   "h2": "Visitors, locals and cafes ask different things",
+   "cards": [
+    {
+     "h": "Visitors",
+     "p": "Someone tries your coffee on holiday and wants another bag at home. They need <a href=\"/online-shop-websites\">an online shop</a> that shows the postage."
+    },
+    {
+     "h": "Locals",
+     "p": "They may want it this afternoon. Name the shops that stock it. If you have a counter, give the address and hours."
+    },
+    {
+     "h": "Cafes",
+     "p": "A cafe owner buying from you will ask about price, minimum order and delivery. Put the answers on their own page. If you run the cafe, see <a href=\"/cafe-hospitality-websites\">cafe and hospitality websites</a>."
+    }
+   ]
+  },
+  {
+   "kind": "clients",
+   "eyebrow": "/ A Noosa Heads client",
+   "h2": "A coffee roaster with a shop and a wholesale page",
+   "items": [
+    {
+     "slug": "noosa-food-and-coffee",
+     "body": [
+      {
+       "p": "The shop has four coffees, raw honey and honeycomb. Sunrise Blend comes in three bag sizes and the honey in two. You add what you want to the cart and pay by card through Stripe. Orders go Australia wide. If you would rather buy in person, the home page names IGA stores in Noosa, Sunrise Beach, Cooroy, Caloundra and Brisbane."
+      },
+      {
+       "p": "The wholesale page is for cafes, restaurants and shops. It says they deliver from Gympie to Brisbane, with no minimum order. Prices are on enquiry, through a form that asks which coffees the cafe wants and roughly how much a week."
+      },
+      {
+       "p": "There is a short captioned video for every coffee. In December 2026 Google approved the coffees for its free Shopping listings and showed them there."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "eyebrow": "/ Google and Maps",
+   "h2": "When someone searches for coffee near Noosa",
+   "body": [
+    {
+     "p": "They could type \"coffee beans Noosa\", \"wholesale coffee Sunshine Coast\" or \"coffee roaster near me\". I made those up. They are not search data."
+    },
+    {
+     "p": "Google says local results depend mainly on relevance, distance and prominence. In plain words: does your Business Profile match the search, how far are you from the person searching, and how well known are you? Google also says you can't pay for a better local ranking."
+    },
+    {
+     "source": {
+      "name": "Google Business Profile Help: Tips to improve your local ranking on Google",
+      "url": "https://support.google.com/business/answer/7091?hl=en-AU",
+      "checked": "2026-12-23"
+     }
+    },
+    {
+     "p": "If you go to your customers, you list service areas on the profile. A postcode works: 4567 takes in Noosa Heads, Sunshine Beach, Sunrise Beach and Castaways Beach. Google says the whole area shouldn't stretch past about two hours' drive from where you are based."
+    },
+    {
+     "source": {
+      "name": "Google Business Profile Help: Manage your service areas",
+      "url": "https://support.google.com/business/answer/9157481?hl=en-AU",
+      "checked": "2026-12-23"
+     }
+    },
+    {
+     "p": "If you only post orders and never meet a customer, Google says you can't have a Business Profile at all."
+    },
+    {
+     "source": {
+      "name": "Google Business Profile Help: Get started with Google Business Profile",
+      "url": "https://support.google.com/business/answer/7039811?hl=en-AU",
+      "checked": "2026-12-23"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "eyebrow": "/ How it works",
+   "h2": "How I build a site for a Noosa business",
+   "steps": [
+    {
+     "h": "Tell me what you sell, and to whom",
+     "p": "Send your products or services, prices and photos on WhatsApp. Add your suburb, your stockists if you have any, and how far you deliver."
+    },
+    {
+     "h": "I sort it into pages",
+     "p": "Shop, wholesale, contact: whatever your business needs, in your colours. Then I send you a link. You pay nothing yet."
+    },
+    {
+     "h": "Read it as your customer",
+     "p": "Open it on your phone. Look for the postage as a visitor would, then the delivery area as a cafe would. Tell me what is wrong, and I change it until you love it."
+    },
+    {
+     "h": "Pay once, and I put it online",
+     "p": "The site goes on your own domain, and I link your Google Business Profile to it."
+    }
+   ],
+   "after": [
+    {
+     "p": "My price is $500 AUD in general for a custom small business site, paid once, with nothing to pay each month. If you don't love the preview, you owe nothing. It is usually live less than 48 hours after the first chat."
+    }
+   ]
+  }
+ ],
+ "faq_heading": "Questions from Noosa and the coast",
+ "faqs": [
+  {
+   "q": "Are you a local Noosa web designer?",
+   "a": "No. My studio is Swiss and I work by phone, WhatsApp or video call, seven days a week."
+  },
+  {
+   "q": "Should my website say Noosa or Sunshine Coast?",
+   "a": "Both, if you serve both. Put your own suburb first, for example Noosaville, then the wider area you cover."
+  },
+  {
+   "q": "I only sell online. Can I have a Google Business Profile?",
+   "a": "No, not if you never meet customers in person. You can still look at <a href=\"/guides/google-shopping-free-listings-australia\">free listings on Google Shopping</a> for your products."
+  },
+  {
+   "q": "Can my site have a shop and a wholesale page?",
+   "a": "Yes. Noosa Food & Coffee Co has both. Tell me how many products you sell, because extra pages and a catalogue can change the scope."
+  },
+  {
+   "q": "Do you build websites for businesses in Maroochydore or Caloundra?",
+   "a": "Yes, on the same terms as in Noosa. Further south, I also do <a href=\"/web-design-gold-coast\">web design on the Gold Coast</a>."
+  }
+ ],
+ "cta": {
+  "title": "Visitors, locals or cafes?<br><em>Tell me who buys from you.</em>",
+  "lead": "Send me your business name and your suburb, from Tewantin to Caloundra. I build the site, then send you a link to open on your phone."
+ }
+}

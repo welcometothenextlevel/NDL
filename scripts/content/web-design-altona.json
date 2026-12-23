@@ -1,0 +1,78 @@
+{
+  "type": "location",
+  "path": "/web-design-altona",
+  "title": "Web design Altona and Altona Meadows, built before you pay",
+  "description": "Web design in Altona and Altona Meadows for small businesses. See the site I built for Char's Beauty Room, then see yours before you pay.",
+  "eyebrow": "/ Altona and Altona Meadows",
+  "crumb": "Altona",
+  "h1": "Web design in Altona<br><em>and Altona Meadows.</em>",
+  "lead": "I'm Amin. I do web design for small businesses in Altona and Altona Meadows, and Char's Beauty Room is the one I can show you here. I build your site first. You look at it, then decide if you want to pay for it.",
+  "areas": ["Altona", "Altona Meadows"],
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ The area",
+      "h2": "Altona and Altona Meadows are not the same address",
+      "body": [
+        {"p": "Altona is 3018. Altona Meadows is 3028. They sit side by side in the City of Hobsons Bay, in Melbourne's west. Put the wrong one on your site and a new client could head for the wrong suburb."},
+        {"p": "Altona Meadows also borders Laverton, Seabrook and Point Cook. If you drive out to those suburbs for work, name them on the site. I also have a page on <a href=\"/web-design-werribee\">web design in Werribee and Hoppers Crossing</a>."},
+        {"p": "If people come to you, tell them how. Altona has two train stations, Altona and Westona. Altona Meadows has none, but the 411 and 412 buses link it to Laverton station."},
+        {"p": "Someone after a beauty studio might type:"},
+        {"ul": ["\"skin treatments Altona Meadows\"", "\"waxing Altona\"", "\"hair removal near me\""]},
+        {"p": "I made those up to show the pattern. Two of the three name a suburb. Write yours on the page as text, next to the treatment. A suburb inside a logo or a photo is easy to miss."}
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ A local example",
+      "h2": "Char's Beauty Room, a skin studio in Altona Meadows",
+      "items": [
+        {
+          "slug": "chars-beauty-room",
+          "body": [
+            {"p": "Char does a lot in one studio: microneedling, peels, SHR hair removal, waxing, makeup. Her site splits it over seven pages, and most of them show prices and session times. One of the seven is the New Client Menu. First-time clients have to start there."},
+            {"p": "The gallery has 10 client results in five categories, with before and after photos. Each result links to the page for that treatment."},
+            {"p": "\"Book Now\" opens Char's Square page, where clients choose a service and book. Her phone number, email, address and opening hours are on the Contact page. Parking is covered too, under Salon Policy."}
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "eyebrow": "/ Local search",
+      "h2": "What Google says about local results",
+      "body": [
+        {"p": "Google's help pages give three main factors: relevance, distance and prominence. Relevance is how closely your Business Profile fits what was typed. Distance is measured from the person searching, so it changes between Seabrook and Williamstown. Prominence is how well known you are. Google also says there is no way to pay for a better local ranking. I don't promise one."},
+        {"source": {"name": "Google Business Profile Help: Tips to improve your local ranking on Google", "url": "https://support.google.com/business/answer/7091?hl=en-AU", "checked": "2026-12-23"}},
+        {"p": "Say you are a cleaner who drives to homes in Altona and Laverton, and nobody comes to you. Google says to take your address off the profile. You list service areas instead, up to 20, by city, postcode or other area. Watch the postcodes: 3028 is Altona Meadows, but also Laverton and Seabrook. My guide to <a href=\"/guides/get-your-business-on-google-maps\">getting your business on Google Maps</a> goes through the steps."},
+        {"source": {"name": "Google Business Profile Help: Manage your service areas for service-area and hybrid businesses", "url": "https://support.google.com/business/answer/9157481?hl=en-AU", "checked": "2026-12-23"}}
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ Building your site",
+      "h2": "What you send, what I build and when you pay",
+      "steps": [
+        {"h": "Tell me what you do and where", "p": "Send your services, photos and opening hours on WhatsApp, or call me. Add prices if you show them. Do clients come to you, or do you go to them?"},
+        {"h": "I put it together", "p": "I design the pages in your colours, with your suburb and services written in. Then I send you a link. No payment yet."},
+        {"h": "You try the buttons", "p": "Use your phone for this. Check the address and postcode, then tap to call or book. If something is off, I change it, and I keep going until you love it."},
+        {"h": "You pay once and I publish", "p": "Your site goes on your own domain, linked to your Google Business Profile."}
+      ],
+      "after": [
+        {"p": "The price is $500 AUD in general for a custom small business website, with no monthly fees. Don't love it? Then you owe nothing. From the first chat to a live site is usually less than 48 hours."}
+      ]
+    }
+  ],
+  "faq_heading": "Questions from Altona and nearby",
+  "faqs": [
+    {"q": "Are you based in Altona?", "a": "No. I run a Swiss studio and work remotely. Call, WhatsApp or video call me any day of the week. I'm the only person you deal with."},
+    {"q": "Should my website say Altona or Altona Meadows?", "a": "The one your address is in, with its postcode. Mention the other if you work there too. Add VIC as well, because there is also an Altona in South Australia."},
+    {"q": "I run my business from home. Does my address have to be on Google?", "a": "No, not if you do all your work at your customers' places. Google's help pages say to remove it in that case. Your profile then shows only your service area."},
+    {"q": "Can clients book online through the site?", "a": "Yes. If you already take bookings online, the button opens that page. Char's goes to Square. There are more examples under <a href=\"/beauty-salon-websites\">websites for beauty salons</a>."},
+    {"q": "Do you work with businesses in Point Cook, Laverton or Seabrook?", "a": "Yes. Nothing about the offer changes. For sites in other parts of the city, see <a href=\"/web-design-melbourne\">web design in Melbourne</a>."}
+  ],
+  "cta": {
+    "title": "Altona or Altona Meadows?<br><em>Send me your address and services.</em>",
+    "lead": "If you go to your customers, send the suburbs instead. I'll build the site, and you can open it on your phone before you decide."
+  }
+}

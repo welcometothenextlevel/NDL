@@ -1,0 +1,131 @@
+{
+  "type": "hub",
+  "path": "/locations",
+  "title": "Web design in Australia, by city and area",
+  "description": "Ten pages for Australian cities and areas, each with a website I built for a client there. Not on the list? I work by phone and WhatsApp.",
+  "eyebrow": "/ Locations",
+  "crumb": "Locations",
+  "h1": "Web design in Australia,<br><em>by city and area.</em>",
+  "lead": "Each place below has a page because I have a client there whose site you can open. Yours can be anywhere in Australia. I work by phone and WhatsApp.",
+  "groups": [
+    {
+      "eyebrow": "/ Cities",
+      "h2": "Three cities",
+      "items": [
+        {
+          "href": "/web-design-melbourne",
+          "label": "Melbourne",
+          "meta": "Victoria",
+          "line": "Six sites, from the west and the north. One is for Just Quality, who mow lawns around Delahey. Another is for Talofa, an NDIS support provider.",
+          "go": "See Melbourne"
+        },
+        {
+          "href": "/web-design-sydney",
+          "label": "Sydney",
+          "meta": "New South Wales",
+          "line": "An NDIS provider in Auburn, a carpet cleaner around Liverpool and Fairfield, and a pool heater installer in Cobbitty.",
+          "go": "See Sydney"
+        },
+        {
+          "href": "/web-design-gold-coast",
+          "label": "Gold Coast",
+          "meta": "Queensland",
+          "line": "I have one client here: Trident Cross Marine Services. Joe details boats at the marina, at home or at the boatyard.",
+          "go": "See the Gold Coast"
+        }
+      ]
+    },
+    {
+      "eyebrow": "/ Areas",
+      "h2": "Seven local areas",
+      "items": [
+        {
+          "href": "/web-design-werribee",
+          "label": "Werribee and Hoppers Crossing",
+          "meta": "Victoria",
+          "line": "Jolly Nail Printing has a self-serve machine that prints press-on nails. It is in Pacific Werribee, the shopping centre in Hoppers Crossing.",
+          "go": "See Werribee"
+        },
+        {
+          "href": "/web-design-tarneit",
+          "label": "Tarneit and Truganina",
+          "meta": "Victoria",
+          "line": "Greenedge builds fences and has a base in Tarneit. For All In 1 Party World, a shop in Truganina, I made a sample home page.",
+          "go": "See Tarneit"
+        },
+        {
+          "href": "/web-design-altona",
+          "label": "Altona and Altona Meadows",
+          "meta": "Victoria",
+          "line": "Char has a private skin and beauty studio in Altona Meadows. It is by appointment only, and clients book through Square.",
+          "go": "See Altona"
+        },
+        {
+          "href": "/web-design-noosa",
+          "label": "Noosa and the Sunshine Coast",
+          "meta": "Queensland",
+          "line": "Noosa Food & Coffee Co sells roasted coffee and raw honey online from Noosa Heads. Cafes have their own wholesale page.",
+          "go": "See Noosa"
+        },
+        {
+          "href": "/web-design-albury",
+          "label": "Albury and Wodonga",
+          "meta": "New South Wales and Victoria",
+          "line": "Troy is the massage therapist behind My Massage Guy. See him at his clinic in Glenroy, on the Albury side, or he brings the table to you.",
+          "go": "See Albury"
+        },
+        {
+          "href": "/web-design-macarthur",
+          "label": "Camden, Cobbitty and Campbelltown",
+          "meta": "New South Wales",
+          "line": "Kyle runs Immaculate Pool Services from Cobbitty. He installs pool heat pumps and repairs pool equipment.",
+          "go": "See Macarthur"
+        },
+        {
+          "href": "/web-design-western-sydney",
+          "label": "Liverpool, Fairfield and Auburn",
+          "meta": "New South Wales",
+          "line": "E&J cleans carpets, lounges and tiles around Liverpool and Fairfield. Care United Group, an NDIS provider, is based in Auburn.",
+          "go": "See Western Sydney"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ Missing places",
+      "h2": "Why is there no page for Perth or Adelaide?",
+      "body": [
+        {
+          "p": "Because I can't point you to a client site in either city. I could copy the Melbourne page and swap the name, but it would tell you nothing about Perth."
+        },
+        {
+          "p": "The pages above are built around sites you can check for yourself. Tarneit has a fencer with a page for each of seven services. Altona has a beauty studio with its treatment prices on show."
+        },
+        {
+          "p": "I still take work from towns that are missing. Look for your trade instead, under <a href=\"/industries\">websites grouped by industry</a>. If you look after pools in Perth, open Kyle's site. He is in Cobbitty, but heat pumps, equipment and repairs each have a page there."
+        }
+      ]
+    }
+  ],
+  "faq_heading": "If your town is not listed",
+  "faqs": [
+    {
+      "q": "Can you build my website if I am in Brisbane, Hobart or a country town?",
+      "a": "Yes. I work remotely with everyone, including the clients on this list. Call or message me on +61 488 894 068, any day of the week."
+    },
+    {
+      "q": "Do I pay more if I am a long way from a city?",
+      "a": "No. A custom small business website is $500 AUD in general, in a city or a country town. What can change it is the number of pages, or extras such as bookings. I explain those in the <a href=\"/website-cost-australia\">website cost guide</a>."
+    },
+    {
+      "q": "How will you know my area if you have never worked there?",
+      "a": "You tell me. Send the towns you cover, the jobs you do in each and the names locals use. Then check them on the preview, before you pay anything."
+    }
+  ],
+  "cta": {
+    "title": "Tell me where you are.<br><em>Any town in Australia.</em>",
+    "lead": "Send me your town and what you do. I build the site, you look at it, and you only pay if you love it."
+  }
+}

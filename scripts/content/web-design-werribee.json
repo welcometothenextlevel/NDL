@@ -1,0 +1,141 @@
+{
+ "type": "location",
+ "path": "/web-design-werribee",
+ "title": "Web design in Werribee and Hoppers Crossing",
+ "description": "Websites for small businesses in Werribee and Hoppers Crossing, built before you pay. See the site I made for Jolly Nail Printing at Pacific Werribee.",
+ "eyebrow": "/ Werribee and Hoppers Crossing",
+ "crumb": "Werribee",
+ "h1": "Web design in Werribee<br><em>and Hoppers Crossing.</em>",
+ "lead": "I do web design for small businesses in Werribee and Hoppers Crossing. You see your site before you pay for it. My client here is Jolly Nail Printing, a self-serve nail machine at Pacific Werribee.",
+ "areas": [
+  "Werribee",
+  "Hoppers Crossing"
+ ],
+ "sections": [
+  {
+   "kind": "text",
+   "eyebrow": "/ The area",
+   "h2": "Say which suburb you are in",
+   "body": [
+    {
+     "p": "Pacific Werribee is in Hoppers Crossing, not Werribee. If your shop is in the centre, put both on your website: the centre's name and the suburb from your address."
+    },
+    {
+     "p": "Werribee and Hoppers Crossing are neighbours in the City of Wyndham. Hoppers Crossing borders Tarneit, Truganina, Williams Landing and Point Cook. Werribee also touches Tarneit and Point Cook, plus Wyndham Vale and Werribee South. If you travel to customers, list the suburbs you go to."
+    },
+    {
+     "p": "Tarneit and Truganina have their own page: <a href=\"/web-design-tarneit\">web design in Tarneit and Truganina</a>. You can also see <a href=\"/web-design-melbourne\">the sites I have built across Melbourne</a>."
+    }
+   ]
+  },
+  {
+   "kind": "clients",
+   "eyebrow": "/ A local client",
+   "h2": "A nail printing machine in Hoppers Crossing",
+   "items": [
+    {
+     "slug": "jolly-nail-printing",
+     "body": [
+      {
+       "p": "There is no salon and no appointment. You pick a nail set on a touchscreen, choose the designs, and the machine prints them onto artificial nail tips. The home page shows the machine in five videos, then explains how to use it in three steps."
+      },
+      {
+       "p": "The nails page shows the seven sets, each with a photo of the real 30-piece tray. It also explains how to put them on and take them off. The locations page has the Pacific Werribee address, a link that opens it in Maps, and the rules for using the machine. A shopping centre or salon that wants to host one can email from there."
+      },
+      {
+       "p": "Type the name Jolly Nail Printing into Google and the site comes up first. That is a search for the business name, not for nails in general."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "eyebrow": "/ Google and Maps",
+   "h2": "Local searches in Werribee and Hoppers Crossing",
+   "body": [
+    {
+     "p": "Someone who wants their nails done might type \"press-on nails Hoppers Crossing\", \"nail art Werribee\" or \"nails near me\". Those are my guesses, not figures from Google. Two of them pair a service with a place, so both words belong on your site."
+    },
+    {
+     "p": "Google's help page gives three main factors for local results. Relevance: how well your Business Profile matches the search. Distance: how far your business is from the person searching. Prominence: how well known it is. Google also says you can't request or pay for a better local ranking."
+    },
+    {
+     "source": {
+      "name": "Google Business Profile Help: Tips to improve your local ranking on Google",
+      "url": "https://support.google.com/business/answer/7091?hl=en-AU",
+      "checked": "2026-12-23"
+     }
+    },
+    {
+     "p": "If you drive to customers, your Google profile can have up to 20 service areas, set by city, postcode or other area. Be careful with postcodes here. Hoppers Crossing is 3029, but so are Tarneit and Truganina. Werribee is 3030, and so is Point Cook."
+    },
+    {
+     "source": {
+      "name": "Google Business Profile Help: Manage your service areas for service-area and hybrid businesses",
+      "url": "https://support.google.com/business/answer/9157481?hl=en-AU",
+      "checked": "2026-12-23"
+     }
+    },
+    {
+     "p": "I create or complete that profile for you and link it to the site. If you would rather do it yourself, I wrote a guide to <a href=\"/guides/get-your-business-on-google-maps\">getting your business on Google Maps</a>."
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "eyebrow": "/ From a distance",
+   "h2": "How I build your site from Switzerland",
+   "steps": [
+    {
+     "h": "Start with your address or your suburbs",
+     "p": "Send it on WhatsApp, or call me. Then I need your services, your opening hours and some photos."
+    },
+    {
+     "h": "The preview arrives as a link",
+     "p": "I design the site with your photos and colours before I send it. You have not paid anything."
+    },
+    {
+     "h": "Hunt for mistakes",
+     "p": "Open it on your phone. Check the suburb, then tap the map link and see where it lands. Send me the list and I adjust the site until you love it."
+    },
+    {
+     "h": "Pay once, then it goes online",
+     "p": "One payment. I put the site on your own domain and link your Google Business Profile to it."
+    }
+   ],
+   "after": [
+    {
+     "p": "A custom small business website is $500 AUD in general. You pay once, with no monthly fees. You only pay if you love it. If you don't, you owe nothing. First chat to live site: usually less than 48 hours."
+    }
+   ]
+  }
+ ],
+ "faq_heading": "Questions from Werribee and Hoppers Crossing",
+ "faqs": [
+  {
+   "q": "Can you come to my shop in Werribee?",
+   "a": "No, I'm in Switzerland. Reach me by phone, WhatsApp or video call, seven days a week. The number is Australian: +61 488 894 068."
+  },
+  {
+   "q": "My shop is in Pacific Werribee. Which suburb goes on my website?",
+   "a": "Hoppers Crossing, with the postcode 3029. Keep the centre's name beside it, as Jolly Nail Printing does."
+  },
+  {
+   "q": "Do I need one page for Werribee and one for Hoppers Crossing?",
+   "a": "Not if you have one shop. If you travel, a page for each makes sense once you have different jobs to show in each."
+  },
+  {
+   "q": "When will my Werribee business show up on Google?",
+   "a": "I don't know the day, and I don't promise a position. The titles, descriptions and page structure are part of every site I build. I wrote a separate guide on <a href=\"/guides/how-long-to-appear-on-google\">how long it takes to appear on Google</a>."
+  },
+  {
+   "q": "Do you build websites for salons in Hoppers Crossing?",
+   "a": "Yes. For a salon I would start with treatments, prices and how to book. Jolly Nail Printing takes no bookings, so its site has no booking page. You can see examples under <a href=\"/beauty-salon-websites\">beauty salon websites</a>."
+  }
+ ],
+ "cta": {
+  "title": "Tell me where your shop is.<br><em>Or where you drive to.</em>",
+  "lead": "It could be Watton Street, Old Geelong Road or a van in the driveway. Message me with your business name and what you do. The preview costs you nothing."
+ }
+}

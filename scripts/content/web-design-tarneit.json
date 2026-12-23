@@ -1,0 +1,82 @@
+{
+  "type": "location",
+  "path": "/web-design-tarneit",
+  "title": "Web design Tarneit and Truganina | Next Digital Level",
+  "description": "Web design in Tarneit and Truganina, $500 AUD in general. You see the site before you pay. See what I built for Greenedge in Tarneit.",
+  "eyebrow": "/ Tarneit and Truganina",
+  "crumb": "Web design in Tarneit",
+  "h1": "Web design in Tarneit<br><em>and Truganina.</em>",
+  "lead": "I do web design in Tarneit and Truganina, and one of my clients, Greenedge, is a fencing business with a base in Tarneit. I build your site before you pay. If you do not love it, you owe nothing.",
+  "areas": ["Tarneit", "Truganina"],
+  "sections": [
+    {
+      "kind": "text",
+      "eyebrow": "/ The area",
+      "h2": "Tarneit and Truganina share a postcode",
+      "body": [
+        {"p": "Write 3029 on your website and you could be in Tarneit, Truganina or Hoppers Crossing. So I put the suburb's name on the site too. Tarneit and Truganina are neighbours in Melbourne's west, with Skeleton Creek and Boundary Road between them."},
+        {"p": "Tarneit also borders Werribee, Wyndham Vale and Mount Cottrell. Truganina borders Williams Landing, Laverton North, Derrimut, Ravenhall and Deanside. If you drive to any of them for work, list them. There is a separate page on <a href=\"/web-design-werribee\">web design in Werribee and Hoppers Crossing</a>."}
+      ]
+    },
+    {
+      "kind": "clients",
+      "eyebrow": "/ Two local examples",
+      "h2": "A fencing business and a party shop",
+      "items": [
+        {
+          "slug": "greenedge-fencing",
+          "body": [
+            {"p": "Greenedge works from two bases, Tarneit and Epping. Its site has 19 pages. Each of the seven services has one, from Colorbond fencing to concrete driveways. So do Tarneit and Truganina, and both of those pages answer four questions and have a quote form."},
+            {"p": "The Tarneit page shows a finished backyard with a slat fence, a planter box and synthetic grass. If you ask for a quote from the slat fencing page, the form already has that service selected. The button opens WhatsApp with your details filled in, and you press send."}
+          ]
+        },
+        {
+          "slug": "all-in-1-party-world",
+          "body": [
+            {"p": "This is a sample home page I made for a party shop in Truganina. The shop already sells online, so the product links go to its existing store."},
+            {"p": "People also need to find the shop. The page has its address, the hours for all seven days, a map and a directions button. Near the top, it tells you to call first to check a product is available."}
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "eyebrow": "/ Google and Maps",
+      "h2": "What someone in Tarneit might search for",
+      "body": [
+        {"p": "If your fence is leaning, you might type \"Colorbond fencing Tarneit\". For a birthday, it could be \"balloons Truganina\" or \"party shop near me\". I made these up, so check them against what your own customers say. Put the thing you sell and the suburb on the page."},
+        {"p": "For local results, Google's help page names relevance, distance and prominence as the main factors. In plain words: does your Business Profile match the search, how far away are you, and how well known are you? Google also says you cannot pay for a better local ranking."},
+        {"source": {"name": "Google Business Profile Help: Tips to improve your local ranking on Google", "url": "https://support.google.com/business/answer/7091?hl=en-AU", "checked": "2026-12-23"}},
+        {"p": "A shop that serves customers at its address can show it on Google. If you only go to customers, as a fencer does, Google says to take the address off your profile. You list service areas instead, up to 20, by city, postcode or other area. You get one profile for the whole area. If you enter 3029, remember that Hoppers Crossing has that postcode too."},
+        {"source": {"name": "Google Business Profile Help: Manage your service areas for service-area and hybrid businesses", "url": "https://support.google.com/business/answer/9157481?hl=en-AU", "checked": "2026-12-23"}}
+      ]
+    },
+    {
+      "kind": "steps",
+      "eyebrow": "/ Working together",
+      "h2": "How your Tarneit or Truganina site gets built",
+      "steps": [
+        {"h": "Services, photos, suburbs", "p": "Send them on WhatsApp. For a shop, add the address and hours."},
+        {"h": "Wait for my link", "p": "It opens a preview in your colours, with your photos and words. You have not paid at this point."},
+        {"h": "Try it on your phone", "p": "Tap the call button. Read the suburb list. Is Truganina on it? Tell me what to change. I adjust it until you love it."},
+        {"h": "Pay, then go live", "p": "You make one payment. Your site goes live on your domain, and I connect your Google Business Profile to it. All four steps usually take less than 48 hours."}
+      ],
+      "after": [
+        {"p": "A custom site for a small business is $500 AUD in general. There are no monthly fees. More pages can change the scope: Greenedge has 19, the party shop sample has one."},
+        {"p": "For more on your trade, see <a href=\"/landscaping-lawn-care-websites\">websites for landscapers and lawn care</a> and <a href=\"/wedding-event-websites\">websites for weddings, events and party hire</a>."}
+      ]
+    }
+  ],
+  "faq_heading": "Questions from Tarneit and Truganina",
+  "faqs": [
+    {"q": "Do you have an office in Tarneit?", "a": "No, I work from Switzerland. Phone, WhatsApp and video calls all work, seven days a week."},
+    {"q": "Do I need separate pages for Tarneit and Truganina?", "a": "Only if you work in both and have something different to say about each. If people come to your shop, one page can cover it."},
+    {"q": "My Truganina address is in the City of Melton. Does that matter for the website?", "a": "No. Write Truganina 3029. The suburb is split at Boundary Road, with Melton to the north and Wyndham to the south, but the name and postcode are the same."},
+    {"q": "Can I have a Google profile for each suburb I work in?", "a": "No, not from one base. If you travel to customers, Google allows one profile for the whole area. On your website, you can have a page for each suburb."},
+    {"q": "I get my jobs through neighbours and local groups. Is a website worth it?", "a": "Not always. If those jobs keep you booked out, you can leave it for now. I wrote a guide on this: <a href=\"/guides/do-tradies-need-a-website\">do tradies need a website</a>."}
+  ],
+  "cta": {
+    "title": "Which side of Boundary Road?<br><em>Or do you work on both?</em>",
+    "lead": "Message me with your trade or your shop, and the suburbs you want on the site. You can look at it before you pay."
+  }
+}

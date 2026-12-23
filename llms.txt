@@ -27,6 +27,7 @@ Next Digital Level (https://nextdigitalevel.com/) builds custom websites for Aus
 - [Privacy policy](https://nextdigitalevel.com/privacy)
 - [Guides](https://nextdigitalevel.com/guides/)
 - [Industries](https://nextdigitalevel.com/industries)
+- [Locations](https://nextdigitalevel.com/locations)
 
 ## Industries
 
@@ -44,9 +45,16 @@ Next Digital Level (https://nextdigitalevel.com/) builds custom websites for Aus
 
 ## Locations
 
+- [Albury](https://nextdigitalevel.com/web-design-albury)
+- [Altona](https://nextdigitalevel.com/web-design-altona)
 - [Gold Coast](https://nextdigitalevel.com/web-design-gold-coast)
+- [Web design in Macarthur](https://nextdigitalevel.com/web-design-macarthur)
 - [Web design Melbourne](https://nextdigitalevel.com/web-design-melbourne)
+- [Noosa](https://nextdigitalevel.com/web-design-noosa)
 - [Sydney](https://nextdigitalevel.com/web-design-sydney)
+- [Web design in Tarneit](https://nextdigitalevel.com/web-design-tarneit)
+- [Werribee](https://nextdigitalevel.com/web-design-werribee)
+- [Western Sydney](https://nextdigitalevel.com/web-design-western-sydney)
 
 ## Guides
 
