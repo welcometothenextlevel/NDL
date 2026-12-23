@@ -243,6 +243,8 @@
     });
     let paused = false, dragging = false, pressed = false, visible = false, raf = 0, last = 0, pressX = 0, pressScroll = 0, touchTimer = 0;
     const half = () => rail.scrollWidth / 2;
+    // start part-way through a card so both edges of the screen show cards from the first frame
+    if (view.hasAttribute('data-start-mid')) view.scrollLeft = view._pos = Math.round(rail.firstElementChild.offsetWidth * 0.55);
     function tick(now) {
       raf = 0;
       const dt = last ? Math.min(now - last, 50) : 16.7; last = now;

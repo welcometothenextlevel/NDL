@@ -176,8 +176,9 @@
 .greviews__g { width: 34px; height: 34px; }
 .greviews__arrow { width: 18px; height: 18px; transition: transform 0.25s; }
 .greviews__all:hover .greviews__arrow { transform: translateX(3px); }
-.greviews__view { margin-top: clamp(28px, 4vw, 48px); padding-inline: max(20px, calc((100vw - 1152px) / 2)); scroll-padding-inline: 20px; }
-.greviews__rail { gap: 16px; padding-block: 6px 18px; }
+/* edge to edge: the strip starts part-way through a card, so there is never an empty margin */
+.greviews__view { margin-top: clamp(28px, 4vw, 48px); }
+.greviews__rail { gap: 16px; padding: 6px 16px 18px 0; }
 .gcard { flex: none; display: flex; flex-direction: column; gap: 12px; width: clamp(286px, 27vw, 372px); padding: 20px 20px 18px; border: 1px solid #dadce0; border-radius: 12px; background: #fff; color: #3c4043; font-family: Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 0.94rem; line-height: 1.5; text-decoration: none; box-shadow: 0 1px 2px rgba(60, 64, 67, 0.1); transition: box-shadow 0.25s, transform 0.25s; -webkit-user-drag: none; }
 .gcard:hover { box-shadow: 0 1px 3px rgba(60, 64, 67, 0.2), 0 6px 16px rgba(60, 64, 67, 0.14); transform: translateY(-2px); }
 .gcard__top { display: flex; align-items: center; gap: 12px; }
