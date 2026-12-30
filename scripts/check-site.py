@@ -134,8 +134,11 @@ for name in ["us/index.html", "us/privacy.html"]:
         errors.append(f"{name}: must not redirect")
 
 for name in CORE:
-    if 'location.replace("/us/")' not in (ROOT / name).read_text():
+    text = (ROOT / name).read_text()
+    if 'location.replace("/us/")' not in text:
         errors.append(f"{name}: US time-zone redirect missing")
+    if "navigator.webdriver" not in text or "inspection" not in text or "facebookexternalhit" not in text:
+        errors.append(f"{name}: US time-zone redirect must skip crawlers, inspection tools and headless browsers")
 
 home = (ROOT / "index.html").read_text()
 if 'hreflang="en-AU"' not in home or 'hreflang="en-US"' not in home:
