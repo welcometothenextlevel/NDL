@@ -524,7 +524,7 @@ def page(path, title, description, h1_unused, body, schemas, og_title=None):
 <html lang="en-AU"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>(function(){{try{{var z=Intl.DateTimeFormat().resolvedOptions().timeZone||"";if(/^(America|US|Canada)\\/|^Pacific\\/Honolulu$/.test(z)&&!/bot|crawl|spider|slurp|lighthouse|pagespeed|preview/i.test(navigator.userAgent))location.replace("/us/")}}catch(e){{}}}})()</script>
+<script>(function(){{try{{if(navigator.webdriver)return;var ua=navigator.userAgent||"",z=Intl.DateTimeFormat().resolvedOptions().timeZone||"";if(/^(America|US|Canada)\\/|^Pacific\\/Honolulu$/.test(z)&&!/bot|crawl|spider|slurp|lighthouse|pagespeed|preview|inspection|headless|fetcher|archiver|facebookexternalhit|embedly|googleother|google-extended|mediapartners|apis-google|chatgpt-user|perplexity-user|claude-user|anthropic-ai|meta-external|google-read-aloud|google-safety|googleproducer|duplexweb|phantomjs|puppeteer|playwright|selenium|prerender|rendertron/i.test(ua))location.replace("/us/")}}catch(e){{}}}})()</script>
 <meta name="google-site-verification" content="ZLqrqdQvCK86YAMDhUiE_56KqRLGWL5uaHsGxhaV-S4">
 <title>{title}</title>
 <meta name="description" content="{description}">
