@@ -91,6 +91,7 @@
     }).observe(region);
   });
   var WORK = [
+    { name: "Genesis Beauty Lounge", cat: "Beauty salon · Collingwood, VIC", url: "https://genesisbeautylounge.com.au/", img: "genesisbeautylounge", caseUrl: "/work/genesis-beauty-lounge/" },
     { name: "Greenedge Fencing", cat: "Fencing & landscaping · Melbourne", url: "https://greenedgefencing.com.au/", img: "greenedge", caseUrl: "/work/greenedge-fencing/" },
     { name: "Immaculate Pool Services", cat: "Pool heating & equipment · Cobbitty, NSW", url: "https://immaculatepoolservices.com.au/", img: "immaculatepool", caseUrl: "/work/immaculate-pool-services/" },
     { name: "Bluetech Sanitaire", cat: "Plumbing · Prilly, Switzerland", url: "https://bluetech-sarl.com/", img: "bluetech", caseUrl: "/work/bluetech-sanitaire/" },

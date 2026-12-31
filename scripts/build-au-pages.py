@@ -57,6 +57,18 @@ BUSINESS = {
 
 CLIENTS = [
     {
+        "slug": "genesis-beauty-lounge",
+        "name": "Genesis Beauty Lounge",
+        "full": "Genesis Beauty Lounge",
+        "img": "genesisbeautylounge",
+        "url": "https://genesisbeautylounge.com.au/",
+        "industry": "Beauty salon",
+        "location": "Collingwood, Melbourne",
+        "city": "melbourne",
+        "sector": "beauty",
+        "au": True,
+    },
+    {
         "slug": "greenedge-fencing",
         "name": "Greenedge Fencing",
         "full": "Greenedge Fencing & Landscaping",
@@ -821,6 +833,7 @@ CASE_LINKS = {
     "noosa-food-and-coffee": ["/cafe-hospitality-websites", "/online-shop-websites", "/web-design-noosa"],
     "care-united-group": ["/ndis-provider-websites", "/web-design-western-sydney", "/web-design-sydney"],
     "my-massage-guy": ["/massage-therapist-websites", "/web-design-albury"],
+    "genesis-beauty-lounge": ["/beauty-salon-websites", "/web-design-melbourne"],
     "chars-beauty-room": ["/beauty-salon-websites", "/web-design-altona", "/web-design-melbourne"],
     "jolly-nail-printing": ["/beauty-salon-websites", "/web-design-werribee", "/web-design-melbourne"],
     "trident-cross-marine": ["/tradie-websites", "/web-design-gold-coast"],
