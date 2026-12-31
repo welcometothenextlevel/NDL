@@ -1,0 +1,47 @@
+{
+  "type": "case",
+  "slug": "genesis-beauty-lounge",
+  "title": "Genesis Beauty Lounge website: Collingwood salon",
+  "description": "Genesis Beauty Lounge is opening soon at 292 Smith Street, Collingwood. The salon site lists waxing, brows, lashes, hair and beauty, with prices.",
+  "lead": "Genesis Beauty Lounge is a new salon opening soon at 292 Smith Street, Collingwood.",
+  "business": [
+    {
+      "p": "The salon is opening for the first time. The about page says Genesis means beginning. The offer is careful work, a calm room and enough time for each service."
+    },
+    {
+      "p": "The menu covers hair, brows, lashes, facials, massage, waxing, a men's edit and packages. Nails and the Japanese Head Spa are coming soon. Hours are Monday to Friday 10 am to 7 pm, Saturday 9 am to 6 pm, and Sunday 9 am to 3 pm."
+    }
+  ],
+  "needed": [
+    {
+      "p": "A first guest needs to see what is on offer, what it costs, and where the lounge will be, before the doors open. The site had to:"
+    },
+    {
+      "ul": [
+        "Give each service group its own page, with the price list on that page.",
+        "Say clearly that the salon is opening soon at 292 Smith Street, Collingwood.",
+        "Show the hours and a map link for the Smith Street address.",
+        "Offer a first-visit request, without pretending bookings are already open."
+      ]
+    }
+  ],
+  "built": [
+    {
+      "p": "The home page leads with the opening line: waxing, brows, lashes, hair and skin. Nine service tiles sit under that, including nails marked coming soon. I explain this salon layout under <a href=\"/beauty-salon-websites\">beauty salon websites</a>."
+    },
+    {
+      "p": "Hair, brows, lashes, facials, massage, waxing, the men's edit and packages each have a page. Hair lists opening prices, from a $15 fringe trim to full head foils at $179. Lashes include lift, tint, classic, hybrid and volume sets."
+    },
+    {
+      "p": "The waxing page splits women's and men's prices, and lists aftercare such as a V-facial. Facials include HydraFacial and skin needling. Packages have one price each, such as Genesis Full Face at $69 for 60 minutes. The services page gathers the full menu in one place."
+    },
+    {
+      "p": "Book your first visit is the request page. Until a phone number is listed, it says bookings open soon and gives the Smith Street address. The form is already there: name, service, preferred day and a message. When the number is live, Send on WhatsApp opens that request. Other Melbourne work is on <a href=\"/web-design-melbourne\">web design in Melbourne</a>."
+    }
+  ],
+  "live": "Open the services page for the full price list, then the book page to see how a first visit is requested.",
+  "cta": {
+    "title": "Opening a salon, or adding a long menu?<br><em>See it laid out as a website.</em>",
+    "lead": "Send me the service list with prices, the address and the hours. I will build a preview you can open on your phone."
+  }
+}

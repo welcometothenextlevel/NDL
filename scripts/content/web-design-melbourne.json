@@ -2,11 +2,11 @@
   "type": "location",
   "path": "/web-design-melbourne",
   "title": "Web design in Melbourne for small businesses",
-  "description": "Web design in Melbourne for small businesses. See six sites, from Altona Meadows to Epping. $500 AUD in general, and you see yours before you pay.",
+  "description": "Web design in Melbourne for small businesses. See seven sites, from Altona Meadows to Collingwood. $500 AUD in general, and you see yours before you pay.",
   "eyebrow": "/ Melbourne",
   "crumb": "Web design Melbourne",
   "h1": "Web design in Melbourne<br><em>for small businesses.</em>",
-  "lead": "My web design clients in Melbourne are mostly in the west: Altona Meadows, Hoppers Crossing, Tarneit, Truganina and Delahey. You see your finished site before you pay for it.",
+  "lead": "My web design clients in Melbourne include businesses in the west, and a salon opening on Smith Street in Collingwood. You see your finished site before you pay for it.",
   "areas": [
     "Melbourne"
   ],
@@ -17,7 +17,7 @@
       "h2": "\"Melbourne\" does not tell people where you work",
       "body": [
         {
-          "p": "Someone in Tarneit with a broken fence can search for \"fencing Tarneit\". If your site only says \"Melbourne\", they cannot tell whether you would drive out there. You might be based in Epping, on the other side of the city."
+          "p": "Someone in Tarneit with a broken fence can search for \"fencing Tarneit\". If your site only says \"Melbourne\", they cannot tell whether you would drive out there."
         },
         {
           "p": "A postcode is no clearer. Hoppers Crossing, Tarneit and Truganina all share 3029. So I write your suburbs on the site by name, next to the services you do there."
@@ -46,9 +46,17 @@
     {
       "kind": "clients",
       "eyebrow": "/ Melbourne sites",
-      "h2": "Six Melbourne businesses, west and north",
+      "h2": "Seven Melbourne businesses, west, north and Collingwood",
       "intro": "The smallest is one page. The biggest has 19.",
       "items": [
+        {
+          "slug": "genesis-beauty-lounge",
+          "body": [
+            {
+              "p": "Genesis Beauty Lounge is a salon opening soon on Smith Street in Collingwood. The site names the suburb and the hours. Hair, brows, lashes, waxing and the other service groups each have a page with prices."
+            }
+          ]
+        },
         {
           "slug": "chars-beauty-room",
           "body": [
@@ -61,7 +69,7 @@
           "slug": "jolly-nail-printing",
           "body": [
             {
-              "p": "This is a vending machine in Hoppers Crossing that prints press-on nails. Five videos on the home page show it working. A second page has the seven nail sets. The third says where to find it inside Pacific Werribee and lists the rules. Venues that want one can email from there."
+              "p": "This is a vending machine in Hoppers Crossing that prints press-on nails. Five videos on the home page show it working. A second page has the seven nail sets. The third says where to find it inside Pacific Werribee and lists the rules."
             }
           ]
         },
@@ -69,7 +77,7 @@
           "slug": "greenedge-fencing",
           "body": [
             {
-              "p": "Greenedge has two bases, Tarneit in the west and Epping in the north. Both have a page, and so do four other suburbs and all seven services. The Epping page explains how a shared fence gets replaced. You can call from every page."
+              "p": "Greenedge has two bases, Tarneit in the west and Epping in the north. Both have a page, and so do four other suburbs and all seven services. You can call from every page."
             }
           ]
         },
@@ -77,7 +85,7 @@
           "slug": "talofa-support-services",
           "body": [
             {
-              "p": "Talofa works in the north and west, and says support is available across greater Melbourne. Its five pages include NDIS support and in-home aged care with Trilogy Care. The enquiry form has a choice for participants, one for family and carers, and one for support coordinators."
+              "p": "Talofa works in the north and west, and says support is available across greater Melbourne. Its five pages include NDIS support and in-home aged care with Trilogy Care. The enquiry form has a choice for participants, family and support coordinators."
             }
           ]
         },
@@ -85,7 +93,7 @@
           "slug": "just-quality-lawn-care",
           "body": [
             {
-              "p": "Everything is on one page. The main heading names Delahey and western Melbourne. Below it are seven services with a photo each, from lawn mowing to rubbish removal. It gives the hours too, Monday to Saturday. On a phone, a \"Call Now\" bar stays in view as you scroll."
+              "p": "Everything is on one page. The main heading names Delahey and western Melbourne. Below it are seven services with a photo each, from lawn mowing to rubbish removal. Hours are Monday to Saturday. On a phone, a \"Call Now\" bar stays in view."
             }
           ]
         },
@@ -93,7 +101,7 @@
           "slug": "all-in-1-party-world",
           "body": [
             {
-              "p": "This one is a sample redesign of a Truganina party shop's home page. It shows 12 products with prices, and you can filter for balloons, decorations or gifts. To buy, you go through to the shop's existing online store. The address, opening hours and a map are further down."
+              "p": "This one is a sample redesign of a Truganina party shop's home page. It shows 12 products with prices, and you can filter for balloons, decorations or gifts. Buying goes through the shop's existing online store."
             }
           ]
         }
@@ -143,7 +151,7 @@
     },
     {
       "q": "Do you only build for the western suburbs?",
-      "a": "No. Greenedge also has a base in Epping, and I can build for a business anywhere in Melbourne."
+      "a": "No. Greenedge has a base in Epping, Genesis Beauty Lounge is opening in Collingwood, and I can build anywhere in Melbourne."
     },
     {
       "q": "I work in ten suburbs. Do I need ten pages?",

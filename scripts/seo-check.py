@@ -34,11 +34,11 @@ REQUIRED = {
 # The real clients each page is built around (the brief). A page must show every one of them.
 CLIENTS_FOR = {
     "/tradie-websites": ["greenedge-fencing", "immaculate-pool-services", "trident-cross-marine", "just-quality-lawn-care"],
-    "/beauty-salon-websites": ["chars-beauty-room", "jolly-nail-printing", "mama-africa-beauty"],
+    "/beauty-salon-websites": ["genesis-beauty-lounge", "chars-beauty-room", "jolly-nail-printing", "mama-africa-beauty"],
     "/ndis-provider-websites": ["care-united-group", "talofa-support-services"],
     "/cafe-hospitality-websites": ["noosa-food-and-coffee"],
     "/cleaning-business-websites": ["ej-carpet-cleaning"],
-    "/web-design-melbourne": ["chars-beauty-room", "jolly-nail-printing", "greenedge-fencing", "talofa-support-services", "just-quality-lawn-care", "all-in-1-party-world"],
+    "/web-design-melbourne": ["genesis-beauty-lounge", "chars-beauty-room", "jolly-nail-printing", "greenedge-fencing", "talofa-support-services", "just-quality-lawn-care", "all-in-1-party-world"],
     "/web-design-sydney": ["care-united-group", "ej-carpet-cleaning", "immaculate-pool-services"],
     "/web-design-gold-coast": ["trident-cross-marine"],
     "/web-design-werribee": ["jolly-nail-printing"],
