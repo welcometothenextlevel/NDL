@@ -90,9 +90,10 @@
       visible = entries[0].isIntersecting; if (visible) start(); else stop();
     }).observe(region);
   });
+  // Greenedge stays first in the homepage work list.
   var WORK = [
-    { name: "Genesis Beauty Lounge", cat: "Beauty salon · Collingwood, VIC", url: "https://genesisbeautylounge.com.au/", img: "genesisbeautylounge", caseUrl: "/work/genesis-beauty-lounge/" },
     { name: "Greenedge Fencing", cat: "Fencing & landscaping · Melbourne", url: "https://greenedgefencing.com.au/", img: "greenedge", caseUrl: "/work/greenedge-fencing/" },
+    { name: "Genesis Beauty Lounge", cat: "Beauty salon · Collingwood, VIC", url: "https://genesisbeautylounge.com.au/", img: "genesisbeautylounge", caseUrl: "/work/genesis-beauty-lounge/" },
     { name: "Immaculate Pool Services", cat: "Pool heating & equipment · Cobbitty, NSW", url: "https://immaculatepoolservices.com.au/", img: "immaculatepool", caseUrl: "/work/immaculate-pool-services/" },
     { name: "Bluetech Sanitaire", cat: "Plumbing · Prilly, Switzerland", url: "https://bluetech-sarl.com/", img: "bluetech", caseUrl: "/work/bluetech-sanitaire/" },
     { name: "Noosa Food & Coffee Co", cat: "Roasted coffee & raw honey · Noosa, QLD", url: "https://noosafoodandcoffeeco.com.au/", img: "noosa", caseUrl: "/work/noosa-food-and-coffee/" },
