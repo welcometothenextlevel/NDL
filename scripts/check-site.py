@@ -100,6 +100,8 @@ for p in ROOT.glob("*.html"):
         if "/website-design" not in t or "noindex" not in t:
             errors.append("websites.html: should redirect to /website-design")
         continue
+    if p.name.startswith("openai-business-profile-") and p.name.endswith(".html"):
+        continue
     if "noindex" not in t or "location.replace" not in t:
         errors.append(f"{p.name}: should be a noindex redirect stub")
 
@@ -166,13 +168,20 @@ try:
         "https://nextdigitalevel.com/reviews",
         "https://nextdigitalevel.com/privacy",
         "https://nextdigitalevel.com/us/",
-        "https://nextdigitalevel.com/us/privacy",
         "https://nextdigitalevel.com/website-design",
         "https://nextdigitalevel.com/about",
     ]
     for loc in needed:
         if loc not in locs:
             errors.append(f"sitemap.xml: missing {loc}")
+    if "https://nextdigitalevel.com/us/privacy" in locs:
+        errors.append("sitemap.xml: /us/privacy is noindex and must not be listed")
+    for loc in locs:
+        path = loc.replace("https://nextdigitalevel.com", "") or "/"
+        rel = GEN.rel_for(path) if path != "/" else "index.html"
+        page = ROOT / rel
+        if page.is_file() and re.search(r'<meta name="robots" content="[^"]*noindex', page.read_text()):
+            errors.append(f"sitemap.xml: {loc} is noindex")
     if len(locs) < 30:
         errors.append(f"sitemap.xml: expected the full AU set, found {len(locs)}")
 except ET.ParseError as exc:

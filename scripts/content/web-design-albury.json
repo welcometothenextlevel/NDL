@@ -1,21 +1,22 @@
 {
   "type": "location",
   "path": "/web-design-albury",
-  "title": "Web design in Albury and Wodonga | Next Digital Level",
-  "description": "Web design for small businesses in Albury and Wodonga. See your site before you pay. My client here is My Massage Guy, a massage practice in Glenroy.",
-  "eyebrow": "/ Albury and Wodonga",
-  "crumb": "Albury",
-  "h1": "Web design in Albury<br><em>and Wodonga.</em>",
-  "lead": "I'm Amin. I build websites for small businesses in Albury and Wodonga, and one of them belongs to a massage therapist in Glenroy. You see your site finished before you pay for it.",
-  "areas": ["Albury", "Wodonga"],
+  "title": "Albury web design and Wodonga | Next Digital Level",
+  "description": "Albury web design for small businesses on both sides of the Murray. See My Massage Guy in Glenroy. $500 AUD in general, built before you pay.",
+  "eyebrow": "/ Albury web design",
+  "crumb": "Albury web design",
+  "h1": "Albury web design<br><em>and Wodonga websites.</em>",
+  "lead": "I do Albury web design for small businesses in Albury and Wodonga. My client here is My Massage Guy, a massage practice in Glenroy. You see your site finished before you pay for it.",
+  "areas": ["Albury", "Wodonga", "Lavington", "Thurgoona", "Glenroy"],
   "sections": [
     {
       "kind": "text",
       "eyebrow": "/ The area",
-      "h2": "Do you work on both sides of the river?",
+      "h2": "Name both sides of the river, then the suburbs",
       "body": [
-        {"p": "Albury is in New South Wales, on the north side of the Murray. Wodonga is in Victoria, on the south side. If you cover both, write both names on your site. \"Albury\" alone doesn't tell someone in Wodonga that you cross the river."},
-        {"p": "Then add suburbs, but only the ones you go to. Lavington is Albury's largest, north of the CBD, with Thurgoona to its east. The City of Albury also takes in Glenroy, Springdale Heights, Hamilton Valley, and East, North, South and West Albury. Over the river, West Wodonga, Bandiana, Baranduda and Leneva are in the City of Wodonga."}
+        {"p": "Albury is in New South Wales, on the north side of the Murray. Wodonga is in Victoria, on the south side. If you cover both, write both names on your site. \"Albury\" alone does not tell someone in Wodonga that you cross the river."},
+        {"p": "Then add suburbs, but only the ones you go to. Lavington is Albury's largest, north of the CBD, with Thurgoona to its east. The City of Albury also takes in Glenroy, Springdale Heights, Hamilton Valley, and East, North, South and West Albury. Over the river, West Wodonga, Bandiana, Baranduda and Leneva are in the City of Wodonga."},
+        {"p": "Massage, trades, clinics and shops all work across this border. A site that only says \"Albury\" leaves Wodonga customers guessing."}
       ]
     },
     {
@@ -28,7 +29,7 @@
           "body": [
             {"p": "You can go to Troy's clinic in Glenroy, or he comes to you with the table. His home page lists where he goes on both sides of the border. Lavington and Thurgoona are on it, and so are Wodonga and Baranduda. The price is the same either way, and the page says so."},
             {"p": "There are five pages: the home page, then one each for remedial massage, relaxation massage, sports taping and dry needling. People call, text or use WhatsApp. The form asks where you want the massage, then opens your email app with a message ready to send."},
-            {"p": "After launch, service pages for Albury were added, and dry needling joined the list of services. The business was listed on Bing Places too, with its pages submitted to Bing."}
+            {"p": "After launch, service pages for Albury were added, and dry needling joined the list of services. Open the <a href=\"/work/my-massage-guy/\">My Massage Guy case study</a>."}
           ]
         }
       ]
@@ -38,8 +39,8 @@
       "eyebrow": "/ Google and Maps",
       "h2": "What people type, and what Google looks at",
       "body": [
-        {"p": "Someone with a sore back might type \"remedial massage Albury\", \"mobile massage Wodonga\" or \"massage near me\". Those are guesses of mine, not search data. Troy's page titles also pair a service with the city: \"Sports Taping Albury\"."},
-        {"p": "Google says local results are mainly based on relevance, distance and prominence. So it weighs how closely your Business Profile fits the search, how far off you are and how well known you are. It also says nobody can pay for a better local ranking."},
+        {"p": "Someone with a sore back might type \"remedial massage Albury\" or \"mobile massage Wodonga\". Those are guesses of mine, not search data. Troy's titles pair a service with the city."},
+        {"p": "Google says local results are mainly based on relevance, distance and prominence. It also says nobody can pay for a better local ranking."},
         {"source": {"name": "Google Business Profile Help: Tips to improve your local ranking on Google", "url": "https://support.google.com/business/answer/7091?hl=en-AU", "checked": "2026-12-23"}},
         {"p": "If you travel, Google lets you set up to 20 service areas on the profile. They can be cities, postcodes or other areas. Postcode 2640 covers central Albury, Glenroy and Thurgoona, but not Lavington, which is 2641. Wodonga and West Wodonga are 3690."},
         {"source": {"name": "Google Business Profile Help: Manage your service areas", "url": "https://support.google.com/business/answer/9157481?hl=en-AU", "checked": "2026-12-23"}},
@@ -54,11 +55,11 @@
       "steps": [
         {"h": "Clinic, van or both?", "p": "Tell me on WhatsApp or on a call if customers come to you or you go to them. I also need your services, your photos and the towns you cover."},
         {"h": "Open the preview", "p": "I send it as a link. Your photos, colours and towns are already on it, and you have paid nothing."},
-        {"h": "Check the towns first", "p": "Read it on your phone. Have I left out Baranduda, or put in a suburb you never go to? Check the prices and phone number too. I make your changes until you love it."},
+        {"h": "Check the towns first", "p": "Read it on your phone. Have I left out Baranduda, or put in a suburb you never go to? I make your changes until you love it."},
         {"h": "Then it goes live", "p": "You make one payment. Your domain opens the new site, and I link it to your Google Business Profile."}
       ],
       "after": [
-        {"p": "A custom small business website is $500 AUD in general, paid once. There are no monthly fees. You only pay if you love it, and otherwise you owe nothing. It is usually less than 48 hours from first chat to live site. Bookings or a long list of towns can change the scope. See my guide to <a href=\"/website-cost-australia\">website costs in Australia</a>."}
+        {"p": "A custom small business website is $500 AUD in general, paid once. I write the pages, set the Google search basics, and link your Google Business Profile. There are no monthly fees. You only pay if you love it. See <a href=\"/website-cost-australia\">website costs in Australia</a>."}
       ]
     }
   ],
@@ -66,9 +67,10 @@
   "faqs": [
     {"q": "Can you meet me in Albury or Wodonga?", "a": "No. The studio is Swiss, so it is WhatsApp, a video call or the phone: +61 488 894 068, seven days a week."},
     {"q": "Do I need one website for Albury and another for Wodonga?", "a": "No. One site can name both cities and the suburbs you cover. Add a Wodonga page if you have something different to say there."},
+    {"q": "Do you offer Albury SEO services as a separate job?", "a": "No. The build includes titles, descriptions and your Google Business Profile linked to the site. I do not sell a ranking package, and I promise no position on Google."},
+    {"q": "Do you write the words, or do I need a copywriter in Albury?", "a": "I write the pages from what you tell me: services, prices, towns and photos. You correct anything that is wrong on the preview, before you pay."},
     {"q": "I have a clinic and I also do home visits. Can Google show both?", "a": "Yes, if you have permanent signs at the clinic. Google's help pages call that a hybrid business: the profile can show your address and a service area. Without signs, you go on Google as a service-area business."},
-    {"q": "How long before my Albury business shows up on Google?", "a": "I don't know, and I won't promise you a date or a position. What Google itself says is in my guide on <a href=\"/guides/how-long-to-appear-on-google\">how long it takes to appear on Google</a>."},
-    {"q": "Do you only build massage websites around here?", "a": "No. Troy is my one Albury client so far, but I have also built sites for a fencer in Tarneit and a carpet cleaner around Liverpool. If you do massage, read about <a href=\"/massage-therapist-websites\">massage therapist websites</a>."}
+    {"q": "How long before my Albury business shows up on Google?", "a": "I do not know, and I will not promise you a date or a position. What Google itself says is in my guide on <a href=\"/guides/how-long-to-appear-on-google\">how long it takes to appear on Google</a>."}
   ],
   "cta": {
     "title": "Albury, Wodonga or both?<br><em>Tell me where you work.</em>",

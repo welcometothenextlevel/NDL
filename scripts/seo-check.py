@@ -403,6 +403,12 @@ def site_checks(specs):
     locs = [el.text for el in tree.findall("sm:url/sm:loc", ns)]
     if sorted(locs) != sorted(B.SITE + p for p in paths):
         err.append("sitemap.xml does not list exactly the site's pages")
+    if B.SITE + "/us/privacy" in locs:
+        err.append("sitemap.xml lists /us/privacy, which is noindex")
+    for p in paths:
+        f = ROOT / B.rel_for(p)
+        if f.is_file() and re.search(r'<meta name="robots" content="[^"]*noindex', f.read_text(encoding="utf-8")):
+            err.append(f"sitemap.xml lists noindex page {p}")
     for d in [el.text for el in tree.findall("sm:url/sm:lastmod", ns)]:
         if not re.fullmatch(r"\d{4}-\d\d-\d\d", d or "") or d > B.TODAY:
             err.append(f"sitemap.xml: bad lastmod {d}")

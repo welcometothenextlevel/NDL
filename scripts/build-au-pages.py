@@ -681,6 +681,18 @@ def build_core():
         "", body, schemas, "Website design for Australian small businesses"))
 
     # about
+    about_faqs = [
+        ("Who will I talk to?",
+         "Amin Hamdi, founder of Next Digital Level. There is no salesperson and no middleman. You deal with him from the first message to launch day."),
+        ("Where is the studio?",
+         "The studio is Swiss. Most clients are in Australia. Everything happens by phone, WhatsApp or video call. The Australian number is +61 488 894 068."),
+        ("Do I pay before I see the website?",
+         "No. Amin builds the site first and sends the link. A custom small-business website is $500 AUD in general. You pay once, and only if you love it."),
+        ("Who is this for?",
+         "Owners who want a site that names the job and the suburb, then makes it easy to call. That includes trades, salons, care providers, cafes, cleaners and shops."),
+        ("Can I see sites you have already built?",
+         "Yes. Open the live client sites from the work section, or read a case study such as Greenedge Fencing in Tarneit or My Massage Guy in Albury."),
+    ]
     body = hero(
         "/ About",
         "A Swiss studio.<br><em>Australian small businesses.</em>",
@@ -693,7 +705,7 @@ def build_core():
 <span class="eyebrow">/ The studio</span>
 <h2 class="t-display-lg">One person to talk to.</h2>
 <p class="t-body-lg">Amin has built websites for small businesses for 5 years, in Australia and in Switzerland. His clients include fencers, pool technicians, beauty studios, NDIS providers and a coffee roaster in Noosa.</p>
-<p class="t-body">No salesperson, no middleman. Everything happens by phone, WhatsApp or video call, at a time that suits you. The Australian number is +61 488 894 068.</p>
+<p class="t-body">No salesperson, no middleman. Everything happens by phone, WhatsApp or video call, at a time that suits you. The Australian number is +61 488 894 068. Email is contact@nextdigitalevel.com. He answers in English or French, seven days a week.</p>
 <div class="founder">
 <span class="founder__mono founder__mono--photo" aria-hidden="true"><img class="founder__img" src="/images/amin.jpg" alt="" width="160" height="160" loading="lazy" decoding="async" onerror="this.remove()">AH</span>
 <div class="founder__id"><b>Amin Hamdi</b><span>Founder · Switzerland</span></div>
@@ -710,23 +722,44 @@ def build_core():
 </div>
 </div></section>
 <section class="section section--soft"><div class="container">
+<div class="sec-head reveal"><span class="eyebrow">/ The story</span><h2 class="t-display-lg">Why the site is built<br><em>before anyone pays.</em></h2></div>
+<div class="prose">
+<p class="t-body">Amin started Next Digital Level to build websites for small businesses. The public site now speaks to Australian owners: tradies, salons, NDIS providers, cafes, cleaners and shops. The studio is still Swiss. The work is remote. You do not need to sit in a meeting room to get a site.</p>
+<p class="t-body">The offer is simple because the risk sits with the studio. Amin builds the website first. You open it on your phone. If you love it, you pay once. If you do not, you owe nothing. A custom small business website is $500 AUD in general. There are no monthly fees from him. Hosting and the secure connection are included. You own the domain and the code as well as the site.</p>
+<p class="t-body">He writes the pages from what you send: services, suburbs, prices if you want them shown, and photos from your phone. Each page gets a title and description. The Google Business Profile is created or completed, then linked to the site. Small changes after launch, such as a new photo or price, are agreed on the call.</p>
+</div>
+</div></section>
+<section class="section"><div class="container">
 <div class="sec-head reveal"><span class="eyebrow">/ How it works</span><h2 class="t-display-lg">Built first.<br><em>Paid only if you love it.</em></h2></div>
 <div class="grid grid--3 stagger">
-<article class="card"><span class="card__num">01</span><h3 class="t-display-sm">Your site, built for free</h3><p class="t-body">Send your business name and a few photos. I build the website and send you the link. You have paid nothing so far.</p></article>
-<article class="card"><span class="card__num">02</span><h3 class="t-display-sm">We fine-tune it together</h3><p class="t-body">A short call to make it yours: a line to sharpen, a photo to swap, a colour to adjust.</p></article>
-<article class="card"><span class="card__num">03</span><h3 class="t-display-sm">Live, and found on Google</h3><p class="t-body">The site goes live on your own domain, linked to your Google Business Profile. You pay once, only if you love it.</p></article>
+<article class="card"><span class="card__num">01</span><h3 class="t-display-sm">Your site, built first</h3><p class="t-body">Send your business name, services, suburbs and a few photos. Amin builds the website and sends you the link. You have paid nothing so far.</p></article>
+<article class="card"><span class="card__num">02</span><h3 class="t-display-sm">You check it on your phone</h3><p class="t-body">Read the towns, tap the call button, and say what to change: a line, a photo, a colour. He adjusts it until you love it.</p></article>
+<article class="card"><span class="card__num">03</span><h3 class="t-display-sm">Live on your domain</h3><p class="t-body">The site goes live on your own domain, linked to your Google Business Profile. You pay once, only if you love it. From first chat to live site usually takes less than 48 hours.</p></article>
 </div>
-<p class="t-body lf-links" style="margin-top:28px">{inline('See <a href="/reviews">Google reviews</a>, <a href="/#work">live client sites</a> and the <a href="/website-design">website design service</a>. I also write <a href="/guides/">plain guides</a> for owners who want to understand Google, domains and website costs before they spend anything.', "/about")}</p>
+<p class="t-body" style="margin-top:28px">A bigger job can change the scope: a long catalogue, bookings, or many suburb pages. Ask in the first chat. The <a href="/website-cost-australia">website cost guide</a> sets out the $500 AUD general price and what can change it. The <a href="/website-design">website design page</a> lists what is included.</p>
 </div></section>
+<section class="section section--soft"><div class="container">
+<div class="sec-head reveal"><span class="eyebrow">/ Who it is for</span><h2 class="t-display-lg">Australian small businesses<br><em>that live on local clients.</em></h2></div>
+<div class="prose">
+<p class="t-body">The work is for owners who want a site that names the job and the suburb, then makes it easy to call. Location pages cover places where a client site is already live, including <a href="/web-design-melbourne">Melbourne</a>, <a href="/web-design-sydney">Sydney</a>, <a href="/web-design-tarneit">Tarneit and Truganina</a> and <a href="/web-design-albury">Albury and Wodonga</a>. Industry pages include <a href="/tradie-websites">tradies</a>, <a href="/landscaping-lawn-care-websites">landscaping and lawn care</a>, <a href="/beauty-salon-websites">beauty salons</a> and <a href="/ndis-provider-websites">NDIS providers</a>. The full lists are on <a href="/locations">locations</a> and <a href="/industries">industries</a>.</p>
+<p class="t-body">Open the work itself before you message. <a href="/work/greenedge-fencing/">Greenedge Fencing</a> has 19 pages from bases in Tarneit and Epping. <a href="/work/my-massage-guy/">My Massage Guy</a> is a one-person practice in Glenroy, near Albury. <a href="/work/just-quality-lawn-care/">Just Quality Lawn Care</a> fits seven garden services on one page. <a href="/work/jolly-nail-printing/">Jolly Nail Printing</a> explains a self-serve nail machine in Hoppers Crossing. All twenty-one live sites are linked from <a href="/#work">the work section</a>.</p>
+<p class="t-body lf-links">See <a href="/reviews">Google reviews</a>, the <a href="/website-design">website design service</a> and the <a href="/website-cost-australia">Australian website cost guide</a>. Amin also writes <a href="/guides/">plain guides</a> for owners who want to understand Google, domains and website costs before they spend anything.</p>
+</div>
+</div></section>
+<section class="section"><div class="container"><div class="faq-layout">
+<div class="sec-head reveal"><span class="eyebrow">/ Questions</span><h2 class="t-display-lg">About the studio, answered simply.</h2></div>
+{faq_html(about_faqs)}
+</div></div></section>
 {cta_band("Talk to Amin.<br><em>See your site first.</em>", "Message me on WhatsApp or call. You deal with me directly, and you see your site before you decide anything.")}"""
     schemas = [
         BUSINESS,
         crumbs_ld([("/", "Home"), ("/about", "About")], "/about"),
+        faq_ld(about_faqs),
     ]
     write_page("about.html", page(
         "/about",
         "About Next Digital Level | Websites built before you pay",
-        "Next Digital Level is a Swiss web studio founded by Amin Hamdi. Custom websites for Australian small businesses, built before you pay.",
+        "Amin Hamdi builds custom websites for Australian small businesses. Swiss studio, $500 AUD in general, and you see the site before you pay.",
         "", body, schemas, "About Next Digital Level"))
 
 
@@ -797,7 +830,7 @@ RELATED = {
     "/cleaning-business-websites": ["/web-design-western-sydney", "/web-design-sydney", "/tradie-websites", "/guides/get-your-business-on-google-maps", "/guides/how-long-to-appear-on-google", "/website-cost-australia"],
     "/pool-service-websites": ["/tradie-websites", "/landscaping-lawn-care-websites", "/web-design-macarthur", "/web-design-sydney", "/guides/how-long-to-appear-on-google", "/guides/do-tradies-need-a-website"],
     "/massage-therapist-websites": ["/beauty-salon-websites", "/web-design-albury", "/guides/get-your-business-on-google-maps", "/guides/wix-vs-custom-website", "/website-cost-australia"],
-    "/landscaping-lawn-care-websites": ["/tradie-websites", "/pool-service-websites", "/web-design-tarneit", "/web-design-melbourne", "/guides/do-tradies-need-a-website", "/guides/get-your-business-on-google-maps"],
+    "/landscaping-lawn-care-websites": ["/tradie-websites", "/pool-service-websites", "/web-design-tarneit", "/web-design-melbourne", "/website-cost-australia", "/about", "/guides/do-tradies-need-a-website"],
     "/online-shop-websites": ["/cafe-hospitality-websites", "/web-design-noosa", "/guides/google-shopping-free-listings-australia", "/guides/wix-vs-custom-website", "/website-cost-australia"],
     "/migration-agent-websites": ["/ndis-provider-websites", "/website-design", "/guides/questions-to-ask-a-web-designer", "/guides/register-com-au-domain", "/website-cost-australia"],
     "/wedding-event-websites": ["/web-design-tarneit", "/beauty-salon-websites", "/cafe-hospitality-websites", "/guides/questions-to-ask-a-web-designer", "/guides/wix-vs-custom-website"],
@@ -805,10 +838,10 @@ RELATED = {
     "/web-design-sydney": ["/web-design-western-sydney", "/web-design-macarthur", "/cleaning-business-websites", "/ndis-provider-websites", "/pool-service-websites", "/guides/how-long-to-appear-on-google"],
     "/web-design-gold-coast": ["/web-design-noosa", "/tradie-websites", "/cafe-hospitality-websites", "/guides/do-tradies-need-a-website", "/guides/get-your-business-on-google-maps"],
     "/web-design-werribee": ["/web-design-tarneit", "/web-design-altona", "/web-design-melbourne", "/beauty-salon-websites", "/guides/get-your-business-on-google-maps", "/guides/how-long-to-appear-on-google"],
-    "/web-design-tarneit": ["/web-design-werribee", "/web-design-melbourne", "/landscaping-lawn-care-websites", "/wedding-event-websites", "/tradie-websites", "/guides/do-tradies-need-a-website"],
+    "/web-design-tarneit": ["/web-design-werribee", "/web-design-melbourne", "/landscaping-lawn-care-websites", "/wedding-event-websites", "/website-cost-australia", "/about"],
     "/web-design-altona": ["/web-design-werribee", "/web-design-melbourne", "/beauty-salon-websites", "/guides/get-your-business-on-google-maps", "/guides/wix-vs-custom-website"],
     "/web-design-noosa": ["/web-design-gold-coast", "/cafe-hospitality-websites", "/online-shop-websites", "/guides/google-shopping-free-listings-australia", "/website-cost-australia"],
-    "/web-design-albury": ["/massage-therapist-websites", "/web-design-melbourne", "/web-design-sydney", "/guides/get-your-business-on-google-maps", "/guides/how-long-to-appear-on-google"],
+    "/web-design-albury": ["/massage-therapist-websites", "/web-design-melbourne", "/website-cost-australia", "/about", "/guides/get-your-business-on-google-maps", "/guides/how-long-to-appear-on-google"],
     "/web-design-macarthur": ["/web-design-sydney", "/web-design-western-sydney", "/pool-service-websites", "/tradie-websites", "/guides/how-long-to-appear-on-google"],
     "/web-design-western-sydney": ["/web-design-sydney", "/web-design-macarthur", "/cleaning-business-websites", "/ndis-provider-websites", "/guides/ndis-provider-website-checklist", "/guides/get-your-business-on-google-maps"],
     "/guides/do-tradies-need-a-website": ["/tradie-websites", "/landscaping-lawn-care-websites", "/pool-service-websites", "/website-cost-australia", "/guides/get-your-business-on-google-maps"],
@@ -819,7 +852,7 @@ RELATED = {
     "/guides/ndis-provider-website-checklist": ["/ndis-provider-websites", "/web-design-western-sydney", "/web-design-melbourne", "/guides/questions-to-ask-a-web-designer"],
     "/guides/google-shopping-free-listings-australia": ["/online-shop-websites", "/cafe-hospitality-websites", "/web-design-noosa", "/guides/wix-vs-custom-website"],
     "/guides/questions-to-ask-a-web-designer": ["/website-design", "/website-cost-australia", "/about", "/industries", "/guides/register-com-au-domain"],
-    "/website-cost-australia": ["/website-design", "/guides/wix-vs-custom-website", "/guides/register-com-au-domain", "/guides/questions-to-ask-a-web-designer", "/industries", "/locations"],
+    "/website-cost-australia": ["/website-design", "/about", "/guides/wix-vs-custom-website", "/guides/do-tradies-need-a-website", "/guides/questions-to-ask-a-web-designer", "/industries", "/locations"],
     "/industries": ["/locations", "/guides/", "/website-design", "/website-cost-australia"],
     "/locations": ["/industries", "/guides/", "/website-design", "/website-cost-australia"],
     "/guides/": ["/industries", "/locations", "/website-design", "/website-cost-australia"],
@@ -827,27 +860,27 @@ RELATED = {
 
 # Industry and location pages each case study links to.
 CASE_LINKS = {
-    "greenedge-fencing": ["/tradie-websites", "/landscaping-lawn-care-websites", "/web-design-tarneit", "/web-design-melbourne"],
-    "immaculate-pool-services": ["/pool-service-websites", "/tradie-websites", "/web-design-macarthur", "/web-design-sydney"],
-    "bluetech-sanitaire": ["/tradie-websites"],
-    "noosa-food-and-coffee": ["/cafe-hospitality-websites", "/online-shop-websites", "/web-design-noosa"],
-    "care-united-group": ["/ndis-provider-websites", "/web-design-western-sydney", "/web-design-sydney"],
-    "my-massage-guy": ["/massage-therapist-websites", "/web-design-albury"],
-    "genesis-beauty-lounge": ["/beauty-salon-websites", "/web-design-melbourne"],
-    "chars-beauty-room": ["/beauty-salon-websites", "/web-design-altona", "/web-design-melbourne"],
-    "jolly-nail-printing": ["/beauty-salon-websites", "/web-design-werribee", "/web-design-melbourne"],
-    "trident-cross-marine": ["/tradie-websites", "/web-design-gold-coast"],
-    "talofa-support-services": ["/ndis-provider-websites", "/web-design-melbourne"],
-    "ej-carpet-cleaning": ["/cleaning-business-websites", "/web-design-western-sydney", "/web-design-sydney"],
-    "mama-africa-beauty": ["/beauty-salon-websites"],
-    "gs-service": ["/tradie-websites"],
-    "just-quality-lawn-care": ["/landscaping-lawn-care-websites", "/tradie-websites", "/web-design-melbourne"],
-    "all-in-1-party-world": ["/wedding-event-websites", "/web-design-tarneit", "/web-design-melbourne"],
-    "christus-jewelry": ["/online-shop-websites"],
-    "the-visa-centre": ["/migration-agent-websites"],
-    "ortensia-wedding": ["/wedding-event-websites"],
-    "citiport": [],
-    "everest-badminton": [],
+    "greenedge-fencing": ["/tradie-websites", "/landscaping-lawn-care-websites", "/web-design-tarneit", "/web-design-melbourne", "/about"],
+    "immaculate-pool-services": ["/pool-service-websites", "/tradie-websites", "/web-design-macarthur", "/web-design-sydney", "/about"],
+    "bluetech-sanitaire": ["/tradie-websites", "/about"],
+    "noosa-food-and-coffee": ["/cafe-hospitality-websites", "/online-shop-websites", "/web-design-noosa", "/about"],
+    "care-united-group": ["/ndis-provider-websites", "/web-design-western-sydney", "/web-design-sydney", "/about"],
+    "my-massage-guy": ["/massage-therapist-websites", "/web-design-albury", "/about"],
+    "genesis-beauty-lounge": ["/beauty-salon-websites", "/web-design-melbourne", "/about"],
+    "chars-beauty-room": ["/beauty-salon-websites", "/web-design-altona", "/web-design-melbourne", "/about"],
+    "jolly-nail-printing": ["/beauty-salon-websites", "/web-design-werribee", "/web-design-melbourne", "/about"],
+    "trident-cross-marine": ["/tradie-websites", "/web-design-gold-coast", "/about"],
+    "talofa-support-services": ["/ndis-provider-websites", "/web-design-melbourne", "/about"],
+    "ej-carpet-cleaning": ["/cleaning-business-websites", "/web-design-western-sydney", "/web-design-sydney", "/about"],
+    "mama-africa-beauty": ["/beauty-salon-websites", "/about"],
+    "gs-service": ["/tradie-websites", "/about"],
+    "just-quality-lawn-care": ["/landscaping-lawn-care-websites", "/tradie-websites", "/web-design-melbourne", "/about"],
+    "all-in-1-party-world": ["/wedding-event-websites", "/web-design-tarneit", "/web-design-melbourne", "/about"],
+    "christus-jewelry": ["/online-shop-websites", "/about"],
+    "the-visa-centre": ["/migration-agent-websites", "/about"],
+    "ortensia-wedding": ["/wedding-event-websites", "/about"],
+    "citiport": ["/about"],
+    "everest-badminton": ["/about"],
 }
 
 _TAG = re.compile(r"(<[^>]+>)")
@@ -1359,7 +1392,7 @@ def site_paths():
     """Every indexable address, as it is finally served (no redirect)."""
     core = ["/", "/website-design", "/website-cost-australia", "/about", "/reviews", "/privacy"]
     rest = [s["path"] for s in sorted(SPECS.values(), key=lambda s: (ORDER[s["type"]], s["path"])) if s["path"] not in core]
-    return core + rest + ["/us/", "/us/privacy"]
+    return core + rest + ["/us/"]
 
 
 def write_sitemap():
