@@ -1,15 +1,15 @@
 {
  "type": "cost",
  "path": "/website-cost-australia",
- "title": "Website cost in Australia for a small business, 2026",
- "description": "What a small business website costs in Australia: dated prices from builders, freelancers and agencies, yearly extras, and my price, $500 AUD in general.",
+ "title": "Website cost in Australia and the cost of none",
+ "description": "Website cost in Australia for a small business, plus the cost of not having a website. Dated prices, yearly extras, and $500 AUD in general.",
  "og_title": "Website cost in Australia",
  "eyebrow": "/ Website cost in Australia",
  "crumb": "Website cost in Australia",
- "h1": "What a website costs in Australia<br><em>for a small business.</em>",
+ "h1": "Website cost in Australia<br><em>and the cost of not having one.</em>",
  "answer": "Anywhere from A$6 a month to $25,000, going by the examples in the table below. The low end is a builder you fill in yourself, billed yearly before tax, and the top is one freelancer's highest price. I charge $500 AUD in general, paid once, and only if you love the site I built.",
  "published": "2026-07-30",
- "updated": "2026-12-23",
+ "updated": "2027-01-01",
  "sections": [
   {
    "id": "prices",
@@ -117,7 +117,7 @@
      }
     },
     {
-     "p": "I am not the only one near my price: some studios charge about the same, and WebCraft Studio also waits until you approve before you pay."
+     "p": "Some studios charge near my price, and WebCraft Studio also waits until you approve."
     }
    ]
   },
@@ -136,7 +136,7 @@
      ]
     },
     {
-     "p": "At Localsearch, 24 months at $249 is $5,976 before GST, by my sum. The setup fee goes on top."
+     "p": "At Localsearch, 24 months at $249 is $5,976 before GST, by my sum."
     }
    ]
   },
@@ -157,13 +157,13 @@
      "h3": "Who writes the words"
     },
     {
-     "p": "Either you write them in the evenings, or the designer does and it goes in the quote. Rough notes help: your services, your prices, what customers ask on the phone."
+     "p": "Either you write them in the evenings, or the designer does and it goes in the quote."
     },
     {
      "h3": "Photos"
     },
     {
-     "p": "Pictures of your own jobs or products cost nothing if they are already on your phone. If you have none, ask who supplies them and whether the licence has an ongoing cost."
+     "p": "Pictures of your own jobs cost nothing if they are already on your phone. If you have none, ask who supplies them."
     },
     {
      "h3": "A catalogue, bookings or an online shop"
@@ -175,7 +175,7 @@
      "h3": "Replacing an old site on the same domain"
     },
     {
-     "p": "Someone has to go through the old pages, decide what stays, and point the domain at the new site. Mention the old site when you ask for a price."
+     "p": "Someone has to go through the old pages and point the domain at the new site. Mention the old site when you ask for a price."
     }
    ]
   },
@@ -235,7 +235,7 @@
      }
     },
     {
-     "p": "Google charges per user, so three staff accounts are three times the price. You pay card fees only if you take payments online. On a $100 order, Stripe's domestic rate comes to $1.95 by my sum."
+     "p": "Google charges per user, so three staff accounts are three times the price. You pay card fees only if you take payments online."
     },
     {
      "p": "Check what a domain costs after the first year. The rules are in my guide to <a href=\"/guides/register-com-au-domain\">registering a .com.au domain</a>."
@@ -248,7 +248,7 @@
    "toc": "How my offer works",
    "body": [
     {
-     "p": "You get a custom small business website for <strong>$500 AUD in general</strong>, and you deal with me and nobody else. From first chat to live site usually takes less than 48 hours."
+     "p": "You get a custom small business website for <strong>$500 AUD in general</strong>, and you deal with me and nobody else."
     },
     {
      "ol": [
@@ -271,13 +271,32 @@
      ]
     },
     {
-     "p": "You own the domain and the code as well as the site. I can use the domain you have, or help you pick a new one in your name. Ask me in the first chat what it will cost."
+     "p": "You own the domain and the code as well as the site. I can use the domain you have, or help you pick a new one in your name."
     },
     {
      "p": "I say \"in general\" because the scope can change, so tell me early about a large catalogue. I promise no Google rankings."
     },
     {
-     "p": "Each part is explained on the <a href=\"/website-design\">website design page</a>. You can also open <a href=\"/#work\">21 live client sites</a>."
+     "p": "Each part is explained on the <a href=\"/website-design\">website design page</a>."
+    }
+   ]
+  },
+  {
+   "id": "no-website",
+   "h2": "The cost of not having a website",
+   "toc": "Cost of no website",
+   "body": [
+    {
+     "p": "The cost of not having a website is the jobs you cannot explain, the suburbs you cannot name, and the questions people stop asking."
+    },
+    {
+     "p": "A Google Business Profile can still show your name, phone and photos. A profile cannot give Werribee one page and Craigieburn another."
+    },
+    {
+     "p": "A Facebook page can be enough if people who know you already look there. Old posts are the trouble. A website can give retaining walls in Epping its own page."
+    },
+    {
+     "p": "If word of mouth already fills your diary, you can wait. My guide on <a href=\"/guides/do-tradies-need-a-website\">whether tradies need a website</a> goes through when a profile is enough. When you do want the site, a custom small business website is $500 AUD in general, built before you pay."
     }
    ]
   },
@@ -288,8 +307,8 @@
     {
      "ul": [
       "<strong>Build it yourself</strong> if you have the evenings and want to edit pages whenever you please. My guide to <a href=\"/guides/wix-vs-custom-website\">Wix or a custom website</a> adds up three years of Wix.",
-      "<strong>Hire someone local</strong> if you want to sit at a table with the person, or have one company run the site and the marketing for years.",
-      "<strong>Message me</strong> if you want it built for you, and you are happy to work by phone and WhatsApp."
+      "<strong>Hire someone local</strong> if you want to sit at a table with the person.",
+      "<strong>Message me</strong> if you want it built for you, by phone and WhatsApp."
      ]
     }
    ]
@@ -300,7 +319,7 @@
    "toc": "Comparing quotes",
    "body": [
     {
-     "p": "Give every designer the same written brief. Four pages from one and ten from another is not a comparison. The WA Government's small business agency suggests using a clear brief to get <a href=\"https://www.smallbusiness.wa.gov.au/templates-tools-guides/guides/choosing-a-website-professional\">three to five quotes</a>."
+     "p": "Give every designer the same written brief. Four pages from one and ten from another is not a comparison. WA's small business agency suggests <a href=\"https://www.smallbusiness.wa.gov.au/templates-tools-guides/guides/choosing-a-website-professional\">three to five quotes</a>."
     },
     {
      "ol": [
@@ -311,10 +330,10 @@
      ]
     },
     {
-     "p": "Try not to pay the full amount upfront, <a href=\"https://www.smallbusiness.wa.gov.au/digital/business-websites\">the same agency</a> says. Look for a deposit, with staged payments tied to milestones. It also says to be cautious with a contract that leaves the supplier owning your website or domain. I take no deposit: you see the finished site before the one payment."
+     "p": "Try not to pay the full amount upfront, <a href=\"https://www.smallbusiness.wa.gov.au/digital/business-websites\">the same agency</a> says. Be cautious if a contract leaves the supplier owning your website or domain. I take no deposit: you see the finished site before the one payment."
     },
     {
-     "p": "Take my list of <a href=\"/guides/questions-to-ask-a-web-designer\">questions to ask a web designer</a> into each call. Use it on me as well."
+     "p": "Take my list of <a href=\"/guides/questions-to-ask-a-web-designer\">questions to ask a web designer</a> into each call."
     }
    ]
   }
@@ -350,8 +369,8 @@
    "a": "With me, small changes are part of the price, and what is included is agreed on the call. With anyone else, ask for the hourly rate."
   },
   {
-   "q": "Is a cheaper website a worse website?",
-   "a": "You cannot tell from the price alone. On your phone, open three sites the designer has built and try to call the business from each one."
+   "q": "What is the cost of not having a website?",
+   "a": "There is no official dollar figure I can quote. The cost is practical: people cannot see your services, suburbs or photos in one place, and a Business Profile cannot give each suburb its own page."
   }
  ],
  "cta": {
@@ -462,6 +481,11 @@
   {
    "name": "Wix Help Center: Building a Website for Free",
    "url": "https://support.wix.com/en/article/building-a-website-for-free",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Google Business Profile Help: Edit your Business Profile",
+   "url": "https://support.google.com/business/answer/3038177?hl=en-AU",
    "checked": "2026-12-23"
   }
  ]
